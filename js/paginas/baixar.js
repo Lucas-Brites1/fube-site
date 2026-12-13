@@ -10,7 +10,7 @@ export const megas = (b) => (b ? `≈ ${n0(Math.max(1, Math.round(b / 1048576)))
 
 const passos = () => [
   [t("Extraia o .zip"), t("Numa pasta sua (Documentos, Jogos…). Não precisa instalar nada."), null],
-  [t("Abra o Fube.exe"), t("Duas notas caem e viram a marca. Qualquer tecla pula a abertura."), ["00b-abertura-logo", t("A abertura do Fube")]],
+  [t("Abra o Fube.exe"), t("O jogo abre com uma animação curta. Qualquer tecla pula."), ["00b-abertura-logo", t("A abertura do Fube")]],
   [t("Entre ou siga sem conta"), th("O cubo de login aparece na primeira vez. {0} gira para Criar conta e {1} joga sem conta.", tecla("F2"), tecla("Esc")), ["00d-conta-entrar", t("O cubo de login do jogo")]],
   [t("Busque um mapa"), th("No menu, gire até <b>Mapas</b>, busque e aperte {0} para baixar. Depois é só jogar.", tecla("Enter")), ["04-baixar", t("A busca de mapas 4K dentro do jogo")]],
 ];
@@ -39,8 +39,8 @@ export default async function baixar(el) {
         ${rel
           ? html`<a class="btn btn-prim btn-grande" href="${rel.url}">${icone("baixar")} ${t("Baixar {0}", arquivo)} ${tam ? html`<span class="dica">${tam}</span>` : ""}</a>
                  ${rel.sha256 ? html`<p class="hash"><span>SHA-256</span><code>${rel.sha256}</code></p>` : ""}`
-          : html`<button class="btn btn-prim btn-grande" type="button" disabled>${icone("baixar")} ${t("Saindo do forno")}</button>
-                 <div class="aviso" role="note">${icone("info")}<span><b>${t("A versão {0} ainda está sendo empacotada.", dl.tag)}</b> ${t("O botão acima liga sozinho assim que o .zip for publicado. Volte daqui a pouco.")}</span></div>`}
+          : html`<button class="btn btn-prim btn-grande" type="button" disabled>${icone("baixar")} ${t("Ainda não disponível")}</button>
+                 <div class="aviso" role="note">${icone("info")}<span><b>${t("A versão {0} ainda está sendo empacotada.", dl.tag)}</b> ${t("O botão acima passa a funcionar assim que o .zip for publicado.")}</span></div>`}
         <p class="fraco" style="font-size:14.5px">${t("Última mudança:")} <a class="btn-txt" href="#/changelog">${t(ultimo.build)} · ${t(ultimo.itens[0][1])}</a></p>
       </section>
       <section class="painel" aria-labelledby="tReq">
@@ -68,7 +68,7 @@ export default async function baixar(el) {
     </section>
 
     <section class="painel" aria-labelledby="tPassos">
-      <div class="painel-cab"><h2 id="tPassos">${t("Da pasta à primeira partida")}</h2></div>
+      <div class="painel-cab"><h2 id="tPassos">${t("Como instalar")}</h2></div>
       <ol class="passos-inst" style="list-style:none;margin:0;padding:0">
         ${passos().map(([tit, txt, img]) => html`<li class="passo"><div><h3>${tit}</h3><p>${txt}</p></div>${img ? html`<img src="${imgJogo(img[0] + "-d.jpg")}" alt="${img[1]}" loading="lazy">` : html`<span></span>`}</li>`)}
       </ol>
@@ -91,7 +91,7 @@ export default async function baixar(el) {
           <div><b><span style="color:${corNivel(stMin)}">${n1(stMin)}</span>–<span style="color:${corNivel(stMax)}">${n1(stMax)}★</span></b><span>${t("estrelas")}</span></div>
           ${packMB ? html`<div><b>≈ ${n1(packMB / 1024)} GB</b><span>${t("para baixar")}</span></div>` : ""}
         </div>
-        <p>${t("Mapas 4K da comunidade, escolhidos para começar, do primeiro mapa fácil aos de dedo rápido. Na primeira vez que você abre o Fube, ele pergunta se quer baixar o pack. Os mapas vêm do mirror, um set por vez, e o que já estiver na sua biblioteca é pulado.")}</p>
+        <p>${t("Mapas 4K da comunidade escolhidos para quem está começando, de várias dificuldades. Na primeira vez que você abre o Fube, ele pergunta se você quer baixar o pack. Os mapas vêm do mirror, um servidor com cópias dos mapas da comunidade. O Fube baixa um set por vez e pula os que já estão na sua biblioteca.")}</p>
         <p class="fraco">${t("Música e arte de cada mapa são dos seus artistas e mapeadores. O Fube não hospeda os arquivos. O jogo baixa cada set pelo número dele.")}</p>
       </div>
     </section>

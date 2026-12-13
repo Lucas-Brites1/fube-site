@@ -23,7 +23,7 @@ export default async function conta(el, { args }) {
   <div class="conta-fundo" style="${fundo()}">
   <div class="wrap conta-pag">
     <div class="conta-txt">
-      <h1>${t("Uma conta, a mesma do jogo")}</h1>
+      <h1>${t("A conta é a mesma do jogo")}</h1>
       <p>${t("A conta guarda seus recordes e coloca você no ranking online. Entre aqui ou no cubo de login do Fube, com a mesma conta.")}</p>
       <ul>
         <li>${icone("check")} ${t("Entre com o nome de usuário ou com o e-mail")}</li>

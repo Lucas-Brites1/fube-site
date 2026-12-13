@@ -71,7 +71,7 @@ const IMG_NOTICIA = {
   "pontuacao-nova": ["06k-frenesi-pontos", k("O frenesi aceso: chamas nas notas, o combo ×1,29 e cada nota valendo o dobro.")],
   "x1-um-contra-um": ["x1-2-06-partida", k("Uma partida de X1: o seu campo à esquerda, o do adversário à direita.")],
   "editor-de-mapas": ["06-notas-selecao", k("O editor no modo Compor, com notas selecionadas.")],
-  "colecoes-e-playlists": ["c14-muitas-playlists", k("As playlists, cada uma num cubo de vidro.")],
+  "colecoes-e-playlists": ["c14-muitas-playlists", k("A tela de playlists (F7).")],
   "ajustes-em-cubo": ["03-ajustes", k("Os Ajustes, com uma aba em cada face do cubo.")],
   "mapas-faceis-mais-generosos": ["08-resultados", k("A tela de resultado, com o erro de tempo de cada nota.")],
   "pista-de-4-cubos": ["06d-partida", k("A pista de 4 cubos durante uma partida.")],

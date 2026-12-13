@@ -7,7 +7,7 @@ export default async function jogadores(el, { busca }) {
   document.title = t("Jogadores do Fube");
   let q = params(busca).q || "";
   el.innerHTML = String(html`
-  ${cabecalho({ titulo: t("Jogadores"), sub: t("Ache um perfil pelo nome de usuário: posição, FP, precisão, notas e os melhores recordes."), set: setDeCapa(2) })}
+  ${cabecalho({ titulo: t("Jogadores"), sub: t("Busque um jogador pelo nome de usuário para ver a posição, o FP, a precisão, as notas e os melhores recordes."), set: setDeCapa(2) })}
   <div class="wrap pag">
     <div class="painel filtro-painel">
       <label class="busca-grande">

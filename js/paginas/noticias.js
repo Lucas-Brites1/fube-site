@@ -12,7 +12,7 @@ export async function noticias(el) {
   document.title = t("Notícias do Fube");
   const [primeira, ...resto] = NOTICIAS;
   el.innerHTML = String(html`
-  ${cabecalho({ titulo: t("Notícias"), sub: t("O que entrou no jogo, contado com calma e com capturas de tela. A lista completa de mudanças fica no changelog."), set: setDeCapa(3), abas: abas("n") })}
+  ${cabecalho({ titulo: t("Notícias"), sub: t("As novidades de cada versão, com capturas de tela. A lista completa de mudanças está no changelog."), set: setDeCapa(3), abas: abas("n") })}
   <div class="wrap pag">
     <a class="painel noticia-grande" href="#/noticias/${primeira.slug}">
       <span class="img"><img src="${imgNoticia(primeira, "g")[0]}" alt=""></span>

@@ -93,7 +93,7 @@ async function rotear(op = {}) {
     trocar(el, op);
   } catch (e) {
     console.error(e);
-    el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${t("Deu ruim por aqui")}</h1><p>${t("Não deu para abrir esta página.")} ${t("O servidor pode estar fora do ar.")}</p><a class="btn btn-sec" href="#/">${icone("voltar")} ${t("Voltar ao início")}</a></div></div>`);
+    el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${t("Algo deu errado")}</h1><p>${t("Não deu para abrir esta página.")} ${t("O servidor pode estar fora do ar.")}</p><a class="btn btn-sec" href="#/">${icone("voltar")} ${t("Voltar ao início")}</a></div></div>`);
     trocar(el, op);
   }
 }
@@ -119,8 +119,8 @@ function pagina404() {
   document.title = t("Página não encontrada no Fube");
   return html`<div class="wrap erro404"><div>
     ${raw(glifoCubo())}
-    <h1>${t("Essa face do cubo está vazia")}</h1>
-    <p>${t("Erro 404: o endereço não leva a nenhuma página. Gire o cubo de volta para o início ou procure um mapa.")}</p>
+    <h1>${t("Página não encontrada")}</h1>
+    <p>${t("Esse endereço não existe no site. Volte para o início ou busque um mapa.")}</p>
     <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn btn-prim" href="#/">${icone("voltar")} ${t("Voltar ao início")}</a><a class="btn btn-sec" href="#/mapas">${icone("mapas")} ${t("Ver os mapas")}</a></div>
   </div></div>`;
 }
@@ -165,7 +165,7 @@ async function desenharConta() {
 window.addEventListener("fube:sessao", desenharConta);
 
 function desenharRodape() {
-  document.getElementById("modoRodape").textContent = t("Ranking, perfis e placares ao vivo do online do Fube.");
+  document.getElementById("modoRodape").textContent = t("Ranking, perfis de jogadores e placares dos mapas do Fube.");
 }
 
 // ---------------------------------------------------------------- busca rápida

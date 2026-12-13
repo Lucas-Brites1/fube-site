@@ -117,7 +117,7 @@ export default async function mapas(el, { busca }) {
     $("#resSub").textContent = nomeOrdem(ORDENS.find(([ch]) => ch === est.ordem));
     const grade = $("#grade");
     if (!lista.length) {
-      grade.innerHTML = String(html`<div class="vazio painel" style="grid-column:1/-1">${raw(glifoCubo())}<b>${t("Nenhum mapa nessa face")}</b><span>${t("Tente outra busca ou abra a faixa de estrelas.")}</span><button class="btn btn-sec" type="button" id="limpar">${t("Limpar filtros")}</button></div>`);
+      grade.innerHTML = String(html`<div class="vazio painel" style="grid-column:1/-1">${raw(glifoCubo())}<b>${t("Nenhum mapa encontrado")}</b><span>${t("Tente outra busca ou abra a faixa de estrelas.")}</span><button class="btn btn-sec" type="button" id="limpar">${t("Limpar filtros")}</button></div>`);
       grade.querySelector("#limpar").onclick = () => { est = ler({}); sincronizarCampos(); salvar(); desenhar(); };
     } else {
       grade.innerHTML = String(html`${lista.slice(0, mostrando).map(cartaoMapa)}`);

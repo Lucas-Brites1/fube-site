@@ -11,12 +11,12 @@ import { arrastaCubo } from "../cubo3d.js";
 // Capturas reais do jogo que o cubo do topo mostra, uma por face.
 // (nome e txt são chaves: saem traduzidos com t() na hora de mostrar)
 const TELAS = [
-  { nome: k("Partida"), img: "06d-partida", txt: k("A pista de 4 cubos: um cubo de vidro por tecla, com a precisão e os julgamentos ao lado.") },
-  { nome: k("Biblioteca"), img: "01-selecao", txt: k("A biblioteca é um dado. A capa vai na face da frente, ← → troca a música e ↑ ↓ troca a dificuldade.") },
+  { nome: k("Partida"), img: "06d-partida", txt: k("A pista durante uma partida. Cada tecla tem um cubo, e a precisão e os julgamentos ficam ao lado.") },
+  { nome: k("Biblioteca"), img: "01-selecao", txt: k("Na biblioteca, a capa da música aparece na frente de um dado. ← → troca a música e ↑ ↓ troca a dificuldade.") },
   { nome: k("Resultado"), img: "08-resultados", txt: k("No fim da música aparecem a nota, os pontos, cada julgamento e o erro de tempo, cedo ou tarde.") },
-  { nome: k("X1"), img: "x1-2-06-partida", txt: k("X1 online: os dois campos lado a lado, ao vivo, e no meio quem está na frente e por quanto.") },
+  { nome: k("X1"), img: "x1-2-06-partida", txt: k("No X1 online, os dois campos ficam lado a lado, e no meio aparece quem está na frente e por quanto.") },
   { nome: k("Editor"), img: "06-notas-selecao", txt: k("Editor de mapas: arraste a música para a janela, o Fube acha o BPM e monta a grade.") },
-  { nome: k("Menu"), img: "00f2-menu-um-jogador", txt: k("Até o menu é um cubo, e ← → gira entre Um jogador, Multijogador, Mapas, Ranking e o resto.") },
+  { nome: k("Menu"), img: "00f2-menu-um-jogador", txt: k("No menu inicial, ← → troca entre Um jogador, Multijogador, Mapas, Ranking e as outras opções.") },
 ];
 const MUSICA_DO_MENU = 2438724; // a música que toca no menu das capturas
 const CHAMADA = 2554787;
@@ -44,7 +44,7 @@ export default async function inicio(el) {
     <div class="wrap">
       <div>
         <h1 class="lockup"><svg aria-hidden="true"><use href="#i-marca"/></svg>FUBE<span class="so-leitor">${t(", jogo de ritmo 4K")}</span></h1>
-        <p class="tag">${th("Jogo de ritmo <b>4K</b> grátis para Windows. Quatro teclas, um cubo de vidro para cada uma, e os mapas 4K da comunidade.")}</p>
+        <p class="tag">${th("Jogo de ritmo <b>4K</b> grátis para Windows, com mapas da comunidade, ranking online, X1 contra outro jogador e editor de mapas.")}</p>
         <div class="acoes">
           <a class="btn btn-prim btn-grande" href="#/baixar">${icone("baixar")} ${t("Baixar para Windows")} <span class="dica">${rel ? tam || CONFIG.download.tag : t("em breve")}</span></a>
           <a class="btn btn-sec btn-grande" href="#/como-jogar">${t("Como jogar")}</a>
@@ -114,11 +114,11 @@ export default async function inicio(el) {
   <div class="wrap">
     <section class="chamada" style="${estiloArte(CHAMADA, "g")}">
       ${rel ? html`<div>
-        <h2>${t("Baixe e jogue em dois minutos")}</h2>
+        <h2>${t("Como instalar")}</h2>
         <p>${t("Um .zip sem instalador. Extraia, abra o Fube.exe, entre com a conta ou jogue sem, e busque mapas direto no jogo.")}</p>
       </div>
       <a class="btn btn-prim btn-grande" href="#/baixar">${icone("baixar")} ${t("Baixar o Fube")} ${tam ? html`<span class="dica">${tam}</span>` : ""}</a>` : html`<div>
-        <h2>${t("A versão {0} sai já, já", CONFIG.download.tag)}</h2>
+        <h2>${t("A versão {0} ainda não foi publicada", CONFIG.download.tag)}</h2>
         <p>${tp(sets.length, "Vai ser um .zip sem instalador: extrair, abrir o Fube.exe e jogar. Os {0} mapas desta página você busca direto no jogo.")}</p>
       </div>
       <a class="btn btn-prim btn-grande" href="#/baixar">${icone("baixar")} ${t("Ver o download")}</a>`}

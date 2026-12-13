@@ -134,7 +134,7 @@ export default async function mapa(el, { args, busca }) {
     if (lista === null) {
       $("#placar").innerHTML = String(html`<div class="vazio"><b>${t("Não deu para ler o placar agora")}</b><span>${t("Tente de novo daqui a pouco.")}</span></div>`);
     } else if (!lista.length) {
-      $("#placar").innerHTML = String(html`<div class="vazio">${raw(glifoCubo())}<b>${t("Ninguém jogou esta ainda")}</b><span>${t("O primeiro recorde fica com o topo do placar.")}</span></div>`);
+      $("#placar").innerHTML = String(html`<div class="vazio">${raw(glifoCubo())}<b>${t("Ninguém jogou esta ainda")}</b><span>${t("Quem jogar esta dificuldade com a conta aparece aqui.")}</span></div>`);
     } else {
       const agora = api.agora();
       const [um] = lista;

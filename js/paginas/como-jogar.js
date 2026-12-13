@@ -23,7 +23,7 @@ const ATALHOS = [
   [k("Menu"), "← →", k("gira o cubo das opções")], [k("Menu"), k("1 a 7"), k("vai direto para uma opção")],
   [k("Biblioteca"), "← →", k("rola o dado e troca a música")], [k("Biblioteca"), "↑ ↓", k("gira o dado e troca a dificuldade")],
   [k("Biblioteca"), "Enter", k("joga")], [k("Biblioteca"), "Ctrl Enter", k("autoplay")], [k("Biblioteca"), "F2", k("música aleatória")],
-  [k("Biblioteca"), "F4 · F5 · F7", k("favorito · guardar em… · playlists")], [k("Qualquer tela"), "F1", k("Ajustes (Tab gira as faces)")],
+  [k("Biblioteca"), "F4 · F5 · F7", k("favorito · guardar em… · playlists")], [k("Qualquer tela"), "F1", k("Ajustes (Tab troca de aba)")],
   [k("Qualquer tela"), k("Alt + roda"), k("volume (o cubo do canto)")], [k("Partida"), "Esc", k("pausa")], [k("Partida"), "+ −", k("velocidade")],
   [k("Partida"), k("Espaço"), k("solta o frenesi")], [k("Resultados"), "R", k("joga de novo")], [k("Qualquer tela"), "F8", "X1"], [k("Biblioteca"), "Ctrl E", k("editor de mapas")],
   [k("Biblioteca"), "Ctrl M", k("mods")], [k("Fora da partida"), "F10", k("jogadores online e conversa")],
@@ -53,14 +53,14 @@ export default async function comoJogar(el) {
   const ESPACO = tecla(t("Espaço"));
 
   el.innerHTML = String(html`
-  ${cabecalho({ titulo: t("Como jogar"), sub: t("São quatro teclas e quatro cubos. Em cinco minutos você entende tudo, e dá para testar aqui mesmo, no treino abaixo."), arte: imgJogo("06d-partida.jpg") })}
+  ${cabecalho({ titulo: t("Como jogar"), sub: t("O Fube usa quatro teclas, D F J K por padrão. Dá para testar no treino logo abaixo, no navegador."), arte: imgJogo("06d-partida.jpg") })}
   <div class="wrap">
     <div class="cj-grade">
       <nav class="indice" aria-label="${t("Nesta página")}">${SECOES.map(([id, n]) => html`<a href="#/como-jogar" data-alvo="${id}">${t(n)}</a>`)}</nav>
       <div>
         <section class="cj-sec" id="basico">
           <h2>${t("O básico")}</h2>
-          <p>${th("A pista tem <strong>um cubo de vidro por tecla</strong>, em fila. As notas são cubos que vêm deslizando até eles. <strong>Aperte quando a nota entrar no cubo</strong>. A cada acerto o cubo rola um quarto de volta; apertando, ele afunda e acende.")}</p>
+          <p>${th("Cada tecla tem um cubo na pista, e as notas vêm deslizando até esses cubos. <strong>Aperte a tecla quando a nota entrar no cubo</strong>. Ao apertar, o cubo afunda e acende, e a cada acerto ele rola um quarto de volta.")}</p>
           <p>${th("As teclas padrão são <strong>D F J K</strong>: indicadores no F e no J, médios no D e no K. Cada cubo tem a sua tecla e a sua cor, e dá para trocar as duas em Ajustes → Teclas.")}</p>
           <div class="teclas-pista">${[["D", "#4A8DFF", k("médio esq.")], ["F", "#3BE59A", k("indicador")], ["J", "#3BE59A", k("indicador")], ["K", "#4A8DFF", k("médio dir.")]].map(([tc, c, d]) => html`<div class="tecla-cubo" style="--c:${c}"><span style="text-align:center">${tc}<small>${t(d)}</small></span></div>`)}</div>
         </section>
@@ -96,7 +96,7 @@ export default async function comoJogar(el) {
 
         <section class="cj-sec" id="seguradas">
           <h2>${t("Notas seguradas")}</h2>
-          <p>${th("A segurada é um <strong>tubo de vidro</strong> da cor da coluna, terminando numa <strong>moldura branca</strong>. Aperte quando o começo chegar, segure (o cubo pisca no ritmo e rola na vertical) e <strong>solte quando a moldura chegar</strong>. O começo e o fim são julgados cada um.")}</p>
+          <p>${th("A nota segurada é um <strong>tubo</strong> da cor da coluna que termina numa <strong>moldura branca</strong>. Aperte quando o começo chegar, segure (o cubo pisca no ritmo e rola na vertical) e <strong>solte quando a moldura chegar</strong>. O começo e o fim são julgados separadamente.")}</p>
         </section>
 
         <section class="cj-sec" id="notas">
@@ -162,7 +162,7 @@ export default async function comoJogar(el) {
         <section class="cj-sec" id="velocidade">
           <h2>${t("Velocidade e offset")}</h2>
           <p>${th("A velocidade vai de <strong>1 a 40</strong>, e a nota leva <strong>11485 ÷ velocidade ms</strong> para atravessar a pista (25 = 459 ms, 30 = 383 ms). Na partida, {0} e {1} mudam de 1 em 1 (com Shift, de 5 em 5) e a velocidade nova fica para as próximas.", tecla("+"), tecla("−"))}</p>
-          <p>${th("Se as notas parecem adiantadas ou atrasadas, use <strong>Ajustes → Jogo → Calibrar o offset</strong>. Toca um metrônomo, você bate no tempo do que ouve e o Fube sugere o offset pela mediana dos toques. {0} aplica.", tecla("Enter"))}</p>
+          <p>${th("Se as notas parecem adiantadas ou atrasadas, use <strong>Ajustes → Jogo → Calibrar o offset</strong>. Toca um metrônomo, você bate no tempo do que ouve e o Fube sugere o offset pela mediana dos toques. {0} aplica o offset sugerido.", tecla("Enter"))}</p>
         </section>
 
         <section class="cj-sec" id="atalhos">
@@ -178,10 +178,10 @@ export default async function comoJogar(el) {
         <section class="cj-sec" id="mais">
           <h2>${t("X1, coleções e editor")}</h2>
           <div class="cards-2">
-            <div class="card-mini"><h3>${icone("x1")} X1</h3><p>${th("{0} → Criar sala e mande o código de 5 letras. Os dois campos ficam lado a lado e o placar da sala dura de partida em partida.", tecla("F8"))}</p></div>
+            <div class="card-mini"><h3>${icone("x1")} X1</h3><p>${th("{0} → Criar sala e mande o código de 5 letras para a outra pessoa. Na partida, os dois campos ficam lado a lado, e o placar da sala guarda as vitórias de cada um.", tecla("F8"))}</p></div>
             <div class="card-mini"><h3>${icone("colecoes")} ${t("Coleções e playlists")}</h3><p>${th("{0} favorita, {1} guarda em coleções e playlists, {2} abre as playlists e a maratona.", tecla("F4"), tecla("F5"), tecla("F7"))}</p></div>
             <div class="card-mini"><h3>${icone("editor")} ${t("Editor de mapas")}</h3><p>${t("Arraste um MP3, OGG ou WAV para a janela. O Fube acha o BPM e monta a grade; Testar joga o trecho na hora.")}</p></div>
-            <div class="card-mini"><h3>${icone("baixar")} ${t("Baixar mapas")}</h3><p>${th("No menu, gire até Mapas: busca, abas de status, régua de estrelas e {0} baixa.", tecla("Enter"))}</p></div>
+            <div class="card-mini"><h3>${icone("baixar")} ${t("Baixar mapas")}</h3><p>${th("No menu, gire o cubo até Mapas. Lá tem busca, abas de status e régua de estrelas, e {0} baixa o mapa.", tecla("Enter"))}</p></div>
           </div>
         </section>
       </div>
