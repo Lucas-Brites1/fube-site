@@ -1,8 +1,8 @@
 {
  "nome": "Pack inicial",
  "versao": "2026-12-13",
- "total": 273,
- "tamanhoMB": 1537,
+ "total": 303,
+ "tamanhoMB": 1645,
  "fonte": "mirror",
  "sets": [
   {
@@ -2367,6 +2367,45 @@
    ]
   },
   {
+   "id": 2540935,
+   "titulo": "Euphoria (feat. WaMi)",
+   "artista": "Andora",
+   "mapper": "Dereck101026",
+   "difs": 5,
+   "estrelas": [
+    1.03,
+    2.61
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5625367,
+     "v": "[4K] MiuOtter's Beginner",
+     "st": 1.03
+    },
+    {
+     "id": 5625368,
+     "v": "[4K] Easy",
+     "st": 1.25
+    },
+    {
+     "id": 5625371,
+     "v": "[4K] Normal",
+     "st": 1.53
+    },
+    {
+     "id": 5625370,
+     "v": "[4K] Hard",
+     "st": 1.99
+    },
+    {
+     "id": 5625369,
+     "v": "[4K] Get lost in the feeling",
+     "st": 2.61
+    }
+   ]
+  },
+  {
    "id": 2540267,
    "titulo": "Ludicrous Speed",
    "artista": "F-777",
@@ -2494,6 +2533,50 @@
      "id": 5611382,
      "v": "Nightmare of Aswang",
      "st": 5.4
+    }
+   ]
+  },
+  {
+   "id": 2536605,
+   "titulo": "hugging.in.the.rain",
+   "artista": "Tanger",
+   "mapper": "tapperruiii",
+   "difs": 6,
+   "estrelas": [
+    0.55,
+    1.3
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5618134,
+     "v": "[4K] starter",
+     "st": 0.55
+    },
+    {
+     "id": 5610825,
+     "v": "[4K] beginner",
+     "st": 0.64
+    },
+    {
+     "id": 5610826,
+     "v": "[4K] easy",
+     "st": 0.75
+    },
+    {
+     "id": 5610827,
+     "v": "[4K] normal",
+     "st": 0.89
+    },
+    {
+     "id": 5610843,
+     "v": "[4K] hard",
+     "st": 1.02
+    },
+    {
+     "id": 5610829,
+     "v": "[4K] warmth.in.peace",
+     "st": 1.3
     }
    ]
   },
@@ -3145,6 +3228,40 @@
    ]
   },
   {
+   "id": 2506607,
+   "titulo": "what's done is done",
+   "artista": "Tanza3D",
+   "mapper": "Znow",
+   "difs": 4,
+   "estrelas": [
+    0.97,
+    1.42
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5519611,
+     "v": "[4K] Lott's Normal",
+     "st": 0.97
+    },
+    {
+     "id": 5519791,
+     "v": "[4K] Advanced",
+     "st": 1
+    },
+    {
+     "id": 5519768,
+     "v": "[4K] Hard",
+     "st": 1.13
+    },
+    {
+     "id": 5519555,
+     "v": "[4K] Finished",
+     "st": 1.42
+    }
+   ]
+  },
+  {
    "id": 2505062,
    "titulo": "Wasted (feat. Lil Uzi Vert) [huken x murkish remix] (Nightcore & Cut Ver.)",
    "artista": "Juice WRLD",
@@ -3359,6 +3476,40 @@
      "id": 5581598,
      "v": "Expert",
      "st": 4.89
+    }
+   ]
+  },
+  {
+   "id": 2496215,
+   "titulo": "Flow (Cut Ver.)",
+   "artista": "Creo",
+   "mapper": "YunoMaya",
+   "difs": 4,
+   "estrelas": [
+    1.23,
+    2.76
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5487251,
+     "v": "[4K] easy.",
+     "st": 1.23
+    },
+    {
+     "id": 5487249,
+     "v": "[4K] alp's normal.",
+     "st": 1.83
+    },
+    {
+     "id": 5487250,
+     "v": "[4K] avel's hard.",
+     "st": 2.29
+    },
+    {
+     "id": 5487252,
+     "v": "[4K] zero.",
+     "st": 2.76
     }
    ]
   },
@@ -3606,6 +3757,35 @@
    ]
   },
   {
+   "id": 2483415,
+   "titulo": "MAGENTA POTION",
+   "artista": "EmoCosine",
+   "mapper": "Calcul0us",
+   "difs": 3,
+   "estrelas": [
+    1.31,
+    2.41
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5449646,
+     "v": "[4K] Easy",
+     "st": 1.31
+    },
+    {
+     "id": 5449647,
+     "v": "[4K] Normal",
+     "st": 1.66
+    },
+    {
+     "id": 5453758,
+     "v": "[4K] Hard",
+     "st": 2.41
+    }
+   ]
+  },
+  {
    "id": 2477633,
    "titulo": "Made Of Fire",
    "artista": "Niko",
@@ -3724,6 +3904,40 @@
      "id": 5413063,
      "v": "Incandescent War of the Abyss",
      "st": 3.78
+    }
+   ]
+  },
+  {
+   "id": 2465056,
+   "titulo": "the song of 2024",
+   "artista": "Akiri",
+   "mapper": "O R 3 0",
+   "difs": 4,
+   "estrelas": [
+    1.4,
+    2.68
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5395940,
+     "v": "[4K] Easy",
+     "st": 1.4
+    },
+    {
+     "id": 5396850,
+     "v": "[4K] Nicknem's Normal",
+     "st": 1.91
+    },
+    {
+     "id": 5396811,
+     "v": "[4K] Hard",
+     "st": 2.53
+    },
+    {
+     "id": 5395941,
+     "v": "[4K] Insane",
+     "st": 2.68
     }
    ]
   },
@@ -3958,6 +4172,30 @@
      "id": 5352653,
      "v": "default_diffname",
      "st": 4.75
+    }
+   ]
+  },
+  {
+   "id": 2450653,
+   "titulo": "Tetoris",
+   "artista": "Hiiragi Magnetite",
+   "mapper": "RTrigger",
+   "difs": 2,
+   "estrelas": [
+    1.72,
+    2.52
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5351953,
+     "v": "[4K] Normal",
+     "st": 1.72
+    },
+    {
+     "id": 5351952,
+     "v": "[4K] Hard",
+     "st": 2.52
     }
    ]
   },
@@ -4417,6 +4655,30 @@
      "id": 5280621,
      "v": "*",
      "st": 4.69
+    }
+   ]
+  },
+  {
+   "id": 2425501,
+   "titulo": "Under the scarlet sky pt,2 inst",
+   "artista": "UNDEAD CORPORATION",
+   "mapper": "Umi Sonoda",
+   "difs": 2,
+   "estrelas": [
+    1.37,
+    2
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5697233,
+     "v": "[4K] Sava's Normal",
+     "st": 1.37
+    },
+    {
+     "id": 5590950,
+     "v": "[4K] Sava's Reverie",
+     "st": 2
     }
    ]
   },
@@ -5301,6 +5563,30 @@
    ]
   },
   {
+   "id": 2349208,
+   "titulo": "Overworld Day",
+   "artista": "Scott Lloyd Shelly",
+   "mapper": "keksikosu",
+   "difs": 2,
+   "estrelas": [
+    1.47,
+    2.18
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5054354,
+     "v": "4K Normal",
+     "st": 1.47
+    },
+    {
+     "id": 5054355,
+     "v": "4K Nostalgia",
+     "st": 2.18
+    }
+   ]
+  },
+  {
    "id": 2349092,
    "titulo": "C U Again feat. Mikk Mae (Cartoon vs. Futuristik VIP) (Cut Ver.)",
    "artista": "Cartoon",
@@ -5384,6 +5670,50 @@
      "id": 5041004,
      "v": "Murderer",
      "st": 5.41
+    }
+   ]
+  },
+  {
+   "id": 2339687,
+   "titulo": "Hikaru nara (TV Size)",
+   "artista": "Goose house",
+   "mapper": "Harbyter",
+   "difs": 6,
+   "estrelas": [
+    1.15,
+    2.77
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5026077,
+     "v": "[4K] Beginner",
+     "st": 1.15
+    },
+    {
+     "id": 5026078,
+     "v": "[4K] Easy",
+     "st": 1.48
+    },
+    {
+     "id": 5026080,
+     "v": "[4K] Normal",
+     "st": 1.74
+    },
+    {
+     "id": 5026076,
+     "v": "[4K] Advanced",
+     "st": 1.96
+    },
+    {
+     "id": 5026079,
+     "v": "[4K] Hard",
+     "st": 2.34
+    },
+    {
+     "id": 5025749,
+     "v": "[4K] Insane",
+     "st": 2.77
     }
    ]
   },
@@ -5773,6 +6103,35 @@
    ]
   },
   {
+   "id": 2306539,
+   "titulo": "Heart111",
+   "artista": "yuri",
+   "mapper": "Ainer",
+   "difs": 3,
+   "estrelas": [
+    1.52,
+    2.47
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4948341,
+     "v": "[4K] catzu's normal",
+     "st": 1.52
+    },
+    {
+     "id": 4948342,
+     "v": "[4K] Hard",
+     "st": 2.11
+    },
+    {
+     "id": 4932494,
+     "v": "[4K] ah, mottainai",
+     "st": 2.47
+    }
+   ]
+  },
+  {
    "id": 2303845,
    "titulo": "NERF THIS!",
    "artista": "splitter",
@@ -6156,6 +6515,40 @@
    ]
   },
   {
+   "id": 2274043,
+   "titulo": "Shijima ni Saku",
+   "artista": "MIMI",
+   "mapper": "[TCD] tihung",
+   "difs": 4,
+   "estrelas": [
+    1.23,
+    2.33
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4846594,
+     "v": "[4K] Towards the Dark Sky // Easy",
+     "st": 1.23
+    },
+    {
+     "id": 4846593,
+     "v": "[4K] In the Middle of an Empty Town // Normal",
+     "st": 1.55
+    },
+    {
+     "id": 4846595,
+     "v": "[4K] Walking through the Tranquil Night // Advanced",
+     "st": 1.99
+    },
+    {
+     "id": 4844881,
+     "v": "[4K] Lone Flower Blooming in a Silent Corner of the World // Hard",
+     "st": 2.33
+    }
+   ]
+  },
+  {
    "id": 2273948,
    "titulo": "ABC (feat. Sophia Black)",
    "artista": "Polyphia",
@@ -6181,6 +6574,30 @@
      "id": 4844562,
      "v": "phonetic",
      "st": 5.01
+    }
+   ]
+  },
+  {
+   "id": 2270268,
+   "titulo": "Tick-Tack",
+   "artista": "ILLIT",
+   "mapper": "iiJohn0",
+   "difs": 2,
+   "estrelas": [
+    1.17,
+    1.73
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4855246,
+     "v": "[4K] Normal",
+     "st": 1.17
+    },
+    {
+     "id": 4835424,
+     "v": "[4K] I'll like you",
+     "st": 1.73
     }
    ]
   },
@@ -6593,6 +7010,59 @@
    ]
   },
   {
+   "id": 2214814,
+   "titulo": "FREEDOM DiVE",
+   "artista": "R3 Music Box",
+   "mapper": "FAMoss",
+   "difs": 2,
+   "estrelas": [
+    1.06,
+    1.59
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4692833,
+     "v": "4K Easy",
+     "st": 1.06
+    },
+    {
+     "id": 4692834,
+     "v": "4K Normal",
+     "st": 1.59
+    }
+   ]
+  },
+  {
+   "id": 2212704,
+   "titulo": "Snowy",
+   "artista": "toby fox",
+   "mapper": "_HeLLFly_",
+   "difs": 3,
+   "estrelas": [
+    0.9,
+    1.42
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4688002,
+     "v": "4K Easy",
+     "st": 0.9
+    },
+    {
+     "id": 4688004,
+     "v": "4K Normal",
+     "st": 1.16
+    },
+    {
+     "id": 4688003,
+     "v": "4K Hard",
+     "st": 1.42
+    }
+   ]
+  },
+  {
    "id": 2211868,
    "titulo": "Komodo Dragon",
    "artista": "nicopatty",
@@ -6623,6 +7093,40 @@
      "id": 4685762,
      "v": "Viscous Mastication",
      "st": 3.83
+    }
+   ]
+  },
+  {
+   "id": 2208658,
+   "titulo": "Hitori ja... Issho nara! (TV Size)",
+   "artista": "Trial & Error",
+   "mapper": "DarkeBluu",
+   "difs": 4,
+   "estrelas": [
+    1.24,
+    2.7
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4688272,
+     "v": "[4K] Easy",
+     "st": 1.24
+    },
+    {
+     "id": 4688274,
+     "v": "[4K] Normal",
+     "st": 1.71
+    },
+    {
+     "id": 4677288,
+     "v": "[4K] Hard",
+     "st": 2.23
+    },
+    {
+     "id": 4677285,
+     "v": "[4K] Insane",
+     "st": 2.7
     }
    ]
   },
@@ -6934,6 +7438,64 @@
    ]
   },
   {
+   "id": 2147193,
+   "titulo": "DAN DAN Kokoro Hikareteku (TV Size)",
+   "artista": "FIELD OF VIEW",
+   "mapper": "Kibitz",
+   "difs": 3,
+   "estrelas": [
+    1.49,
+    2.38
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4522921,
+     "v": "[4K] Easy",
+     "st": 1.49
+    },
+    {
+     "id": 4522920,
+     "v": "[4K] Normal",
+     "st": 2.03
+    },
+    {
+     "id": 4522922,
+     "v": "[4K] Tribute",
+     "st": 2.38
+    }
+   ]
+  },
+  {
+   "id": 2133548,
+   "titulo": "Zelda-hime no Thema",
+   "artista": "Koji Kondo",
+   "mapper": "Shiro_122",
+   "difs": 3,
+   "estrelas": [
+    1.06,
+    1.61
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4488332,
+     "v": "4K | Easy",
+     "st": 1.06
+    },
+    {
+     "id": 4492898,
+     "v": "4K | Normal",
+     "st": 1.39
+    },
+    {
+     "id": 4488333,
+     "v": "4K | Relaxing",
+     "st": 1.61
+    }
+   ]
+  },
+  {
    "id": 2124747,
    "titulo": "fake ass bitches (Cut Ver.)",
    "artista": "goreshit",
@@ -7174,6 +7736,74 @@
    ]
   },
   {
+   "id": 2095822,
+   "titulo": "La vaguelette",
+   "artista": "HOYO-MiX",
+   "mapper": "Angki",
+   "difs": 5,
+   "estrelas": [
+    0.78,
+    2.39
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4394504,
+     "v": "[4K] Beginner",
+     "st": 0.78
+    },
+    {
+     "id": 4394506,
+     "v": "[4K] Easy",
+     "st": 0.96
+    },
+    {
+     "id": 4394509,
+     "v": "[4K] Normal",
+     "st": 1.36
+    },
+    {
+     "id": 4394507,
+     "v": "[4K] Hard",
+     "st": 1.84
+    },
+    {
+     "id": 4394505,
+     "v": "[4K] I'll be here always, forever and tomorrow.",
+     "st": 2.39
+    }
+   ]
+  },
+  {
+   "id": 2093768,
+   "titulo": "Graze the Roof (Cut Ver.)",
+   "artista": "Laura Shigihara",
+   "mapper": "HimitsuHiketsu",
+   "difs": 3,
+   "estrelas": [
+    1.59,
+    2.47
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4389855,
+     "v": "[4K] Normal",
+     "st": 1.59
+    },
+    {
+     "id": 4389853,
+     "v": "[4K] Hard",
+     "st": 2.12
+    },
+    {
+     "id": 4389852,
+     "v": "[4K] CRAAAZY!!!!!!",
+     "st": 2.47
+    }
+   ]
+  },
+  {
    "id": 2084909,
    "titulo": "black tar heroin",
    "artista": "fur:trash",
@@ -7243,6 +7873,69 @@
      "id": 4343838,
      "v": "mystery",
      "st": 4.09
+    }
+   ]
+  },
+  {
+   "id": 2071805,
+   "titulo": "Snowman (Cut Ver.)",
+   "artista": "Sia",
+   "mapper": "Flade",
+   "difs": 3,
+   "estrelas": [
+    1.44,
+    2.54
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4337460,
+     "v": "[4K] Normal",
+     "st": 1.44
+    },
+    {
+     "id": 4337429,
+     "v": "[4K] Pairo's Hard",
+     "st": 1.81
+    },
+    {
+     "id": 4335487,
+     "v": "[4K] Let's make a snowman together!",
+     "st": 2.54
+    }
+   ]
+  },
+  {
+   "id": 2069893,
+   "titulo": "Kumitate Koujou",
+   "artista": "TSUNKU",
+   "mapper": "HimitsuHiketsu",
+   "difs": 4,
+   "estrelas": [
+    1.03,
+    2.78
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4331103,
+     "v": "[4K] Easy",
+     "st": 1.03
+    },
+    {
+     "id": 4331105,
+     "v": "[4K] Normal",
+     "st": 1.75
+    },
+    {
+     "id": 4331104,
+     "v": "[4K] Hard",
+     "st": 2.05
+    },
+    {
+     "id": 4331102,
+     "v": "[4K] Assembly",
+     "st": 2.78
     }
    ]
   },
@@ -7320,6 +8013,35 @@
    ]
   },
   {
+   "id": 2045102,
+   "titulo": "Bathtub Mermaid",
+   "artista": "Mili",
+   "mapper": "anatharax",
+   "difs": 3,
+   "estrelas": [
+    1.47,
+    2.14
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4354512,
+     "v": "[4K] Normal",
+     "st": 1.47
+    },
+    {
+     "id": 4281744,
+     "v": "[4K] Advanced",
+     "st": 1.69
+    },
+    {
+     "id": 4268677,
+     "v": "[4K] Morphology",
+     "st": 2.14
+    }
+   ]
+  },
+  {
    "id": 2039455,
    "titulo": "MURDER PLOT",
    "artista": "KORDHELL",
@@ -7354,6 +8076,40 @@
    ]
   },
   {
+   "id": 2037054,
+   "titulo": "How to be mine",
+   "artista": "Ayatsuno Yuni",
+   "mapper": "DenYi",
+   "difs": 4,
+   "estrelas": [
+    1.1,
+    2.29
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4248391,
+     "v": "[4K] Easy",
+     "st": 1.1
+    },
+    {
+     "id": 4248393,
+     "v": "[4K] Normal",
+     "st": 1.46
+    },
+    {
+     "id": 4248770,
+     "v": "[4K] Hard",
+     "st": 1.95
+    },
+    {
+     "id": 4248392,
+     "v": "[4K] Love Guide",
+     "st": 2.29
+    }
+   ]
+  },
+  {
    "id": 2029995,
    "titulo": "Smooth Operator [RICHIE ROZEX REMIX]",
    "artista": "Sade",
@@ -7374,6 +8130,69 @@
      "id": 4230160,
      "v": "A-2 LIGHTS",
      "st": 4.47
+    }
+   ]
+  },
+  {
+   "id": 2008385,
+   "titulo": "the new non non biyori disco groove",
+   "artista": "Moe Shop",
+   "mapper": "Froskya",
+   "difs": 3,
+   "estrelas": [
+    1.28,
+    2.56
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4177919,
+     "v": "[4K] Easy",
+     "st": 1.28
+    },
+    {
+     "id": 4177918,
+     "v": "[4K] AnnouncerF's Normal",
+     "st": 1.78
+    },
+    {
+     "id": 4177920,
+     "v": "[4K] Welcome Home!",
+     "st": 2.56
+    }
+   ]
+  },
+  {
+   "id": 1996262,
+   "titulo": "Hatsukoi (TV Size)",
+   "artista": "Nakanoke no Itsutsugo",
+   "mapper": "Savageeeee",
+   "difs": 4,
+   "estrelas": [
+    1.27,
+    2.52
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4149395,
+     "v": "[4K] Easy",
+     "st": 1.27
+    },
+    {
+     "id": 4149532,
+     "v": "[4K] Normal",
+     "st": 1.68
+    },
+    {
+     "id": 4149531,
+     "v": "[4K] Bluu's Hard",
+     "st": 2.03
+    },
+    {
+     "id": 4148863,
+     "v": "[4K] I Love You",
+     "st": 2.52
     }
    ]
   },
@@ -7628,6 +8447,40 @@
      "id": 3885490,
      "v": "Neuf vies",
      "st": 3.33
+    }
+   ]
+  },
+  {
+   "id": 1866641,
+   "titulo": "Hello/How Are You",
+   "artista": "25-ji, Nightcord de. x Hatsune Miku",
+   "mapper": "DenYi",
+   "difs": 4,
+   "estrelas": [
+    1.17,
+    2.73
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3839748,
+     "v": "[4K] Nicknem's Easy",
+     "st": 1.17
+    },
+    {
+     "id": 3841409,
+     "v": "[4K] Normal",
+     "st": 1.55
+    },
+    {
+     "id": 3839749,
+     "v": "[4K] Sun's Hard",
+     "st": 2.25
+    },
+    {
+     "id": 3839747,
+     "v": "[4K] Halo",
+     "st": 2.73
     }
    ]
   },
@@ -7890,6 +8743,40 @@
    ]
   },
   {
+   "id": 1584031,
+   "titulo": "drop pop candy (Cut Ver.)",
+   "artista": "Reol",
+   "mapper": "Roasted Chicken",
+   "difs": 4,
+   "estrelas": [
+    1.22,
+    2.67
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3235395,
+     "v": "4k easy",
+     "st": 1.22
+    },
+    {
+     "id": 3235397,
+     "v": "4k normal",
+     "st": 1.7
+    },
+    {
+     "id": 3235396,
+     "v": "4k hard",
+     "st": 2.12
+    },
+    {
+     "id": 3235398,
+     "v": "4k dancing heart",
+     "st": 2.67
+    }
+   ]
+  },
+  {
    "id": 1564644,
    "titulo": "Holdin' On (Skrillex and Nero Remix) (Cut Ver.)",
    "artista": "I SEE MONSTAS",
@@ -7920,6 +8807,30 @@
      "id": 3277900,
      "v": "Immortal",
      "st": 3.63
+    }
+   ]
+  },
+  {
+   "id": 1542298,
+   "titulo": "Beginning",
+   "artista": "C418",
+   "mapper": "BIG H ZONDA KIT",
+   "difs": 2,
+   "estrelas": [
+    0.66,
+    0.84
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4233982,
+     "v": "4K | AndreyChomik's Easy",
+     "st": 0.66
+    },
+    {
+     "id": 4233983,
+     "v": "4K | AndreyChomik's Normal",
+     "st": 0.84
     }
    ]
   },
@@ -8657,6 +9568,30 @@
      "id": 1393350,
      "v": "Abyss",
      "st": 5.34
+    }
+   ]
+  },
+  {
+   "id": 629994,
+   "titulo": "ebullient future (Piano Ver.) (TV Size)",
+   "artista": "ELISA",
+   "mapper": "Shad0w1and",
+   "difs": 2,
+   "estrelas": [
+    1.75,
+    2.63
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1331211,
+     "v": "[4K] NM",
+     "st": 1.75
+    },
+    {
+     "id": 1331129,
+     "v": "[4K] HD",
+     "st": 2.63
     }
    ]
   },
