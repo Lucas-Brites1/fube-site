@@ -1,7 +1,7 @@
 // Camada de dados: o resto do site só fala com estas funções. Tudo vem do Supabase do Fube (só leitura),
 // mais a função "account" para entrar e criar conta. Não há dados inventados: sem jogadores, o site diz isso.
 import { CONFIG } from "./config.js";
-import { fpDe, nota } from "./base.js";
+import { nota } from "./base.js";
 import { t, tSe, k } from "./i18n.js";
 
 export const online = () => true;
@@ -26,87 +26,121 @@ async function rpc(nome, corpo = {}, token = null) {
   return r.json();
 }
 
-const NOTA_DB = { XX: "S+", X: "S", A: "A", B: "B", C: "C", D: "D", E: "D" };
+// O ranking por FP (migração 008_ranking_fp): o jogo manda o melhor recorde de cada conta em cada dificuldade para
+// public.fube_bests, que todo mundo lê, e fube_ranking devolve a lista dos 100 primeiros, do maior FP para o menor.
+// O total do jogador soma os recordes do maior para o menor, cada um valendo 5% menos que o anterior.
 
-function jogadorDb(u) {
-  const g = u.grade_counts || [];
+async function rest(caminho) {
+  const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/${caminho}`, { headers: { apikey: CONFIG.supabaseKey } });
+  if (!r.ok) throw new Error(`rest ${caminho.split("?")[0]}: ${r.status}`);
+  return r.json();
+}
+
+const CAMPOS = "map_key,beatmap_id,title,artist,version,stars,accuracy,frenzy,mods,score,max_combo,grade,fp,played_at";
+const LIMITE_RANKING = 100; // o servidor não manda mais que isso
+
+let setDaDif_ = null;
+/** O set do pack que tem essa dificuldade (pelo id do osu!), ou null se o mapa não estiver no site. */
+function setDaDif(id) {
+  if (!setDaDif_) {
+    setDaDif_ = new Map();
+    for (const s of mapas()) for (const d of s.d || []) setDaDif_.set(d.id, s);
+  }
+  return (id && setDaDif_.get(Number(id))) || null;
+}
+
+function jogadaDb(b, nome) {
+  const set = setDaDif(b.beatmap_id);
   return {
-    nome: u.username,
-    rank: u.rank || u.xp_rank || 0,
-    fp: Number(u.xp || 0),
-    precisao: Number(u.accuracy || 0),
-    pontos: Number(u.total_score || 0),
-    nivel: u.level || 1,
-    nivelProgresso: u.level_progress || 0,
-    partidas: u.play_count || 0,
-    tempo: u.play_time_s || 0,
-    comboMax: u.max_combo || 0,
-    notas: { "S+": g[0] || 0, S: g[1] || 0, A: g[2] || 0, B: g[3] || 0, C: g[4] || 0, D: (g[5] || 0) + (g[6] || 0) },
-    entrou: (u.joined_at || 0) * 1000,
-    visto: 0,
-    online: false,
-    historico: null,
+    jogador: nome, setId: set ? set.id : 0, difId: Number(b.beatmap_id) || 0, titulo: b.title, artista: b.artist, versao: b.version,
+    estrelas: Number(b.stars) || 0, pontos: Number(b.score) || 0, precisao: Number(b.accuracy) || 0, combo: b.max_combo || 0,
+    nota: b.grade || nota(b.accuracy), fp: Number(b.fp) || 0, mods: b.mods || "", frenesi: Number(b.frenzy) || 0,
+    quando: Date.parse(b.played_at) || 0,
   };
 }
 
-function jogadaDb(s, nome) {
-  const nt = NOTA_DB[s.grade] || nota(s.accuracy);
-  return {
-    jogador: nome, setId: s.set_id, difId: s.beatmap_id, titulo: s.title, artista: s.artist, versao: s.version,
-    estrelas: s.stars || 0, pontos: s.score, precisao: s.accuracy, combo: s.max_combo, fc: !!s.full_combo,
-    nota: nt, fp: s.xp != null ? Number(s.xp) : fpDe(s.stars || 0, s.accuracy), contagem: s.counts || null,
-    quando: (s.played_at || 0) * 1000,
-  };
+/** Soma do jogo: do maior FP para o menor, cada recorde valendo 95% do anterior (a precisão pesa do mesmo jeito). */
+function somar(jogadas) {
+  let fp = 0, acc = 0, peso = 0;
+  jogadas.forEach((j, i) => { const p = Math.pow(0.95, i); fp += j.fp * p; acc += j.precisao * p; peso += p; });
+  return { fp, precisao: peso ? acc / peso : 0 };
+}
+
+function contarNotas(jogadas) {
+  const n = { "S+": 0, S: 0, A: 0, B: 0, C: 0, D: 0 };
+  for (const j of jogadas) if (j.nota in n) n[j.nota]++; else n.D++;
+  return n;
+}
+
+const jogadorDaLista = (p) => ({ nome: p.name, rank: p.pos || 0, fp: Number(p.fp) || 0, precisao: Number(p.acc) || 0, recordes: p.plays || 0 });
+
+async function listaRanking(limite = LIMITE_RANKING) {
+  const r = await rpc("fube_ranking", { p_limit: limite });
+  return { total: r.total || 0, lista: (r.players || []).map(jogadorDaLista) };
 }
 
 // ---------------------------------------------------------------- consultas
 
-/** Ranking geral. tipo: "fp" (padrão) ou "pontos". */
-export async function ranking(tipo = "fp") {
-  const r = await rpc("rankings", { p_limit: 200 });
-  let lista = (r.users || []).map(jogadorDb);
-  if (tipo === "pontos") lista = lista.sort((a, b) => b.pontos - a.pontos).map((j, i) => ({ ...j, rank: i + 1 }));
-  return { total: r.players || lista.length, lista };
+/** Ranking geral por FP: os 100 primeiros e quantos jogadores têm recorde. */
+export async function ranking() {
+  return listaRanking();
 }
 
 export async function buscarJogadores(q) {
   q = (q || "").trim();
-  {
-    const limpo = q.replace(/[^A-Za-z0-9 _-]/g, "");
-    const url = `${CONFIG.supabaseUrl}/rest/v1/profiles?select=username,xp,joined_at&order=xp.desc&limit=30` +
-      (limpo ? `&username=ilike.*${encodeURIComponent(limpo)}*` : "");
-    const [r, rk] = await Promise.all([
-      fetch(url, { headers: { apikey: CONFIG.supabaseKey } }),
-      rpc("rankings", { p_limit: 200 }).catch(() => ({ users: [] })),
-    ]);
-    if (!r.ok) throw new Error("busca: " + r.status);
-    // posição e precisão vêm do ranking (quem já tem recorde); o resto só tem nome e FP
-    const noRanking = new Map((rk.users || []).map((u) => [u.username.toLowerCase(), jogadorDb(u)]));
-    return (await r.json()).map((p) => noRanking.get(p.username.toLowerCase()) ||
-      { nome: p.username, fp: Number(p.xp || 0), entrou: Date.parse(p.joined_at), rank: 0, precisao: 0 });
-  }
+  const limpo = q.replace(/[^A-Za-z0-9 _-]/g, "");
+  const [perfis, rk] = await Promise.all([
+    rest(`profiles?select=username,joined_at&order=joined_at.desc&limit=60` + (limpo ? `&username=ilike.*${encodeURIComponent(limpo)}*` : "")),
+    listaRanking().catch(() => ({ lista: [] })),
+  ]);
+  // posição, FP e precisão vêm do ranking (quem já tem recorde); quem não tem fica com o nome e a data da conta
+  const noRanking = new Map(rk.lista.map((j) => [j.nome.toLowerCase(), j]));
+  return perfis
+    .map((p) => ({ nome: p.username, fp: 0, precisao: 0, rank: 0, ...noRanking.get(p.username.toLowerCase()), entrou: Date.parse(p.joined_at) || 0 }))
+    .sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9));
 }
 
-/** Perfil completo (melhores e recentes) ou null. */
+/** Perfil (melhores e recentes) ou null. */
 export async function perfil(nome) {
-  const p = await rpc("profile", { p_name: nome });
+  const achados = await rest(`profiles?select=id,username,joined_at&username=ilike.${encodeURIComponent(nome)}&limit=5`);
+  const p = achados.find((x) => x.username.toLowerCase() === String(nome).toLowerCase());
   if (!p) return null;
-  const j = jogadorDb(p);
-  j.rank = p.xp_rank || 0;
-  // o banco manda os melhores por pontos; o site mostra por FP, como na soma
-  j.melhores = (p.best || []).map((s) => jogadaDb(s, j.nome)).sort((a, b) => b.fp - a.fp);
-  j.recentes = (p.recent || []).map((s) => jogadaDb(s, j.nome));
-  return j;
+  const [linhas, rk] = await Promise.all([
+    rest(`fube_bests?select=${CAMPOS}&user_id=eq.${p.id}&order=fp.desc&limit=1000`),
+    listaRanking().catch(() => ({ total: 0, lista: [] })),
+  ]);
+  const melhores = linhas.map((b) => jogadaDb(b, p.username));
+  const soma = somar(melhores);
+  const daLista = rk.lista.find((j) => j.nome.toLowerCase() === p.username.toLowerCase());
+  return {
+    nome: p.username,
+    entrou: Date.parse(p.joined_at) || 0,
+    rank: daLista ? daLista.rank : 0,
+    jogadores: rk.total,
+    fp: daLista ? daLista.fp : soma.fp,
+    precisao: daLista ? daLista.precisao : soma.precisao,
+    recordes: melhores.length,
+    pontos: melhores.reduce((s, j) => s + j.pontos, 0),
+    comboMax: melhores.reduce((m, j) => Math.max(m, j.combo), 0),
+    notas: contarNotas(melhores),
+    melhores,
+    recentes: [...melhores].sort((a, b) => b.quando - a.quando).slice(0, 10),
+  };
 }
 
-/** Placar de uma dificuldade. */
+/** Placar de uma dificuldade: o melhor recorde de cada jogador, do maior FP para o menor. */
 export async function placar(set, dif) {
-  const r = await rpc("map_scores", { p_beatmap_id: dif.id, p_limit: 50 });
-  return (r.scores || []).map((s) => ({
-    rank: s.rank, jogador: s.username, pontos: s.score, precisao: s.accuracy, combo: s.max_combo,
-    nota: NOTA_DB[s.grade] || nota(s.accuracy), fc: !!s.full_combo, fp: fpDe(dif.st, s.accuracy), quando: s.played_at * 1000,
-    contagem: s.counts || null,
-  }));
+  const linhas = await rest(`fube_bests?select=${CAMPOS},profiles(username)&beatmap_id=eq.${dif.id}&order=fp.desc&limit=100`);
+  // a mesma pessoa pode ter dois arquivos da mesma dificuldade (um editado, por exemplo): fica o de maior FP
+  const vistos = new Set();
+  const lista = [];
+  for (const b of linhas) {
+    const nome = b.profiles?.username;
+    if (!nome || vistos.has(nome)) continue;
+    vistos.add(nome);
+    lista.push({ ...jogadaDb(b, nome), rank: lista.length + 1 });
+  }
+  return lista.slice(0, 50);
 }
 
 /** Quantas pessoas jogaram cada set. O online ainda não manda isso, então fica vazio e as listas vão pelos mais novos. */
@@ -116,8 +150,8 @@ export function popularidade() {
 
 export async function estatisticas() {
   try {
-    const r = await rpc("rankings", { p_limit: 1 });
-    return { jogadores: r.players || 0 };
+    const r = await rpc("fube_ranking", { p_limit: 1 });
+    return { jogadores: r.total || 0 };
   } catch {
     return { jogadores: 0 };
   }

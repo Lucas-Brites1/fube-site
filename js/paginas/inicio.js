@@ -1,6 +1,7 @@
 import { html, raw, th, icone, n0, pct, dataCurta, avatar, estiloArte } from "../base.js";
 import { t, tp, k, imgJogo } from "../i18n.js";
 import * as api from "../api.js";
+import { CONFIG } from "../config.js";
 
 import { NOTICIAS } from "../conteudo.js";
 import { megas } from "./baixar.js";
@@ -45,7 +46,7 @@ export default async function inicio(el) {
         <h1 class="lockup"><svg aria-hidden="true"><use href="#i-marca"/></svg>FUBE<span class="so-leitor">${t(", jogo de ritmo 4K")}</span></h1>
         <p class="tag">${th("Jogo de ritmo <b>4K</b> grátis para Windows. Quatro teclas, um cubo de vidro para cada uma, e os mapas 4K da comunidade.")}</p>
         <div class="acoes">
-          <a class="btn btn-prim btn-grande" href="#/baixar">${icone("baixar")} ${t("Baixar para Windows")} <span class="dica">${rel ? tam || "FB1.0" : t("em breve")}</span></a>
+          <a class="btn btn-prim btn-grande" href="#/baixar">${icone("baixar")} ${t("Baixar para Windows")} <span class="dica">${rel ? tam || CONFIG.download.tag : t("em breve")}</span></a>
           <a class="btn btn-sec btn-grande" href="#/como-jogar">${t("Como jogar")}</a>
         </div>
         <p class="meta"><span>${icone("teclado")} ${t("Teclas {0}", "D F J K")}</span><span>${icone("x1")} ${t("X1 online")}</span><span>${icone("editor")} ${t("Editor de mapas")}</span></p>
@@ -104,7 +105,7 @@ export default async function inicio(el) {
       <section class="painel" aria-labelledby="tTop">
         <div class="painel-cab"><h2 id="tTop">${t("Topo do ranking")}</h2><a class="btn-txt" href="#/rankings">${t("Ranking")} ${icone("seta")}</a></div>
         <div class="top-lista">
-          ${top.length ? top.map((j) => html`<a href="#/jogador/${encodeURIComponent(j.nome)}"><span class="pos num">${j.rank}</span>${avatar(j.nome, 34)}<span style="min-width:0"><span class="nm">${j.nome}</span><span class="acc num">${pct(j.precisao)}</span></span><span class="val num">${n0(j.fp)} FP</span></a>`) : html`<p class="fraco" style="padding:18px">${t("Ninguém no ranking ainda. O Fube Beta 1.0 acabou de sair, e os primeiros recordes feitos com conta entram aqui.")}</p>`}
+          ${top.length ? top.map((j) => html`<a href="#/jogador/${encodeURIComponent(j.nome)}"><span class="pos num">${j.rank}</span>${avatar(j.nome, 34)}<span style="min-width:0"><span class="nm">${j.nome}</span><span class="acc num">${pct(j.precisao)}</span></span><span class="val num">${n0(j.fp)} FP</span></a>`) : html`<p class="fraco" style="padding:18px">${t("Ninguém no ranking ainda. Os primeiros recordes feitos com conta entram aqui.")}</p>`}
         </div>
       </section>
     </aside>
@@ -117,7 +118,7 @@ export default async function inicio(el) {
         <p>${t("Um .zip sem instalador. Extraia, abra o Fube.exe, entre com a conta ou jogue sem, e busque mapas direto no jogo.")}</p>
       </div>
       <a class="btn btn-prim btn-grande" href="#/baixar">${icone("baixar")} ${t("Baixar o Fube")} ${tam ? html`<span class="dica">${tam}</span>` : ""}</a>` : html`<div>
-        <h2>${t("O FB1.0 sai já, já")}</h2>
+        <h2>${t("A versão {0} sai já, já", CONFIG.download.tag)}</h2>
         <p>${tp(sets.length, "Vai ser um .zip sem instalador: extrair, abrir o Fube.exe e jogar. Os {0} mapas desta página você busca direto no jogo.")}</p>
       </div>
       <a class="btn btn-prim btn-grande" href="#/baixar">${icone("baixar")} ${t("Ver o download")}</a>`}

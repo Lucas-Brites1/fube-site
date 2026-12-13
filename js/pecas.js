@@ -1,7 +1,7 @@
 // Peças repetidas entre páginas: cabeçalho com arte, cartão de mapa, linha de recorde, avisos e imagens das notícias.
 import {
   html, raw, th, icone, n0, n1, pct, imgCapa, estiloArte, varArte, pontosDif, faixaEstrelas, chipStatus, chipNota,
-  corNivel, duracao, ha, estrelas,
+  corNivel, duracao, ha, estrelas, nx, nomesMods, multMods,
 } from "./base.js";
 import * as api from "./api.js";
 import { CONFIG } from "./config.js";
@@ -40,19 +40,26 @@ export function cartaoMapa(s) {
   </a>`;
 }
 
-/** Uma jogada (recorde) com a capa do mapa, nota, precisão e FP. peso = fator da soma (0,95^i). */
+/** Os mods de um recorde em texto ("Oculto + Dobro"), na cor dos mods do jogo. Vazio sem mods. */
+export function textoMods(codigos) {
+  const nomes = nomesMods(codigos);
+  return nomes ? html`<span class="mods-txt" title="${t("Mods: ×{0} no FP", nx(multMods(codigos)))}">${nomes}</span>` : "";
+}
+
+/** Uma jogada (recorde) com a capa do mapa, nota, precisão e FP. peso = fator da soma (0,95^i). Mapa fora do site: sem link. */
 export function linhaJogada(j, { peso = null, agora = api.agora() } = {}) {
   const set = api.mapa(j.setId);
   const cor = corNivel(j.estrelas);
-  return html`<a class="jogada" href="#/mapas/${j.setId}?d=${j.difId}">
-    <span class="mini">${imgCapa(set || { id: j.setId, t: j.titulo, d: [{ st: j.estrelas }] }, { w: 160, h: 90 })}</span>
+  const mods = textoMods(j.mods);
+  const dentro = html`
+    <span class="mini">${imgCapa(set || { id: 0, t: j.titulo, d: [{ st: j.estrelas }] }, { w: 160, h: 90 })}</span>
     <span style="min-width:0">
       <span class="tt">${j.titulo}</span>
-      <span class="sub"><span class="st" style="color:${cor}">${n1(j.estrelas)}★</span> ${j.versao} · ${j.artista} · ${ha(j.quando, agora)}</span>
+      <span class="sub"><span class="st" style="color:${cor}">${n1(j.estrelas)}★</span> ${j.versao} · ${j.artista}${mods ? html` · ${mods}` : ""} · ${ha(j.quando, agora)}</span>
     </span>
     <span class="nota-col">${chipNota(j.nota)}</span>
-    <span class="vals num"><b>${n0(j.fp)} FP</b><small>${pct(j.precisao)}${peso != null ? html` · ${t("vale {0}", n0(j.fp * peso))}` : ""}</small></span>
-  </a>`;
+    <span class="vals num"><b>${n0(j.fp)} FP</b><small>${pct(j.precisao)}${peso != null ? html` · ${t("vale {0}", n0(j.fp * peso))}` : ""}</small></span>`;
+  return set ? html`<a class="jogada" href="#/mapas/${set.id}?d=${j.difId}">${dentro}</a>` : html`<div class="jogada">${dentro}</div>`;
 }
 
 export { estrelas };

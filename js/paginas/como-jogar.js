@@ -1,4 +1,4 @@
-import { html, raw, th, esc, icone, tecla, n0, n1, nx, pct, pctx, janelas, JULG, fpDe, nota, chipNota, corNivel, PONTOS_JULG, FRENESI, pontosMax } from "../base.js";
+import { html, raw, th, esc, icone, tecla, n0, n1, nx, pct, pctx, janelas, JULG, fpDe, nota, chipNota, corNivel, PONTOS_JULG, FRENESI, pontosMax, MODS, multMods } from "../base.js";
 import { t, k, cultura, imgJogo } from "../i18n.js";
 import { Pista } from "../pista.js";
 import { cabecalho } from "../pecas.js";
@@ -12,6 +12,7 @@ const SECOES = [
   ["pontos", k("Pontos")],
   ["frenesi", k("Frenesi")],
   ["fp", k("FP e ranking")],
+  ["mods", k("Mods")],
   ["velocidade", k("Velocidade e offset")],
   ["atalhos", k("Atalhos")],
   ["mais", k("X1, coleções e editor")],
@@ -25,6 +26,14 @@ const ATALHOS = [
   [k("Biblioteca"), "F4 · F5 · F7", k("favorito · guardar em… · playlists")], [k("Qualquer tela"), "F1", k("Ajustes (Tab gira as faces)")],
   [k("Qualquer tela"), k("Alt + roda"), k("volume (o cubo do canto)")], [k("Partida"), "Esc", k("pausa")], [k("Partida"), "+ −", k("velocidade")],
   [k("Partida"), k("Espaço"), k("solta o frenesi")], [k("Resultados"), "R", k("joga de novo")], [k("Qualquer tela"), "F8", "X1"], [k("Biblioteca"), "Ctrl E", k("editor de mapas")],
+  [k("Biblioteca"), "Ctrl M", k("mods")], [k("Fora da partida"), "F10", k("jogadores online e conversa")],
+];
+// [código, o que faz] na ordem do seletor do jogo (os textos são os do jogo)
+const MODS_TEXTO = [
+  ["OC", k("As notas somem antes de chegar.")], ["NB", k("Uma fumaça no meio do caminho esconde as notas.")],
+  ["PU", k("As notas só acendem na batida.")], ["MI", k("Notas falsas que se estilhaçam no caminho.")],
+  ["EB", k("Cada nota nasce em outra coluna e rola até a dela.")], ["DA", k("A cada 8 compassos as colunas giram um passo.")],
+  ["DB", k("A música toca a 1,5× com o mesmo tom.")], ["VD", k("Um erro e o cubo quebra.")],
 ];
 const TECLAS_TRADUZIDAS = new Set(["1 a 7", "Alt + roda", "Espaço"]);
 
@@ -122,7 +131,8 @@ export default async function comoJogar(el) {
 
         <section class="cj-sec" id="fp">
           <h2>${t("FP e ranking")}</h2>
-          <p>${th("FP (Fube Points) saem dos recordes. Cada recorde vale <strong>26,6 × estrelas<sup>2,1</sup> × ((precisão − 75%) ÷ 25%)<sup>2,2</sup> × (1 + 0,3 × frenesi)</strong>, onde <strong>frenesi</strong> é a parte do mapa jogada com ele aceso, pesada pelas partes agitadas (0 a 100%). O total soma do melhor para o pior, <strong>cada um valendo 5% menos que o anterior</strong>. Só o melhor de cada mapa conta.")}</p>
+          <p>${th("FP (Fube Points) saem dos recordes. Cada recorde vale <strong>26,6 × estrelas<sup>2,1</sup> × ((precisão − 75%) ÷ 25%)<sup>2,2</sup> × (1 + 0,3 × frenesi) × mods</strong>, onde <strong>frenesi</strong> é a parte do mapa jogada com ele aceso, pesada pelas partes agitadas (0 a 100%), e <strong>mods</strong> é o multiplicador dos mods ligados (1 sem mods). O total soma do melhor para o pior, <strong>cada um valendo 5% menos que o anterior</strong>. Só o melhor de cada mapa conta.")}</p>
+          <p>${th("Quem joga com a conta entra no <strong>ranking global</strong>, que o jogo abre pelo cubo Ranking do menu e o site mostra em <a href=\"#/rankings\">Rankings</a>. Os recordes que já estavam no PC sobem na primeira vez que você entra na conta.")}</p>
           <p>${th("Num mapa de 3,5★, 98% com o frenesi o mapa todo dá <strong>{0} FP</strong> e 100% dá <strong>{1} FP</strong>. Sem o frenesi, os mesmos 98% dão {2}.", n0(fpDe(3.5, 0.98, 1)), n0(fpDe(3.5, 1, 1)), n0(fpDe(3.5, 0.98, 0)))}</p>
           <div class="rolagem"><table class="tab-simples">
             <thead><tr><th>${t("Frenesi o mapa todo")}</th>${ACCS.map((a) => html`<th class="num">${pctx(a)}</th>`)}</tr></thead>
@@ -133,9 +143,20 @@ export default async function comoJogar(el) {
               <label><span class="lin">${t("Estrelas do mapa")} <b class="num" id="vSt"></b></span><input type="range" id="cSt" min="1" max="9" step="0.05" value="3.5"></label>
               <label><span class="lin">${t("Precisão")} <b class="num" id="vAcc"></b></span><input type="range" id="cAcc" min="0.75" max="1" step="0.0005" value="0.98"></label>
               <label><span class="lin">${t("Frenesi aceso")} <b class="num" id="vFr"></b></span><input type="range" id="cFr" min="0" max="1" step="0.01" value="1"></label>
+              <div class="calc-mods"><span class="lin">${t("Mods")} <b class="num" id="vMods"></b></span><div class="pilulas" id="cMods" role="group" aria-label="${t("Mods")}">${MODS_TEXTO.map(([c]) => html`<button type="button" class="pilula" data-mod="${c}" aria-pressed="false">${t(MODS[c][0])}</button>`)}</div></div>
             </div>
             <div class="res"><b class="num" id="vFp"></b><span>${t("FP deste recorde")}</span><span id="vSem"></span><div id="vNota"></div></div>
           </div>
+        </section>
+
+        <section class="cj-sec" id="mods">
+          <h2>${t("Mods")}</h2>
+          <p>${th("Na seleção de músicas, {0} abre os mods. Cada mod deixa o mapa mais difícil de um jeito e multiplica os pontos e o FP. Ligados juntos, os multiplicadores se multiplicam: Oculto com Dobro vale <strong>×{1}</strong>, e todos os que combinam chegam a <strong>×{2}</strong>. Oculto e Pulso não combinam. Com Dobro a música fica mais rápida, mas as estrelas do mapa não mudam.", tecla("Ctrl M"), nx(multMods("OC DB")), nx(multMods("NB PU MI EB DA DB VD")))}</p>
+          <div class="rolagem"><table class="tab-simples">
+            <thead><tr><th>${t("Mod")}</th><th class="num">FP</th><th>${t("O que faz")}</th></tr></thead>
+            <tbody>${MODS_TEXTO.map(([c, txt]) => html`<tr><td><b class="mods-txt">${t(MODS[c][0])}</b></td><td class="num">×${nx(MODS[c][1])}</td><td>${t(txt)}</td></tr>`)}</tbody>
+          </table></div>
+          <p class="mais-fraco">${t("Os mods ficam ligados até fechar o jogo e aparecem no recorde, no placar do mapa e no perfil.")}</p>
         </section>
 
         <section class="cj-sec" id="velocidade">
@@ -183,20 +204,33 @@ export default async function comoJogar(el) {
   el.querySelectorAll(".cj-sec").forEach((s) => spy.observe(s));
 
   // calculadora de FP
-  const cSt = $("#cSt"), cAcc = $("#cAcc"), cFr = $("#cFr");
+  const cSt = $("#cSt"), cAcc = $("#cAcc"), cFr = $("#cFr"), cMods = $("#cMods");
+  const modsLigados = () => [...cMods.querySelectorAll("button[aria-pressed=true]")].map((b) => b.dataset.mod).join(" ");
   const calc = () => {
-    const st = parseFloat(cSt.value), acc = parseFloat(cAcc.value), fr = parseFloat(cFr.value);
+    const st = parseFloat(cSt.value), acc = parseFloat(cAcc.value), fr = parseFloat(cFr.value), mods = modsLigados();
+    $("#vMods").textContent = "×" + nx(multMods(mods));
     $("#vSt").textContent = n1(st) + "★";
     $("#vSt").style.color = corNivel(st);
     $("#vAcc").textContent = pct(acc);
     $("#vFr").textContent = pctx(fr);
-    $("#vFp").textContent = n0(fpDe(st, acc, fr));
-    $("#vSem").textContent = t("sem frenesi: {0}", n0(fpDe(st, acc, 0)));
+    $("#vFp").textContent = n0(fpDe(st, acc, fr, mods));
+    $("#vSem").textContent = t("sem frenesi: {0}", n0(fpDe(st, acc, 0, mods)));
     $("#vNota").innerHTML = String(chipNota(nota(acc)));
   };
   cSt.addEventListener("input", calc);
   cAcc.addEventListener("input", calc);
   cFr.addEventListener("input", calc);
+  // Oculto e Pulso não combinam: ligar um desliga o outro, como no jogo
+  cMods.addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-mod]");
+    if (!b) return;
+    const liga = b.getAttribute("aria-pressed") !== "true";
+    const outro = { OC: "PU", PU: "OC" }[b.dataset.mod];
+    if (liga && outro) { const o = cMods.querySelector(`[data-mod=${outro}]`); o.setAttribute("aria-pressed", "false"); o.classList.remove("on"); }
+    b.setAttribute("aria-pressed", String(liga));
+    b.classList.toggle("on", liga);
+    calc();
+  });
   calc();
 
   // pista de treino

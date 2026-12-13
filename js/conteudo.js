@@ -100,6 +100,18 @@ export const NOTICIAS = [
 
 export const CHANGELOG = [
   {
+    data: "2026-12-13", build: k("Online e mods"), itens: [
+      ["novo", k("Online: lista de jogadores online (F10), conversa cifrada de ponta a ponta, Fubot, assistir partidas ao vivo, amigos e bloqueios.")],
+      ["novo", k("Ranking global de verdade: quem joga com a conta entra na lista dos 100 primeiros por FP, no cubo Ranking do menu e aqui no site.")],
+      ["novo", k("Mods: Oculto, Neblina, Pulso, Miragem, Embaralhar, Dado, Dobro e Vidro, cada um com um multiplicador de FP. Ctrl+M na seleção de músicas.")],
+      ["melhorou", k("Os recordes que já estão no PC sobem para o ranking na primeira vez que você entra na conta.")],
+      ["melhorou", k("Busca e filtros mais compactos, com botões para buscar por mapper, artista e outros campos.")],
+      ["melhorou", k("HUD da partida sem painéis, com o FP da partida ao vivo.")],
+      ["melhorou", k("Editor: tap de BPM na aba Tempo (tecla T).")],
+      ["corrigido", k("O jogo usa DirectX 11, porque com o 12 ele às vezes caía ao fechar em placas AMD.")],
+    ],
+  },
+  {
     data: "2026-12-12", build: k("Pontuação"), itens: [
       ["novo", k("Pontos sem teto: PERFEITO vale 1000 × o combo (até ×11) × 2 com o frenesi aceso.")],
       ["novo", k("Frenesi dura enquanto você acertar; com 98,5% sem errar, a primeira ativação vai até o fim.")],

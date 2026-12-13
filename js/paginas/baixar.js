@@ -40,7 +40,7 @@ export default async function baixar(el) {
           ? html`<a class="btn btn-prim btn-grande" href="${rel.url}">${icone("baixar")} ${t("Baixar {0}", arquivo)} ${tam ? html`<span class="dica">${tam}</span>` : ""}</a>
                  ${rel.sha256 ? html`<p class="hash"><span>SHA-256</span><code>${rel.sha256}</code></p>` : ""}`
           : html`<button class="btn btn-prim btn-grande" type="button" disabled>${icone("baixar")} ${t("Saindo do forno")}</button>
-                 <div class="aviso" role="note">${icone("info")}<span><b>${t("O FB1.0 ainda está sendo empacotado.")}</b> ${t("O botão acima liga sozinho assim que o .zip for publicado. Volte daqui a pouco.")}</span></div>`}
+                 <div class="aviso" role="note">${icone("info")}<span><b>${t("A versão {0} ainda está sendo empacotada.", dl.tag)}</b> ${t("O botão acima liga sozinho assim que o .zip for publicado. Volte daqui a pouco.")}</span></div>`}
         <p class="fraco" style="font-size:14.5px">${t("Última mudança:")} <a class="btn-txt" href="#/changelog">${t(ultimo.build)} · ${t(ultimo.itens[0][1])}</a></p>
       </section>
       <section class="painel" aria-labelledby="tReq">

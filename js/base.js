@@ -1,5 +1,5 @@
 // Utilidades do site: HTML seguro, números e datas na língua escolhida, cores do Fube, FP, janelas de acerto, capas e avatares.
-import { t, tp, texto, preencher, cultura, lingua } from "./i18n.js";
+import { t, tp, k, texto, preencher, cultura, lingua } from "./i18n.js";
 
 // ---------------------------------------------------------------- HTML seguro
 
@@ -179,14 +179,29 @@ export function corNota(g) {
 export const FP = { escala: 26.6, potEstrelas: 2.1, piso: 0.75, potPrecisao: 2.2, frenesi: 0.3 };
 
 /**
- * FP de um recorde: 26,6 × estrelas^2,1 × ((precisão − 75%) ÷ 25%)^2,2 × (1 + 0,3 × frenesi), com frenesi = parte do
- * mapa jogada com o frenesi aceso (0 a 1, as partes agitadas pesam mais). 3,5★: 98% ≈ 400, 100% ≈ 480.
+ * Os mods (Core/Mods.cs no jogo e private.fube_mods_mult no servidor): código guardado no recorde → [nome, multiplicador].
+ * Oculto e Pulso não combinam; o resto empilha (até ×1,79).
  */
-export function fpDe(st, acc, frenesi = 0) {
+export const MODS = {
+  OC: [k("Oculto"), 1.06], NB: [k("Neblina"), 1.06], PU: [k("Pulso"), 1.08], MI: [k("Miragem"), 1.06],
+  EB: [k("Embaralhar"), 1.08], DA: [k("Dado"), 1.05], DB: [k("Dobro"), 1.25], VD: [k("Vidro"), 1.04],
+};
+/** Os códigos de um recorde ("OC DB", "oc+db"…), sem repetidos e só os que existem. */
+export const codigosMods = (txt) => [...new Set(String(txt || "").toUpperCase().split(/[\s,+]+/))].filter((c) => MODS[c]);
+/** O multiplicador de FP e pontos: o produto dos mods ligados (1 sem mods). Aceita os códigos ou já o número. */
+export const multMods = (mods) => (typeof mods === "number" ? mods : codigosMods(mods).reduce((m, c) => m * MODS[c][1], 1));
+/** "Oculto + Dobro", na língua escolhida. */
+export const nomesMods = (txt) => codigosMods(txt).map((c) => t(MODS[c][0])).join(" + ");
+
+/**
+ * FP de um recorde: 26,6 × estrelas^2,1 × ((precisão − 75%) ÷ 25%)^2,2 × (1 + 0,3 × frenesi) × mods, com frenesi = parte
+ * do mapa jogada com o frenesi aceso (0 a 1, as partes agitadas pesam mais). 3,5★: 98% ≈ 400, 100% ≈ 480.
+ */
+export function fpDe(st, acc, frenesi = 0, mods = 1) {
   if (!(st > 0)) return 0;
   const a = Math.min(1, Math.max(0, (acc - FP.piso) / (1 - FP.piso)));
   const f = Math.min(1, Math.max(0, frenesi || 0));
-  return FP.escala * Math.pow(st, FP.potEstrelas) * Math.pow(a, FP.potPrecisao) * (1 + FP.frenesi * f);
+  return FP.escala * Math.pow(st, FP.potEstrelas) * Math.pow(a, FP.potPrecisao) * (1 + FP.frenesi * f) * multMods(mods);
 }
 
 // ---------------------------------------------------------------- pontos e frenesi (Core/ScoreState.cs e Core/Frenzy.cs)

@@ -32,20 +32,19 @@ export default async function jogadores(el, { busca }) {
     const agora = api.agora();
     $("#res").innerHTML = lista.length
       ? String(html`<div class="rolagem"><table class="tabela">
-        <thead><tr><th>#</th><th>${t("Jogador")}</th><th class="d">${t("Precisão")}</th><th class="d some-cel">${t("Partidas")}</th><th class="d some-cel">${t("Nível")}</th><th class="d some-cel">${t("Entrou")}</th><th class="d">FP</th></tr></thead>
+        <thead><tr><th>#</th><th>${t("Jogador")}</th><th class="d">${t("Precisão")}</th><th class="d some-cel">${t("Recordes")}</th><th class="d some-cel">${t("Entrou")}</th><th class="d">FP</th></tr></thead>
         <tbody>${lista.slice(0, 60).map((j) => html`<tr class="linha" data-href="#/jogador/${encodeURIComponent(j.nome)}">
           <td class="pos num ${j.rank && j.rank <= 3 ? "top" : ""}">${j.rank ? "#" + n0(j.rank) : "—"}</td>
           <td><a class="jog" href="#/jogador/${encodeURIComponent(j.nome)}">${avatar(j.nome, 30)}${j.nome}${j.online ? html`<i class="luzinha" title="${t("online agora")}"></i>` : ""}</a></td>
           <td class="d num">${j.precisao ? pct(j.precisao) : "—"}</td>
-          <td class="d num fraco some-cel">${j.partidas != null ? n0(j.partidas) : "—"}</td>
-          <td class="d num fraco some-cel">${j.nivel ? n0(j.nivel) : "—"}</td>
+          <td class="d num fraco some-cel">${j.recordes ? n0(j.recordes) : "—"}</td>
           <td class="d fraco some-cel">${j.entrou ? ha(j.entrou, agora) : "—"}</td>
           <td class="d forte num">${n0(j.fp)}</td>
         </tr>`)}</tbody></table></div>
         ${lista.length > 60 ? html`<p class="fraco" style="margin-top:12px;font-size:14px">${t("Mostrando {0} de {1}. Digite mais do nome para afunilar.", n0(60), n0(lista.length))}</p>` : ""}`)
       : q
         ? String(html`<div class="vazio painel">${raw(glifoCubo())}<b>${t("Ninguém com “{0}”", q)}</b><span>${t("Confira o nome. Um pedaço dele também serve.")}</span></div>`)
-        : String(html`<div class="vazio painel">${raw(glifoCubo())}<b>${t("Ainda não há jogadores")}</b><span>${t("O Fube Beta 1.0 acabou de sair. As contas aparecem aqui assim que alguém cria uma, no jogo ou no site.")}</span><a class="btn btn-sec" href="#/criar-conta">${t("Criar conta")}</a></div>`);
+        : String(html`<div class="vazio painel">${raw(glifoCubo())}<b>${t("Ainda não há jogadores")}</b><span>${t("As contas aparecem aqui assim que alguém cria uma, no jogo ou no site.")}</span><a class="btn btn-sec" href="#/criar-conta">${t("Criar conta")}</a></div>`);
   }
 
   el.addEventListener("click", (e) => {

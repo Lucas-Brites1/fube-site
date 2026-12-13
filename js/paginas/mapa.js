@@ -1,6 +1,6 @@
 import { html, raw, th, icone, n0, n1, n2, pct, pctx, corNivel, duracao, chipStatus, chipNota, avatar, janelas, JULG, params, ha, glifoCubo, estiloArte, cuboMini, fpDe, pontosMax } from "../base.js";
 import * as api from "../api.js";
-import { linkNoJogo } from "../pecas.js";
+import { linkNoJogo, textoMods } from "../pecas.js";
 import { t, tp } from "../i18n.js";
 
 export default async function mapa(el, { args, busca }) {
@@ -142,7 +142,7 @@ export default async function mapa(el, { args, busca }) {
       <div class="placar-topo">
         <span class="pos1 num">#1</span>
         ${avatar(um.jogador, 52)}
-        <span class="quem"><b><a href="#/jogador/${encodeURIComponent(um.jogador)}">${um.jogador}</a></b><small>${ha(um.quando, agora)}${um.fc ? html` · <span class="mint">${t("sem erros")}</span>` : ""}</small></span>
+        <span class="quem"><b><a href="#/jogador/${encodeURIComponent(um.jogador)}">${um.jogador}</a></b><small>${ha(um.quando, agora)}${um.mods ? html` · ${textoMods(um.mods)}` : ""}</small></span>
         <div class="vals num">
           <div><span class="rot-v">${t("Pontos")}</span><b>${n0(um.pontos)}</b></div>
           <div><span class="rot-v">${t("Precisão")}</span><b>${pct(um.precisao)}</b></div>
@@ -153,17 +153,16 @@ export default async function mapa(el, { args, busca }) {
       </div>
       <div class="rolagem placar-tab"><table class="tabela">
         <thead><tr><th>#</th><th>${t("Jogador")}</th><th>${t("Nota")}</th><th class="d">${t("Pontos")}</th><th class="d">${t("Precisão")}</th><th class="d some-cel">${t("Combo")}</th>
-          ${JULG.map((j) => html`<th class="d jz some-cel" style="--c:${j.cor}">${j.nome}</th>`)}
-          <th class="d some-cel">FP</th><th class="d some-cel">${t("Quando")}</th></tr></thead>
+          <th class="some-cel">${t("Mods")}</th><th class="d">FP</th><th class="d some-cel">${t("Quando")}</th></tr></thead>
         <tbody>${lista.slice(0, 50).map((j) => html`<tr class="linha ${j.jogador.toLowerCase() === eu ? "eu" : ""}" data-href="#/jogador/${encodeURIComponent(j.jogador)}">
           <td class="pos num ${j.rank <= 3 ? "top" : ""}">${j.rank}</td>
           <td><a class="jog" href="#/jogador/${encodeURIComponent(j.jogador)}">${avatar(j.jogador, 28)}${j.jogador}</a></td>
           <td>${chipNota(j.nota)}</td>
-          <td class="d forte num">${n0(j.pontos)}</td>
+          <td class="d num">${n0(j.pontos)}</td>
           <td class="d num">${pct(j.precisao)}</td>
-          <td class="d num some-cel">${n0(j.combo)}x${j.fc ? html` <span class="mint" title="${t("sem erros")}">FC</span>` : ""}</td>
-          ${(j.contagem || [null, null, null, null, null, null]).map((c, i) => html`<td class="d num jz some-cel" style="${c === 0 ? "color:var(--text-3)" : i === 5 && c ? "color:var(--danger)" : ""}">${c == null ? "—" : n0(c)}</td>`)}
-          <td class="d num some-cel">${n0(j.fp)}</td>
+          <td class="d num some-cel">${n0(j.combo)}x</td>
+          <td class="some-cel">${textoMods(j.mods) || html`<span class="fraco">—</span>`}</td>
+          <td class="d forte num">${n0(j.fp)}</td>
           <td class="d fraco some-cel">${ha(j.quando, agora)}</td>
         </tr>`)}</tbody></table></div>`);
     }
