@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1186" viewBox="329 285 589 682" role="img" aria-labelledby="title">
+  <!-- A marca do Fube, as mesmas curvas de fube-logo.svg, com as peças nomeadas (é a geometria de UI/FubeMark.cs).
+       contorno: o cubo branco que forma o F (furo no topo, regra evenodd).
+       face-cima: a face verde de cima (a cor da marca).
+       face-lado: a face verde do lado, um tom mais fundo, como lado de cubo. -->
+  <title id="title">Fube — marca</title>
+  <path id="contorno" fill="#F2F2F6" fill-rule="evenodd" d="M 599 299 Q 623 283 648 296 L 888 437 Q 918 454 918 474 L 918 532 Q 918 544 903 553 L 680 678 Q 669 685 669 696 L 669 745 L 882 625 Q 907 612 907 635 L 907 710 Q 907 720 896 726 L 679 850 Q 669 856 669 868 L 669 933 Q 669 942 656 950 L 640 959 Q 623 969 607 959 L 581 944 Q 565 935 565 919 L 565 648 Q 565 634 553 625 L 345 506 Q 329 496 329 479 Q 329 458 349 445 Z M 419 473 L 612 360 Q 624 353 636 360 L 839 473 L 623 599 Z"/>
+  <path id="face-lado" fill="#11D78C" d="M 335 554 L 500 654 Q 514 663 514 676 L 514 901 L 354 807 Q 335 796 335 777 Z"/>
+  <path id="face-cima" fill="#14F7A1" d="M 496 489 L 611 421 Q 625 412 638 420 L 758 490 L 638 559 Q 625 567 614 559 Z"/>
+</svg>

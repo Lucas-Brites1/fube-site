@@ -1,0 +1,7 @@
+# Fica fora do repositório público: capturas de revisão, notas internas e estado de ferramentas
+capturas/
+docs/
+.impeccable/
+PRODUCT.md
+DESIGN.md
+*.log

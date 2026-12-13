@@ -1,0 +1,3012 @@
+{
+ "nome": "Pack inicial",
+ "versao": "2026-12-13",
+ "total": 273,
+ "tamanhoMB": 1537,
+ "fonte": "mirror",
+ "sets": [
+  {
+   "id": 2667098,
+   "titulo": "Deep End (HardTekk)",
+   "artista": "Foushe",
+   "mapper": "Patr1Ku",
+   "difs": 1,
+   "estrelas": [
+    3.23,
+    3.23
+   ]
+  },
+  {
+   "id": 2666427,
+   "titulo": "Cognitive Boundary",
+   "artista": "LLOOLLEER",
+   "mapper": "[TCD] Dzar03",
+   "difs": 1,
+   "estrelas": [
+    3.74,
+    3.74
+   ]
+  },
+  {
+   "id": 2666367,
+   "titulo": "Rapture Storm",
+   "artista": "NieN, LEVEL NINE",
+   "mapper": "RhofrQofr",
+   "difs": 5,
+   "estrelas": [
+    1.95,
+    4.45
+   ]
+  },
+  {
+   "id": 2665579,
+   "titulo": "Back To The Gate",
+   "artista": "DJ SHARPNEL",
+   "mapper": "SlashQwerty",
+   "difs": 6,
+   "estrelas": [
+    2.68,
+    5.42
+   ]
+  },
+  {
+   "id": 2665524,
+   "titulo": "FARTANIA 2",
+   "artista": "ASTXR  VESUVY  MC ETERNA",
+   "mapper": "tep",
+   "difs": 1,
+   "estrelas": [
+    3.77,
+    3.77
+   ]
+  },
+  {
+   "id": 2665290,
+   "titulo": "Let Live",
+   "artista": "Of Mice & Men",
+   "mapper": "kkaizo",
+   "difs": 1,
+   "estrelas": [
+    3.53,
+    3.53
+   ]
+  },
+  {
+   "id": 2665226,
+   "titulo": "Signal feat. Such",
+   "artista": "rejection",
+   "mapper": "Tr3y",
+   "difs": 7,
+   "estrelas": [
+    0.97,
+    6.18
+   ]
+  },
+  {
+   "id": 2665020,
+   "titulo": "Desultory Signals",
+   "artista": "technoplanet",
+   "mapper": "DMKOUS",
+   "difs": 4,
+   "estrelas": [
+    1.52,
+    5.46
+   ]
+  },
+  {
+   "id": 2663078,
+   "titulo": "Bring Me To Life",
+   "artista": "Evanescence",
+   "mapper": "P45ta",
+   "difs": 1,
+   "estrelas": [
+    4.13,
+    4.13
+   ]
+  },
+  {
+   "id": 2661576,
+   "titulo": "NIE ZATRZYMASZ MNIE (lxv47 Frenchcore remix)",
+   "artista": "Jula",
+   "mapper": "cool catgirl",
+   "difs": 3,
+   "estrelas": [
+    3.84,
+    5.47
+   ]
+  },
+  {
+   "id": 2658773,
+   "titulo": "My Love (takehirotei remix)",
+   "artista": "Kuba Oms",
+   "mapper": "Lott",
+   "difs": 1,
+   "estrelas": [
+    3.28,
+    3.28
+   ]
+  },
+  {
+   "id": 2648681,
+   "titulo": "Training Menu (Activity Selection)",
+   "artista": "Toru Minegishi, Manaka Tominaga, Shiho Fujii",
+   "mapper": "YunoMaya",
+   "difs": 3,
+   "estrelas": [
+    1.81,
+    3.03
+   ]
+  },
+  {
+   "id": 2643833,
+   "titulo": "RARARA",
+   "artista": "sheirara",
+   "mapper": "Pyra-san",
+   "difs": 5,
+   "estrelas": [
+    1.1,
+    3.96
+   ]
+  },
+  {
+   "id": 2641034,
+   "titulo": "why is miku like this",
+   "artista": "tommy. & bbno$",
+   "mapper": "-Enma-",
+   "difs": 5,
+   "estrelas": [
+    2.07,
+    5.35
+   ]
+  },
+  {
+   "id": 2640865,
+   "titulo": "MYxFLAVORxDAYS! feat. GUMI (Short Ver.)",
+   "artista": "Trial & Error",
+   "mapper": "Hivie",
+   "difs": 4,
+   "estrelas": [
+    1.28,
+    3.47
+   ]
+  },
+  {
+   "id": 2640112,
+   "titulo": "Feel The Melody",
+   "artista": "S3RL feat. Sara",
+   "mapper": "menphiss",
+   "difs": 3,
+   "estrelas": [
+    3.14,
+    4.41
+   ]
+  },
+  {
+   "id": 2636249,
+   "titulo": "End of an Era (Hyper)",
+   "artista": "Simon Safhalter",
+   "mapper": "keksikosu",
+   "difs": 4,
+   "estrelas": [
+    2.4,
+    4.69
+   ]
+  },
+  {
+   "id": 2625613,
+   "titulo": "Sis puella magica!",
+   "artista": "Kajiura Yuki",
+   "mapper": "trooperr",
+   "difs": 4,
+   "estrelas": [
+    1.09,
+    1.88
+   ]
+  },
+  {
+   "id": 2622807,
+   "titulo": "Fucking Machine",
+   "artista": "Ata",
+   "mapper": "P45ta",
+   "difs": 2,
+   "estrelas": [
+    3.71,
+    4.53
+   ]
+  },
+  {
+   "id": 2621493,
+   "titulo": "Pretty Girl Rock",
+   "artista": "Keri Hilson",
+   "mapper": "PinkXT",
+   "difs": 1,
+   "estrelas": [
+    3.14,
+    3.14
+   ]
+  },
+  {
+   "id": 2620235,
+   "titulo": "MAKE A LOSER (Instrumental Ver.)",
+   "artista": "Nanahoshi Kangengakudan",
+   "mapper": "IceDynamix",
+   "difs": 1,
+   "estrelas": [
+    5.42,
+    5.42
+   ]
+  },
+  {
+   "id": 2619386,
+   "titulo": "Mirage",
+   "artista": "ikaruga_nex",
+   "mapper": "menphiss",
+   "difs": 3,
+   "estrelas": [
+    3.19,
+    4.89
+   ]
+  },
+  {
+   "id": 2617920,
+   "titulo": "Bluemark Canvas",
+   "artista": "Mitsukiyo",
+   "mapper": "[Crz]Cardiloid",
+   "difs": 3,
+   "estrelas": [
+    2.66,
+    4.44
+   ]
+  },
+  {
+   "id": 2617747,
+   "titulo": "Godzilla (feat. Juice WRLD)",
+   "artista": "Eminem",
+   "mapper": "-Enma-",
+   "difs": 4,
+   "estrelas": [
+    2.36,
+    4.06
+   ]
+  },
+  {
+   "id": 2616518,
+   "titulo": "Resonant Musical Automaton of Twin Agates",
+   "artista": "Camellia vs. Kaminose Tsukasa",
+   "mapper": "elexire",
+   "difs": 3,
+   "estrelas": [
+    3.46,
+    5.48
+   ]
+  },
+  {
+   "id": 2614747,
+   "titulo": "FOMO feat. Teto",
+   "artista": "Tokyo Manaka",
+   "mapper": "Tamania",
+   "difs": 3,
+   "estrelas": [
+    2.85,
+    4.3
+   ]
+  },
+  {
+   "id": 2611638,
+   "titulo": "Parodia Sonatina Var.II",
+   "artista": "Ice",
+   "mapper": "Karpi Unverzagt",
+   "difs": 3,
+   "estrelas": [
+    4.02,
+    5.5
+   ]
+  },
+  {
+   "id": 2610353,
+   "titulo": "Wake Up Call",
+   "artista": "Maroon 5",
+   "mapper": "-Enma-",
+   "difs": 2,
+   "estrelas": [
+    3.81,
+    4.64
+   ]
+  },
+  {
+   "id": 2608594,
+   "titulo": "The Bridgeport Run",
+   "artista": "The Flashbulb",
+   "mapper": "-MysticEyes",
+   "difs": 1,
+   "estrelas": [
+    4.76,
+    4.76
+   ]
+  },
+  {
+   "id": 2607616,
+   "titulo": "Touch The Stars (Nightcore & Cut Ver.)",
+   "artista": "RE-CON",
+   "mapper": "Zaeem",
+   "difs": 2,
+   "estrelas": [
+    4.64,
+    5.01
+   ]
+  },
+  {
+   "id": 2606768,
+   "titulo": "Meteoric Impact",
+   "artista": "Kyutatsuki",
+   "mapper": "Scisso",
+   "difs": 7,
+   "estrelas": [
+    1.56,
+    7.28
+   ]
+  },
+  {
+   "id": 2604095,
+   "titulo": "TEMP3ST",
+   "artista": "seatrus",
+   "mapper": "lik_0",
+   "difs": 4,
+   "estrelas": [
+    3.36,
+    6.11
+   ]
+  },
+  {
+   "id": 2603530,
+   "titulo": "Key",
+   "artista": "Virtual Self",
+   "mapper": "Torru",
+   "difs": 2,
+   "estrelas": [
+    3.02,
+    3.7
+   ]
+  },
+  {
+   "id": 2602963,
+   "titulo": "Pixel Heart",
+   "artista": "EmoCosine",
+   "mapper": "Calcul0us",
+   "difs": 1,
+   "estrelas": [
+    3.85,
+    3.85
+   ]
+  },
+  {
+   "id": 2601709,
+   "titulo": "Virtual Addiction",
+   "artista": "PiNKII, Robopup",
+   "mapper": "Hi-Res",
+   "difs": 3,
+   "estrelas": [
+    1.97,
+    4.5
+   ]
+  },
+  {
+   "id": 2601169,
+   "titulo": "FRAGMENT. (feat. A.Dokuga)",
+   "artista": "P4koo",
+   "mapper": "iiJohn0",
+   "difs": 6,
+   "estrelas": [
+    1.33,
+    5.41
+   ]
+  },
+  {
+   "id": 2600955,
+   "titulo": "Daishibyo set 15 ~ Jinja no Atarashii Kaze",
+   "artista": "Rin",
+   "mapper": "Tokyo 727",
+   "difs": 3,
+   "estrelas": [
+    1.96,
+    2.94
+   ]
+  },
+  {
+   "id": 2599410,
+   "titulo": "shiragiku",
+   "artista": "Rish",
+   "mapper": "Muse Dash",
+   "difs": 7,
+   "estrelas": [
+    1.32,
+    4.44
+   ]
+  },
+  {
+   "id": 2598990,
+   "titulo": "Endless Summer",
+   "artista": "S3RL & DJ Satomi feat. Ukiko",
+   "mapper": "kojodat",
+   "difs": 5,
+   "estrelas": [
+    1.34,
+    3.78
+   ]
+  },
+  {
+   "id": 2598781,
+   "titulo": "Lian Fan Nao Ye Rong Ru Tian Kong",
+   "artista": "Monster Siren Records",
+   "mapper": "AelSan",
+   "difs": 1,
+   "estrelas": [
+    3.81,
+    3.81
+   ]
+  },
+  {
+   "id": 2598606,
+   "titulo": "Koi (TV Size)",
+   "artista": "Gen Hoshino",
+   "mapper": "Kibitz",
+   "difs": 4,
+   "estrelas": [
+    1.54,
+    3.15
+   ]
+  },
+  {
+   "id": 2598587,
+   "titulo": "Cloud Nine",
+   "artista": "Grant Bowtie",
+   "mapper": "Ucitysm",
+   "difs": 1,
+   "estrelas": [
+    3.72,
+    3.72
+   ]
+  },
+  {
+   "id": 2598432,
+   "titulo": "Parodia Sonatina",
+   "artista": "Ice",
+   "mapper": "Carpihat",
+   "difs": 3,
+   "estrelas": [
+    3.84,
+    5.43
+   ]
+  },
+  {
+   "id": 2598290,
+   "titulo": "Alone With Me",
+   "artista": "Good Kid",
+   "mapper": "Azukkii",
+   "difs": 6,
+   "estrelas": [
+    1.49,
+    4.41
+   ]
+  },
+  {
+   "id": 2597490,
+   "titulo": "NIGHT DANCER (Cut Ver.)",
+   "artista": "imase",
+   "mapper": "Slowpoke104",
+   "difs": 6,
+   "estrelas": [
+    0.86,
+    3.55
+   ]
+  },
+  {
+   "id": 2596723,
+   "titulo": "Void (Foodbot & log() Remix)",
+   "artista": "celtix",
+   "mapper": "Auros",
+   "difs": 2,
+   "estrelas": [
+    4.94,
+    5.41
+   ]
+  },
+  {
+   "id": 2592373,
+   "titulo": "All Star",
+   "artista": "No Reply",
+   "mapper": "GDBlack",
+   "difs": 1,
+   "estrelas": [
+    3.55,
+    3.55
+   ]
+  },
+  {
+   "id": 2591350,
+   "titulo": "EYES ON ME",
+   "artista": "asteria",
+   "mapper": "keksikosu",
+   "difs": 2,
+   "estrelas": [
+    1.82,
+    2.76
+   ]
+  },
+  {
+   "id": 2588771,
+   "titulo": "Shellshock (feat. Foreign Beggars) (Cut Ver.)",
+   "artista": "Noisia",
+   "mapper": "-Enma-",
+   "difs": 4,
+   "estrelas": [
+    2.76,
+    5.11
+   ]
+  },
+  {
+   "id": 2583521,
+   "titulo": "Mind Disorder",
+   "artista": "Alkome",
+   "mapper": "[TCD] Dzar03",
+   "difs": 7,
+   "estrelas": [
+    0.95,
+    5.3
+   ]
+  },
+  {
+   "id": 2581294,
+   "titulo": "Grievous Fate",
+   "artista": "69 de 74",
+   "mapper": "Sparklette",
+   "difs": 5,
+   "estrelas": [
+    1.88,
+    4.83
+   ]
+  },
+  {
+   "id": 2580819,
+   "titulo": "Insomnia",
+   "artista": "Chiru-san",
+   "mapper": "_Yunazu",
+   "difs": 2,
+   "estrelas": [
+    3.97,
+    4.7
+   ]
+  },
+  {
+   "id": 2580517,
+   "titulo": "where is smiley?",
+   "artista": "Serani Poji",
+   "mapper": "devilcity",
+   "difs": 1,
+   "estrelas": [
+    3.9,
+    3.9
+   ]
+  },
+  {
+   "id": 2579728,
+   "titulo": "Nautilus (Long Ver.)",
+   "artista": "satella",
+   "mapper": "_Pow_",
+   "difs": 1,
+   "estrelas": [
+    3.6,
+    3.6
+   ]
+  },
+  {
+   "id": 2579609,
+   "titulo": "Circus (Sigma R.M.F.A.U. Live DJ Mix Nuclear Option Hype and Aura Edition)",
+   "artista": "Xarlable",
+   "mapper": "Scisso",
+   "difs": 4,
+   "estrelas": [
+    1.67,
+    4.13
+   ]
+  },
+  {
+   "id": 2577589,
+   "titulo": "Roze",
+   "artista": "MiddleIsland",
+   "mapper": "Carpihat",
+   "difs": 1,
+   "estrelas": [
+    3.81,
+    3.81
+   ]
+  },
+  {
+   "id": 2573821,
+   "titulo": "Hello to the your first video game",
+   "artista": "Camellia",
+   "mapper": "puqi_a",
+   "difs": 1,
+   "estrelas": [
+    3.82,
+    3.82
+   ]
+  },
+  {
+   "id": 2570403,
+   "titulo": "can't be anything",
+   "artista": "momone",
+   "mapper": "oid45",
+   "difs": 4,
+   "estrelas": [
+    3.49,
+    5.4
+   ]
+  },
+  {
+   "id": 2569938,
+   "titulo": "If You Feel My Love (Chaow Mix)",
+   "artista": "Blaxy Girls",
+   "mapper": "menphiss",
+   "difs": 2,
+   "estrelas": [
+    3.11,
+    4.03
+   ]
+  },
+  {
+   "id": 2567618,
+   "titulo": "Nemesis",
+   "artista": "MUZZ",
+   "mapper": "Akasha-",
+   "difs": 2,
+   "estrelas": [
+    3.54,
+    4.08
+   ]
+  },
+  {
+   "id": 2567179,
+   "titulo": "NekoTeto feat. Kasane Teto SV",
+   "artista": "d0tc0mmie",
+   "mapper": "RhythmHomura",
+   "difs": 5,
+   "estrelas": [
+    1.1,
+    3.86
+   ]
+  },
+  {
+   "id": 2567054,
+   "titulo": "The Frozen Land",
+   "artista": "Fellowship",
+   "mapper": "P45ta",
+   "difs": 7,
+   "estrelas": [
+    1.59,
+    4.47
+   ]
+  },
+  {
+   "id": 2567048,
+   "titulo": "bleeding out",
+   "artista": "estes_",
+   "mapper": "Azukkii",
+   "difs": 4,
+   "estrelas": [
+    1.3,
+    3.96
+   ]
+  },
+  {
+   "id": 2564794,
+   "titulo": "Tout est bien qui finit bien (Cut Ver.)",
+   "artista": "HOYO-MiX",
+   "mapper": "hydrogen b0mb",
+   "difs": 4,
+   "estrelas": [
+    0.8,
+    2
+   ]
+  },
+  {
+   "id": 2564156,
+   "titulo": "Rush",
+   "artista": "Troye Sivan",
+   "mapper": "Sakisagee",
+   "difs": 4,
+   "estrelas": [
+    3.01,
+    4.5
+   ]
+  },
+  {
+   "id": 2563907,
+   "titulo": "POSSESSION",
+   "artista": "TAG underground",
+   "mapper": "P45ta",
+   "difs": 3,
+   "estrelas": [
+    2.43,
+    3.61
+   ]
+  },
+  {
+   "id": 2559655,
+   "titulo": "overture",
+   "artista": "you are an angel",
+   "mapper": "kinuh",
+   "difs": 6,
+   "estrelas": [
+    1.49,
+    4.79
+   ]
+  },
+  {
+   "id": 2559426,
+   "titulo": "intro",
+   "artista": "shuzeios",
+   "mapper": "tapperruiii",
+   "difs": 5,
+   "estrelas": [
+    1.56,
+    4.25
+   ]
+  },
+  {
+   "id": 2557206,
+   "titulo": "AI no UTA",
+   "artista": "Daibakuhasin",
+   "mapper": "[TCD] Ena-suki",
+   "difs": 3,
+   "estrelas": [
+    2.07,
+    3.69
+   ]
+  },
+  {
+   "id": 2555689,
+   "titulo": "Easy Breezy (7_7 Bootleg)",
+   "artista": "chelmico",
+   "mapper": "MOSTULS",
+   "difs": 3,
+   "estrelas": [
+    3.6,
+    5.03
+   ]
+  },
+  {
+   "id": 2555375,
+   "titulo": "bigbean gonna go byebye (not rly)",
+   "artista": "bigbean",
+   "mapper": "Linlime",
+   "difs": 3,
+   "estrelas": [
+    2.81,
+    4.29
+   ]
+  },
+  {
+   "id": 2555009,
+   "titulo": "Pencilina",
+   "artista": "Culprate & Dictate",
+   "mapper": "Naiibe",
+   "difs": 3,
+   "estrelas": [
+    3.17,
+    4.93
+   ]
+  },
+  {
+   "id": 2554787,
+   "titulo": "+ERABY+E CONNEC+10N",
+   "artista": "Camellia",
+   "mapper": "lik_0",
+   "difs": 1,
+   "estrelas": [
+    3.76,
+    3.76
+   ]
+  },
+  {
+   "id": 2550171,
+   "titulo": "Galaxy feat. Moon Jelly",
+   "artista": "Stariah",
+   "mapper": "Foxide",
+   "difs": 1,
+   "estrelas": [
+    3.28,
+    3.28
+   ]
+  },
+  {
+   "id": 2548771,
+   "titulo": "Peg",
+   "artista": "Steely Dan",
+   "mapper": "-mint-",
+   "difs": 1,
+   "estrelas": [
+    3.7,
+    3.7
+   ]
+  },
+  {
+   "id": 2545208,
+   "titulo": "Jump On It",
+   "artista": "Mestie, The Big Blind",
+   "mapper": "Auros",
+   "difs": 3,
+   "estrelas": [
+    2.6,
+    4.57
+   ]
+  },
+  {
+   "id": 2545191,
+   "titulo": "Astral Paradox",
+   "artista": "Kobaryo",
+   "mapper": "Scisso",
+   "difs": 4,
+   "estrelas": [
+    1.58,
+    4.08
+   ]
+  },
+  {
+   "id": 2543185,
+   "titulo": "Everybody Wants To Rule The World",
+   "artista": "Tears For Fears",
+   "mapper": "P45ta",
+   "difs": 1,
+   "estrelas": [
+    3.94,
+    3.94
+   ]
+  },
+  {
+   "id": 2541848,
+   "titulo": "SEISHUN://NO_HACKING",
+   "artista": "takehirotei",
+   "mapper": "[TCD] Ena-suki",
+   "difs": 5,
+   "estrelas": [
+    1.45,
+    4.51
+   ]
+  },
+  {
+   "id": 2540267,
+   "titulo": "Ludicrous Speed",
+   "artista": "F-777",
+   "mapper": "[TCD] Ena-suki",
+   "difs": 2,
+   "estrelas": [
+    3.54,
+    4.45
+   ]
+  },
+  {
+   "id": 2540109,
+   "titulo": "ChaiN De/structioN (siilento's solid remix)",
+   "artista": "Sakuzyo feat. Hatsune Miku",
+   "mapper": "Dracojin",
+   "difs": 5,
+   "estrelas": [
+    1.6,
+    4.46
+   ]
+  },
+  {
+   "id": 2537768,
+   "titulo": "67 (Six Seven)",
+   "artista": "Gazan",
+   "mapper": "keksikosu",
+   "difs": 4,
+   "estrelas": [
+    2.11,
+    3.55
+   ]
+  },
+  {
+   "id": 2536810,
+   "titulo": "Yotogibanashi no Kamikakushi",
+   "artista": "Minstrel",
+   "mapper": "WILLPWR",
+   "difs": 4,
+   "estrelas": [
+    3.76,
+    5.4
+   ]
+  },
+  {
+   "id": 2535725,
+   "titulo": "Kousoku 105gou XXXsen",
+   "artista": "TAKIO",
+   "mapper": "Pyra-san",
+   "difs": 8,
+   "estrelas": [
+    1.27,
+    6.12
+   ]
+  },
+  {
+   "id": 2534226,
+   "titulo": "Rockefeller Street (New Nightcore) [#Rockefellerstreet Remix]",
+   "artista": "Getter Jaani",
+   "mapper": "LeCrazy",
+   "difs": 5,
+   "estrelas": [
+    2.52,
+    3.81
+   ]
+  },
+  {
+   "id": 2532288,
+   "titulo": "poster boy",
+   "artista": "2hollis",
+   "mapper": "Concepte",
+   "difs": 10,
+   "estrelas": [
+    0.55,
+    4.88
+   ]
+  },
+  {
+   "id": 2531874,
+   "titulo": "Akrasia",
+   "artista": "SPIRIT GARDEN *",
+   "mapper": "flvxify",
+   "difs": 5,
+   "estrelas": [
+    1.69,
+    4.21
+   ]
+  },
+  {
+   "id": 2528018,
+   "titulo": "Calamity of the Mystic Garden : Doom",
+   "artista": "Laur",
+   "mapper": "awowuspro",
+   "difs": 5,
+   "estrelas": [
+    1.5,
+    5.32
+   ]
+  },
+  {
+   "id": 2527957,
+   "titulo": "NEURO-CLOUD-9",
+   "artista": "Camellia",
+   "mapper": "oid45",
+   "difs": 2,
+   "estrelas": [
+    2.07,
+    3.46
+   ]
+  },
+  {
+   "id": 2526869,
+   "titulo": "Milk Iro no Touge",
+   "artista": "Chirinuruwowaka",
+   "mapper": "eZmmR",
+   "difs": 1,
+   "estrelas": [
+    7.68,
+    7.68
+   ]
+  },
+  {
+   "id": 2525301,
+   "titulo": "Fractal Vertex",
+   "artista": "kanemiko & Kyutatsuki & Aoi",
+   "mapper": "minh2506",
+   "difs": 1,
+   "estrelas": [
+    4.68,
+    4.68
+   ]
+  },
+  {
+   "id": 2524797,
+   "titulo": "If You Can't Hang (Cut Ver.)",
+   "artista": "Sleeping With Sirens",
+   "mapper": "Kibitz",
+   "difs": 6,
+   "estrelas": [
+    1.79,
+    4.17
+   ]
+  },
+  {
+   "id": 2523688,
+   "titulo": "UNABLE",
+   "artista": "rae",
+   "mapper": "JustEmilo",
+   "difs": 4,
+   "estrelas": [
+    2.15,
+    4.04
+   ]
+  },
+  {
+   "id": 2520931,
+   "titulo": "they besties",
+   "artista": "cluli",
+   "mapper": "oid45",
+   "difs": 3,
+   "estrelas": [
+    3.67,
+    4.84
+   ]
+  },
+  {
+   "id": 2516512,
+   "titulo": "SITBACK (Cut Ver.)",
+   "artista": "N2UtheHartlocker",
+   "mapper": "keksikosu",
+   "difs": 4,
+   "estrelas": [
+    2.14,
+    4.14
+   ]
+  },
+  {
+   "id": 2513899,
+   "titulo": "Tono!? Goranshin!?",
+   "artista": "Shu feat. Amau Syrup",
+   "mapper": "Murumoo",
+   "difs": 7,
+   "estrelas": [
+    2.52,
+    7.48
+   ]
+  },
+  {
+   "id": 2511321,
+   "titulo": "Rampant",
+   "artista": "Veilr",
+   "mapper": "Miander",
+   "difs": 1,
+   "estrelas": [
+    3.53,
+    3.53
+   ]
+  },
+  {
+   "id": 2509474,
+   "titulo": "vleermuis",
+   "artista": "gladde paling",
+   "mapper": "Pyra-san",
+   "difs": 9,
+   "estrelas": [
+    0.94,
+    5.21
+   ]
+  },
+  {
+   "id": 2509473,
+   "titulo": "DILF repellent",
+   "artista": "leroy",
+   "mapper": "Naiibe",
+   "difs": 5,
+   "estrelas": [
+    2.44,
+    4.67
+   ]
+  },
+  {
+   "id": 2509307,
+   "titulo": "Goodbye to Your Vicious Cycles",
+   "artista": "WangleLine",
+   "mapper": "f_ronte",
+   "difs": 1,
+   "estrelas": [
+    8.18,
+    8.18
+   ]
+  },
+  {
+   "id": 2508953,
+   "titulo": "A Match Into Water",
+   "artista": "Pierce The Veil",
+   "mapper": "Roupus",
+   "difs": 2,
+   "estrelas": [
+    3.45,
+    4.38
+   ]
+  },
+  {
+   "id": 2505062,
+   "titulo": "Wasted (feat. Lil Uzi Vert) [huken x murkish remix] (Nightcore & Cut Ver.)",
+   "artista": "Juice WRLD",
+   "mapper": "keksikosu",
+   "difs": 5,
+   "estrelas": [
+    1.49,
+    4.31
+   ]
+  },
+  {
+   "id": 2504508,
+   "titulo": "Chronostasis",
+   "artista": "Kurokotei",
+   "mapper": "[-Exlypse-]",
+   "difs": 4,
+   "estrelas": [
+    2.51,
+    5.09
+   ]
+  },
+  {
+   "id": 2501801,
+   "titulo": "PRESS START",
+   "artista": "JOYLESS",
+   "mapper": "Ryxliee",
+   "difs": 5,
+   "estrelas": [
+    1.73,
+    4.87
+   ]
+  },
+  {
+   "id": 2501706,
+   "titulo": "Make It Bun Dem",
+   "artista": "Skrillex & Damian \"Jr Gong\" Marley",
+   "mapper": "Concepte",
+   "difs": 2,
+   "estrelas": [
+    3.33,
+    3.69
+   ]
+  },
+  {
+   "id": 2499477,
+   "titulo": "yearning",
+   "artista": "unfeeling",
+   "mapper": "Wimpy Cursed",
+   "difs": 1,
+   "estrelas": [
+    3.54,
+    3.54
+   ]
+  },
+  {
+   "id": 2497265,
+   "titulo": "Eden",
+   "artista": "cYsmix",
+   "mapper": "menphiss",
+   "difs": 5,
+   "estrelas": [
+    1.42,
+    3.85
+   ]
+  },
+  {
+   "id": 2497157,
+   "titulo": "made me more observative",
+   "artista": "cluli",
+   "mapper": "TSMCARPALTUNNEL",
+   "difs": 2,
+   "estrelas": [
+    3.96,
+    4.89
+   ]
+  },
+  {
+   "id": 2495730,
+   "titulo": "STARGATE EXTREME",
+   "artista": "KARUT",
+   "mapper": "DraterTD",
+   "difs": 4,
+   "estrelas": [
+    2.04,
+    4.12
+   ]
+  },
+  {
+   "id": 2495168,
+   "titulo": "Everything Everything (Cut Ver.)",
+   "artista": "Good Kid",
+   "mapper": "Linlime",
+   "difs": 5,
+   "estrelas": [
+    1.57,
+    3.82
+   ]
+  },
+  {
+   "id": 2492718,
+   "titulo": "Count down 321",
+   "artista": "t+pazolite",
+   "mapper": "keksikosu",
+   "difs": 4,
+   "estrelas": [
+    3.44,
+    6.17
+   ]
+  },
+  {
+   "id": 2489538,
+   "titulo": "Ripples (DJ Noriken Remix)",
+   "artista": "aran",
+   "mapper": "Ppass",
+   "difs": 1,
+   "estrelas": [
+    6.03,
+    6.03
+   ]
+  },
+  {
+   "id": 2489520,
+   "titulo": "Unshakable",
+   "artista": "RiraN",
+   "mapper": "Lleethenoob",
+   "difs": 5,
+   "estrelas": [
+    1.44,
+    3.94
+   ]
+  },
+  {
+   "id": 2489069,
+   "titulo": "Clockworks",
+   "artista": "syudou x mafumafu",
+   "mapper": "S k y y -",
+   "difs": 4,
+   "estrelas": [
+    2.38,
+    4.7
+   ]
+  },
+  {
+   "id": 2488779,
+   "titulo": "Smile (Katari Remix)",
+   "artista": "Zmagz",
+   "mapper": "Linlime",
+   "difs": 6,
+   "estrelas": [
+    1.7,
+    4.3
+   ]
+  },
+  {
+   "id": 2477633,
+   "titulo": "Made Of Fire",
+   "artista": "Niko",
+   "mapper": "Utiba",
+   "difs": 5,
+   "estrelas": [
+    1.53,
+    3.6
+   ]
+  },
+  {
+   "id": 2473744,
+   "titulo": "Blossom of Ashes",
+   "artista": "Ludicin",
+   "mapper": "Me_beef",
+   "difs": 10,
+   "estrelas": [
+    0.96,
+    9.34
+   ]
+  },
+  {
+   "id": 2471078,
+   "titulo": "Ode of Resurrection: Recapitulation",
+   "artista": "HOYO-MiX",
+   "mapper": "Donpa-chan",
+   "difs": 1,
+   "estrelas": [
+    3.78,
+    3.78
+   ]
+  },
+  {
+   "id": 2463828,
+   "titulo": "Highly Sensitive Heart",
+   "artista": "Sakuragi Miria & PSYQUI",
+   "mapper": "NineSey",
+   "difs": 5,
+   "estrelas": [
+    1.37,
+    5.78
+   ]
+  },
+  {
+   "id": 2463674,
+   "titulo": "Geheimnis",
+   "artista": "jeko",
+   "mapper": "FAMoss",
+   "difs": 5,
+   "estrelas": [
+    1.42,
+    4.42
+   ]
+  },
+  {
+   "id": 2461763,
+   "titulo": "Peer Gynt",
+   "artista": "cYsmix",
+   "mapper": "My Angel Chen",
+   "difs": 3,
+   "estrelas": [
+    2.68,
+    3.77
+   ]
+  },
+  {
+   "id": 2461103,
+   "titulo": "IRIS OUT",
+   "artista": "Kenshi Yonezu",
+   "mapper": "Gera",
+   "difs": 9,
+   "estrelas": [
+    0.98,
+    5.71
+   ]
+  },
+  {
+   "id": 2455211,
+   "titulo": "Know About (Cut Ver.)",
+   "artista": "Stereo Cube",
+   "mapper": "-MysticEyes",
+   "difs": 4,
+   "estrelas": [
+    2.04,
+    4
+   ]
+  },
+  {
+   "id": 2450935,
+   "titulo": "untitled_1",
+   "artista": "Eluixx",
+   "mapper": "G1NYA",
+   "difs": 4,
+   "estrelas": [
+    2.21,
+    4.75
+   ]
+  },
+  {
+   "id": 2449429,
+   "titulo": "TWO-TORIAL",
+   "artista": "BEMANI Sound Team \"PHQUASE vs. DJ TOTTO\"",
+   "mapper": "P45ta",
+   "difs": 4,
+   "estrelas": [
+    2.41,
+    4.86
+   ]
+  },
+  {
+   "id": 2447985,
+   "titulo": "OUTRAGE",
+   "artista": "USAO vs. DJ Myosuke",
+   "mapper": "Seiron",
+   "difs": 5,
+   "estrelas": [
+    2.61,
+    6.01
+   ]
+  },
+  {
+   "id": 2447781,
+   "titulo": "Grayed Out -Antifront-",
+   "artista": "Getty vs. DJ DiA",
+   "mapper": "-MysticEyes",
+   "difs": 5,
+   "estrelas": [
+    1.68,
+    4.6
+   ]
+  },
+  {
+   "id": 2445891,
+   "titulo": "Hold Angel",
+   "artista": "you",
+   "mapper": "Monoseul",
+   "difs": 9,
+   "estrelas": [
+    1.1,
+    6.98
+   ]
+  },
+  {
+   "id": 2445518,
+   "titulo": "BABY LAUGH JERSEY FUNK (CUT VER.)",
+   "artista": "VHM4D",
+   "mapper": "Madoka Kaname",
+   "difs": 5,
+   "estrelas": [
+    1.08,
+    3.88
+   ]
+  },
+  {
+   "id": 2439440,
+   "titulo": "Evanescent",
+   "artista": "LeaF",
+   "mapper": "P45ta",
+   "difs": 5,
+   "estrelas": [
+    1.45,
+    4.33
+   ]
+  },
+  {
+   "id": 2439051,
+   "titulo": "good bye",
+   "artista": "takuori",
+   "mapper": "My Angel Ina",
+   "difs": 8,
+   "estrelas": [
+    1.24,
+    4.37
+   ]
+  },
+  {
+   "id": 2438724,
+   "titulo": "!!! IMPULSIVE <!!> WAVE !!!",
+   "artista": "LUZE",
+   "mapper": "Valedict",
+   "difs": 5,
+   "estrelas": [
+    2.58,
+    5.95
+   ]
+  },
+  {
+   "id": 2431466,
+   "titulo": "13th Floor",
+   "artista": "Jade Lyel",
+   "mapper": "Ly_tou",
+   "difs": 5,
+   "estrelas": [
+    0.96,
+    4.09
+   ]
+  },
+  {
+   "id": 2427337,
+   "titulo": "Hold Angel",
+   "artista": "you",
+   "mapper": "[HR]RalseiMania",
+   "difs": 5,
+   "estrelas": [
+    0.83,
+    4.04
+   ]
+  },
+  {
+   "id": 2425829,
+   "titulo": "Montagem Supersonic (Slowed + Reverb Ver.)",
+   "artista": "KHAOS, Jmilton",
+   "mapper": "keksikosu",
+   "difs": 5,
+   "estrelas": [
+    1.74,
+    4.7
+   ]
+  },
+  {
+   "id": 2424991,
+   "titulo": "SHARAKU",
+   "artista": "KASHIWA Daisuke",
+   "mapper": "0DZ0",
+   "difs": 5,
+   "estrelas": [
+    1.39,
+    4.78
+   ]
+  },
+  {
+   "id": 2424749,
+   "titulo": "An Abyss That Swallows Light (Cut Ver.)",
+   "artista": "Siyou Inagawa",
+   "mapper": "eZmmR",
+   "difs": 5,
+   "estrelas": [
+    1.5,
+    4.95
+   ]
+  },
+  {
+   "id": 2417415,
+   "titulo": "Murasakiiro no Himawari",
+   "artista": "Kashii Moimi feat. HARU",
+   "mapper": "ArorauOvO",
+   "difs": 1,
+   "estrelas": [
+    4.07,
+    4.07
+   ]
+  },
+  {
+   "id": 2410227,
+   "titulo": "miss you",
+   "artista": "Curren",
+   "mapper": "CrazyBanger",
+   "difs": 3,
+   "estrelas": [
+    3.1,
+    4.26
+   ]
+  },
+  {
+   "id": 2410226,
+   "titulo": "Abracadavre",
+   "artista": "Treyarch Sound",
+   "mapper": "- ASAHINA -",
+   "difs": 1,
+   "estrelas": [
+    3.71,
+    3.71
+   ]
+  },
+  {
+   "id": 2408538,
+   "titulo": "Halo (Nightcore & Cut Ver.)",
+   "artista": "LUM!X feat. Pia Maria",
+   "mapper": "AaZuriX",
+   "difs": 6,
+   "estrelas": [
+    1.6,
+    4.44
+   ]
+  },
+  {
+   "id": 2407955,
+   "titulo": "Metamorphism",
+   "artista": "cygnus",
+   "mapper": "Pyra-san",
+   "difs": 7,
+   "estrelas": [
+    1.12,
+    4.91
+   ]
+  },
+  {
+   "id": 2406615,
+   "titulo": "Touch",
+   "artista": "KATSEYE",
+   "mapper": "dendro_",
+   "difs": 3,
+   "estrelas": [
+    2.12,
+    3.21
+   ]
+  },
+  {
+   "id": 2405793,
+   "titulo": "HITO Mania",
+   "artista": "Sasuke Haraguchi feat. Kasane Teto",
+   "mapper": "BlankFace74",
+   "difs": 5,
+   "estrelas": [
+    1.5,
+    4.62
+   ]
+  },
+  {
+   "id": 2405300,
+   "titulo": "im the baddest alive and ur a loooserrrr",
+   "artista": "svnth",
+   "mapper": "DiscorDBoI",
+   "difs": 2,
+   "estrelas": [
+    3.72,
+    4.45
+   ]
+  },
+  {
+   "id": 2404668,
+   "titulo": "inkar-usi",
+   "artista": "DIA",
+   "mapper": "[TCD] Ena-suki",
+   "difs": 4,
+   "estrelas": [
+    1.19,
+    2.61
+   ]
+  },
+  {
+   "id": 2403887,
+   "titulo": "Silver Eclipse",
+   "artista": "ginkiha",
+   "mapper": "[Crz]Alleyne",
+   "difs": 5,
+   "estrelas": [
+    1.76,
+    5.67
+   ]
+  },
+  {
+   "id": 2403804,
+   "titulo": "Planetary Exclusion Zone",
+   "artista": "XenjeS",
+   "mapper": "yolo-",
+   "difs": 4,
+   "estrelas": [
+    1.5,
+    4.27
+   ]
+  },
+  {
+   "id": 2402920,
+   "titulo": "Stained Satin",
+   "artista": "BilliumMoto",
+   "mapper": "chy030_ft_pH5_6",
+   "difs": 8,
+   "estrelas": [
+    1.92,
+    5.34
+   ]
+  },
+  {
+   "id": 2402893,
+   "titulo": "World's end BLACKBOX",
+   "artista": "D-D-Dice",
+   "mapper": "Murumoo",
+   "difs": 6,
+   "estrelas": [
+    2.08,
+    6.16
+   ]
+  },
+  {
+   "id": 2398089,
+   "titulo": "Clarity (feat. Foxes)",
+   "artista": "Zedd",
+   "mapper": "-[ Peachy ]-",
+   "difs": 1,
+   "estrelas": [
+    3.7,
+    3.7
+   ]
+  },
+  {
+   "id": 2396967,
+   "titulo": "Oshi Shinobu",
+   "artista": "Akiri",
+   "mapper": "menphiss",
+   "difs": 5,
+   "estrelas": [
+    2.22,
+    3.91
+   ]
+  },
+  {
+   "id": 2394177,
+   "titulo": "life force",
+   "artista": "ptasinski, RJ Pasin",
+   "mapper": "MrMoai",
+   "difs": 3,
+   "estrelas": [
+    2.11,
+    3.88
+   ]
+  },
+  {
+   "id": 2391392,
+   "titulo": "Beethoven Virus",
+   "artista": "DIANA",
+   "mapper": "Carpihat",
+   "difs": 1,
+   "estrelas": [
+    3.6,
+    3.6
+   ]
+  },
+  {
+   "id": 2386075,
+   "titulo": "D/N/A",
+   "artista": "25-ji, Nightcord de. x Kagamine Rin",
+   "mapper": "PolonorXel",
+   "difs": 3,
+   "estrelas": [
+    1.89,
+    3.31
+   ]
+  },
+  {
+   "id": 2385454,
+   "titulo": "SAITAMA 2000",
+   "artista": "LindaAI-CUE",
+   "mapper": "HimitsuHiketsu",
+   "difs": 5,
+   "estrelas": [
+    1.58,
+    4.45
+   ]
+  },
+  {
+   "id": 2382059,
+   "titulo": "Pixel Planet",
+   "artista": "Lime",
+   "mapper": "Wishtynite",
+   "difs": 5,
+   "estrelas": [
+    1.61,
+    5.12
+   ]
+  },
+  {
+   "id": 2362343,
+   "titulo": "Swift Swing",
+   "artista": "Laur",
+   "mapper": "Nicknem_",
+   "difs": 5,
+   "estrelas": [
+    2.55,
+    5.08
+   ]
+  },
+  {
+   "id": 2351212,
+   "titulo": "Birds of Plague",
+   "artista": "ARForest",
+   "mapper": "Superboygamer",
+   "difs": 5,
+   "estrelas": [
+    1.35,
+    5.3
+   ]
+  },
+  {
+   "id": 2349425,
+   "titulo": "NE PLACH'",
+   "artista": "BULANOVA",
+   "mapper": "Worthlessnut9",
+   "difs": 8,
+   "estrelas": [
+    0.75,
+    5.24
+   ]
+  },
+  {
+   "id": 2349092,
+   "titulo": "C U Again feat. Mikk Mae (Cartoon vs. Futuristik VIP) (Cut Ver.)",
+   "artista": "Cartoon",
+   "mapper": "Hirosheap",
+   "difs": 4,
+   "estrelas": [
+    1.64,
+    3.63
+   ]
+  },
+  {
+   "id": 2346523,
+   "titulo": "Never Have I Felt This (VIP)",
+   "artista": "Koven",
+   "mapper": "[-Exlypse-]",
+   "difs": 1,
+   "estrelas": [
+    3.56,
+    3.56
+   ]
+  },
+  {
+   "id": 2344800,
+   "titulo": "Heathens (Magnetude Bootleg) (Cut Ver.)",
+   "artista": "Twenty One Pilots",
+   "mapper": "menphiss",
+   "difs": 4,
+   "estrelas": [
+    2.92,
+    5.41
+   ]
+  },
+  {
+   "id": 2331207,
+   "titulo": "PUSH UR T3MPRR",
+   "artista": "Femtanyl",
+   "mapper": "Decku",
+   "difs": 7,
+   "estrelas": [
+    1.64,
+    5.46
+   ]
+  },
+  {
+   "id": 2329176,
+   "titulo": "Somnidiscotheque",
+   "artista": "Yumeji Ayumu",
+   "mapper": "elexire",
+   "difs": 5,
+   "estrelas": [
+    2.26,
+    4.28
+   ]
+  },
+  {
+   "id": 2327005,
+   "titulo": "Sterelogue",
+   "artista": "VeetaCrush",
+   "mapper": "weyctor",
+   "difs": 4,
+   "estrelas": [
+    2.14,
+    4.13
+   ]
+  },
+  {
+   "id": 2322143,
+   "titulo": "Croque Monsieur A Disneyland (Cut Ver.)",
+   "artista": "Ruby My Dear",
+   "mapper": "Antipole",
+   "difs": 3,
+   "estrelas": [
+    3.35,
+    4.72
+   ]
+  },
+  {
+   "id": 2319545,
+   "titulo": "DIKIDANDAN (Cut Ver.)",
+   "artista": "THE ORAL CIGARETTES",
+   "mapper": "-[ Peachy ]-",
+   "difs": 5,
+   "estrelas": [
+    1.7,
+    4.33
+   ]
+  },
+  {
+   "id": 2318291,
+   "titulo": "Ultimate Force (Game Ver.)",
+   "artista": "Sakuzyo",
+   "mapper": "[TCD] Ena-suki",
+   "difs": 7,
+   "estrelas": [
+    1.22,
+    7.03
+   ]
+  },
+  {
+   "id": 2314654,
+   "titulo": "PRAGMATISM -RESURRECTION-",
+   "artista": "Laur",
+   "mapper": "Crystal1100",
+   "difs": 5,
+   "estrelas": [
+    1.45,
+    4.59
+   ]
+  },
+  {
+   "id": 2314271,
+   "titulo": "Before Ascent",
+   "artista": "MIRIQO",
+   "mapper": "H4chyk0",
+   "difs": 3,
+   "estrelas": [
+    3.35,
+    4.92
+   ]
+  },
+  {
+   "id": 2308228,
+   "titulo": "Sigma Boy (Sped Up Ver.)",
+   "artista": "Betsy, Mariya Yankovskaya",
+   "mapper": "keksikosu",
+   "difs": 5,
+   "estrelas": [
+    1.42,
+    3.67
+   ]
+  },
+  {
+   "id": 2306554,
+   "titulo": "Hercules",
+   "artista": "Abel",
+   "mapper": "Linzer Cookie",
+   "difs": 5,
+   "estrelas": [
+    2.03,
+    4.78
+   ]
+  },
+  {
+   "id": 2303845,
+   "titulo": "NERF THIS!",
+   "artista": "splitter",
+   "mapper": "Ainer",
+   "difs": 1,
+   "estrelas": [
+    3.74,
+    3.74
+   ]
+  },
+  {
+   "id": 2300542,
+   "titulo": "Midnight grow feat. mami",
+   "artista": "Mameyudoufu",
+   "mapper": "-MysticEyes",
+   "difs": 2,
+   "estrelas": [
+    3.42,
+    4.17
+   ]
+  },
+  {
+   "id": 2298494,
+   "titulo": "Gaviscon (Cut Ver.)",
+   "artista": "Ruby My Dear",
+   "mapper": "Antipole",
+   "difs": 4,
+   "estrelas": [
+    3.5,
+    5.2
+   ]
+  },
+  {
+   "id": 2298007,
+   "titulo": "Lobelia (Short Ver.)",
+   "artista": "AAAA",
+   "mapper": "Rurv",
+   "difs": 4,
+   "estrelas": [
+    2.39,
+    5.31
+   ]
+  },
+  {
+   "id": 2288761,
+   "titulo": "Pangaea Girls (Magic Feeling)",
+   "artista": "Candy Claws",
+   "mapper": "Relae",
+   "difs": 2,
+   "estrelas": [
+    3.39,
+    4.12
+   ]
+  },
+  {
+   "id": 2285995,
+   "titulo": "What do you want from me?",
+   "artista": "Bad Omens",
+   "mapper": "Logan636",
+   "difs": 1,
+   "estrelas": [
+    3.9,
+    3.9
+   ]
+  },
+  {
+   "id": 2285647,
+   "titulo": "WISH",
+   "artista": "inoqx",
+   "mapper": "Zxnee",
+   "difs": 7,
+   "estrelas": [
+    1.94,
+    5.61
+   ]
+  },
+  {
+   "id": 2278655,
+   "titulo": "Satellite (Sewerslvt Edit)",
+   "artista": "OceanLab",
+   "mapper": "Znow",
+   "difs": 2,
+   "estrelas": [
+    3.17,
+    3.64
+   ]
+  },
+  {
+   "id": 2278354,
+   "titulo": "Pentagramma (hardstyle yabujin core) Remix",
+   "artista": "Dj fullcola666",
+   "mapper": "zohie",
+   "difs": 6,
+   "estrelas": [
+    2.48,
+    6.22
+   ]
+  },
+  {
+   "id": 2276850,
+   "titulo": "Imagination",
+   "artista": "lunari.io & Shiroi-Ice",
+   "mapper": "FlappiBakuse",
+   "difs": 4,
+   "estrelas": [
+    1.86,
+    4.68
+   ]
+  },
+  {
+   "id": 2275724,
+   "titulo": "3",
+   "artista": "2hollis",
+   "mapper": "Concepte",
+   "difs": 4,
+   "estrelas": [
+    3.16,
+    5.07
+   ]
+  },
+  {
+   "id": 2275105,
+   "titulo": "Thinking Of",
+   "artista": "The Musical Ghost",
+   "mapper": "chocomilku-",
+   "difs": 6,
+   "estrelas": [
+    1.3,
+    4.24
+   ]
+  },
+  {
+   "id": 2273948,
+   "titulo": "ABC (feat. Sophia Black)",
+   "artista": "Polyphia",
+   "mapper": "Scotty",
+   "difs": 3,
+   "estrelas": [
+    3.33,
+    4.99
+   ]
+  },
+  {
+   "id": 2270163,
+   "titulo": "Krasavitsa",
+   "artista": "ANGUISH, vlad pivo, YARCHE SOLNCA & ily",
+   "mapper": "Shoost",
+   "difs": 6,
+   "estrelas": [
+    1.37,
+    4.93
+   ]
+  },
+  {
+   "id": 2268842,
+   "titulo": "BAKENOHANA",
+   "artista": "25-ji, Nightcord de. x KAITO",
+   "mapper": "Stereotype",
+   "difs": 4,
+   "estrelas": [
+    2.47,
+    4.53
+   ]
+  },
+  {
+   "id": 2266555,
+   "titulo": "Super Shy",
+   "artista": "NewJeans",
+   "mapper": "Robeats",
+   "difs": 4,
+   "estrelas": [
+    1.3,
+    3.29
+   ]
+  },
+  {
+   "id": 2264652,
+   "titulo": "Ct",
+   "artista": "Haijima Ginka (CV: Shibuya Azuki)",
+   "mapper": "anatharax",
+   "difs": 2,
+   "estrelas": [
+    3.38,
+    4.28
+   ]
+  },
+  {
+   "id": 2259021,
+   "titulo": "City Lights feat. EVO+, Jinmenusagi (Pa's Lam System Remix)",
+   "artista": "HyperJuice",
+   "mapper": "Reihynn",
+   "difs": 6,
+   "estrelas": [
+    1.29,
+    4.4
+   ]
+  },
+  {
+   "id": 2254458,
+   "titulo": "Top 10 staTues tHat CriEd bloOd",
+   "artista": "Bring Me The Horizon",
+   "mapper": "Kibitz",
+   "difs": 4,
+   "estrelas": [
+    2.62,
+    4.83
+   ]
+  },
+  {
+   "id": 2249252,
+   "titulo": "Extra Stage",
+   "artista": "Sot-C",
+   "mapper": "chy030_ft_pH5_6",
+   "difs": 4,
+   "estrelas": [
+    3.17,
+    5.4
+   ]
+  },
+  {
+   "id": 2240934,
+   "titulo": "nostalgia",
+   "artista": "shxpe",
+   "mapper": "SitekX",
+   "difs": 4,
+   "estrelas": [
+    1.23,
+    3.49
+   ]
+  },
+  {
+   "id": 2238661,
+   "titulo": "Supernova (Cut Ver.)",
+   "artista": "aespa",
+   "mapper": "Miaurichesu",
+   "difs": 4,
+   "estrelas": [
+    1.46,
+    4.09
+   ]
+  },
+  {
+   "id": 2234584,
+   "titulo": "Hallucinate (Cut Ver.)",
+   "artista": "False Noise",
+   "mapper": "-MysticEyes",
+   "difs": 3,
+   "estrelas": [
+    2.87,
+    4.37
+   ]
+  },
+  {
+   "id": 2215693,
+   "titulo": "HIGHSCHOOL OF THE DEAD (TV Size)",
+   "artista": "KISIDA KYODAN & THE AKEBOSI ROCKETS",
+   "mapper": "Initial D",
+   "difs": 5,
+   "estrelas": [
+    1.51,
+    4.31
+   ]
+  },
+  {
+   "id": 2214906,
+   "titulo": "BIBBIDIBA",
+   "artista": "Hoshimachi Suisei",
+   "mapper": "AelSan",
+   "difs": 2,
+   "estrelas": [
+    3.28,
+    4.02
+   ]
+  },
+  {
+   "id": 2211868,
+   "titulo": "Komodo Dragon",
+   "artista": "nicopatty",
+   "mapper": "Ucitysm",
+   "difs": 4,
+   "estrelas": [
+    1.63,
+    3.83
+   ]
+  },
+  {
+   "id": 2197956,
+   "titulo": "Swamp Thing (Cut Ver.)",
+   "artista": "Pegboard Nerds",
+   "mapper": "Nicknem_",
+   "difs": 4,
+   "estrelas": [
+    2.61,
+    4.29
+   ]
+  },
+  {
+   "id": 2197260,
+   "titulo": "Azul",
+   "artista": "Zoe",
+   "mapper": "N4iveDx",
+   "difs": 3,
+   "estrelas": [
+    3.25,
+    5.1
+   ]
+  },
+  {
+   "id": 2195192,
+   "titulo": "Bad for me (Dz'Xa's Amenpunk)",
+   "artista": "Official HIGE DANdism",
+   "mapper": "DraterTD",
+   "difs": 4,
+   "estrelas": [
+    3.35,
+    5.28
+   ]
+  },
+  {
+   "id": 2194306,
+   "titulo": "Got a Date?",
+   "artista": "HOYO-MiX",
+   "mapper": "Reyi",
+   "difs": 6,
+   "estrelas": [
+    1.1,
+    4.83
+   ]
+  },
+  {
+   "id": 2182334,
+   "titulo": "Glaza (Sped Up Ver.)",
+   "artista": "ANGUISH, POCHTISCHASTLIV & ily",
+   "mapper": "Flade",
+   "difs": 9,
+   "estrelas": [
+    1.64,
+    5.45
+   ]
+  },
+  {
+   "id": 2171297,
+   "titulo": "Rasselbande [HARDTEKK BOOTLEG]",
+   "artista": "Ruetekker",
+   "mapper": "AinXt-",
+   "difs": 4,
+   "estrelas": [
+    2.51,
+    4.25
+   ]
+  },
+  {
+   "id": 2165022,
+   "titulo": "you were my gravity",
+   "artista": "haunt",
+   "mapper": "DiscorDBoI",
+   "difs": 4,
+   "estrelas": [
+    3.03,
+    4.79
+   ]
+  },
+  {
+   "id": 2155351,
+   "titulo": "N.O.",
+   "artista": "Camellia",
+   "mapper": "Nicknem_",
+   "difs": 5,
+   "estrelas": [
+    2.33,
+    5.2
+   ]
+  },
+  {
+   "id": 2124747,
+   "titulo": "fake ass bitches (Cut Ver.)",
+   "artista": "goreshit",
+   "mapper": "flvxify",
+   "difs": 9,
+   "estrelas": [
+    1.48,
+    5.39
+   ]
+  },
+  {
+   "id": 2117309,
+   "titulo": "Scardi",
+   "artista": "Feryquitous",
+   "mapper": "BlankFace74",
+   "difs": 5,
+   "estrelas": [
+    1.58,
+    4.4
+   ]
+  },
+  {
+   "id": 2110486,
+   "titulo": "GOOD LOYAL THOTS (Instrumental Ver.)",
+   "artista": "ODECORE",
+   "mapper": "JahsehOnMyWrist",
+   "difs": 5,
+   "estrelas": [
+    1.17,
+    4.43
+   ]
+  },
+  {
+   "id": 2099865,
+   "titulo": "DESTRUCTION 3,2,1",
+   "artista": "Normal1zer vs. Broken Nerdz",
+   "mapper": "Rivals_7",
+   "difs": 12,
+   "estrelas": [
+    0.88,
+    7.03
+   ]
+  },
+  {
+   "id": 2098225,
+   "titulo": "Sage",
+   "artista": "Camellia",
+   "mapper": "AelSan",
+   "difs": 3,
+   "estrelas": [
+    2.36,
+    4.3
+   ]
+  },
+  {
+   "id": 2084909,
+   "titulo": "black tar heroin",
+   "artista": "fur:trash",
+   "mapper": "PouriK",
+   "difs": 4,
+   "estrelas": [
+    2.4,
+    4.34
+   ]
+  },
+  {
+   "id": 2075080,
+   "titulo": "jetset",
+   "artista": "cewer",
+   "mapper": "[-Omni-]",
+   "difs": 5,
+   "estrelas": [
+    1.66,
+    4.09
+   ]
+  },
+  {
+   "id": 2062486,
+   "titulo": "tell me i'm dreaming",
+   "artista": "Iwakura",
+   "mapper": "-MysticEyes",
+   "difs": 4,
+   "estrelas": [
+    1.95,
+    3.59
+   ]
+  },
+  {
+   "id": 2045182,
+   "titulo": "rog-unlimitation",
+   "artista": "xaki",
+   "mapper": "Vincus",
+   "difs": 5,
+   "estrelas": [
+    1.38,
+    5.31
+   ]
+  },
+  {
+   "id": 2039455,
+   "titulo": "MURDER PLOT",
+   "artista": "KORDHELL",
+   "mapper": "Hydria",
+   "difs": 4,
+   "estrelas": [
+    2.2,
+    4.32
+   ]
+  },
+  {
+   "id": 2029995,
+   "titulo": "Smooth Operator [RICHIE ROZEX REMIX]",
+   "artista": "Sade",
+   "mapper": "White Hare",
+   "difs": 2,
+   "estrelas": [
+    3.79,
+    4.47
+   ]
+  },
+  {
+   "id": 1986822,
+   "titulo": "SYSTEM ERROR",
+   "artista": "Laur",
+   "mapper": "NamelessFanatic",
+   "difs": 5,
+   "estrelas": [
+    3.86,
+    8.03
+   ]
+  },
+  {
+   "id": 1954374,
+   "titulo": "Wolves Standing Towards Enemies",
+   "artista": "Camellia",
+   "mapper": "Ryax",
+   "difs": 12,
+   "estrelas": [
+    1.41,
+    6.64
+   ]
+  },
+  {
+   "id": 1947714,
+   "titulo": "Gabberse Town",
+   "artista": "Renard",
+   "mapper": "Anwul_",
+   "difs": 5,
+   "estrelas": [
+    1.64,
+    5.12
+   ]
+  },
+  {
+   "id": 1914904,
+   "titulo": "excez",
+   "artista": "Aoi",
+   "mapper": "De4th_",
+   "difs": 6,
+   "estrelas": [
+    1.39,
+    5.77
+   ]
+  },
+  {
+   "id": 1900450,
+   "titulo": "Kill 'Em All",
+   "artista": "Massive New Krew",
+   "mapper": "Fawcro",
+   "difs": 3,
+   "estrelas": [
+    2.25,
+    4.42
+   ]
+  },
+  {
+   "id": 1886842,
+   "titulo": "Chat perdu",
+   "artista": "Feryquitous",
+   "mapper": "-mint-",
+   "difs": 3,
+   "estrelas": [
+    2.03,
+    3.33
+   ]
+  },
+  {
+   "id": 1858055,
+   "titulo": "team edward",
+   "artista": "meat computer",
+   "mapper": "White Hare",
+   "difs": 6,
+   "estrelas": [
+    1.74,
+    5.05
+   ]
+  },
+  {
+   "id": 1802351,
+   "titulo": "Testify",
+   "artista": "void (Mournfinale) feat. Hoshikuma Minami",
+   "mapper": "Akasha-",
+   "difs": 8,
+   "estrelas": [
+    1.32,
+    5.51
+   ]
+  },
+  {
+   "id": 1785626,
+   "titulo": "Pappare * Jinsei! Banbanzai! (Game Ver.)",
+   "artista": "Pastel*Palettes",
+   "mapper": "Al-Reina",
+   "difs": 4,
+   "estrelas": [
+    1.6,
+    4.09
+   ]
+  },
+  {
+   "id": 1761150,
+   "titulo": "DISPARATE",
+   "artista": "BEMANI Sound Team \"Captain Sonic\"",
+   "mapper": "Alptraum",
+   "difs": 4,
+   "estrelas": [
+    2.27,
+    4.6
+   ]
+  },
+  {
+   "id": 1726370,
+   "titulo": "Final-Boss-Chan",
+   "artista": "Camellia",
+   "mapper": "Critical_Star",
+   "difs": 6,
+   "estrelas": [
+    1.82,
+    5.37
+   ]
+  },
+  {
+   "id": 1671241,
+   "titulo": "SPUTNIK-3",
+   "artista": "II-L",
+   "mapper": "DarkeBluu",
+   "difs": 3,
+   "estrelas": [
+    2.17,
+    3.88
+   ]
+  },
+  {
+   "id": 1670140,
+   "titulo": "Alpha Centauri (Receptor Remix) (Cut Ver.)",
+   "artista": "Noisia",
+   "mapper": "hna",
+   "difs": 1,
+   "estrelas": [
+    3.57,
+    3.57
+   ]
+  },
+  {
+   "id": 1564644,
+   "titulo": "Holdin' On (Skrillex and Nero Remix) (Cut Ver.)",
+   "artista": "I SEE MONSTAS",
+   "mapper": "Flade",
+   "difs": 4,
+   "estrelas": [
+    1.46,
+    3.63
+   ]
+  },
+  {
+   "id": 1538859,
+   "titulo": "Specialist (Cut Ver.)",
+   "artista": "Billain",
+   "mapper": "hna",
+   "difs": 5,
+   "estrelas": [
+    1.7,
+    4.05
+   ]
+  },
+  {
+   "id": 1495852,
+   "titulo": "Q?",
+   "artista": "Reol",
+   "mapper": "Pairoxd",
+   "difs": 1,
+   "estrelas": [
+    3.66,
+    3.66
+   ]
+  },
+  {
+   "id": 1359603,
+   "titulo": "Time",
+   "artista": "G Jones",
+   "mapper": "Arccat",
+   "difs": 2,
+   "estrelas": [
+    3.28,
+    3.99
+   ]
+  },
+  {
+   "id": 1325043,
+   "titulo": "QiXiN MAdN3ss 2153",
+   "artista": "DJ Noriken vs. MASAKI",
+   "mapper": "Murumoo",
+   "difs": 4,
+   "estrelas": [
+    2.87,
+    5.07
+   ]
+  },
+  {
+   "id": 1283599,
+   "titulo": "SELF DESTRUCT",
+   "artista": "sakuraburst",
+   "mapper": "Umo-",
+   "difs": 2,
+   "estrelas": [
+    3.02,
+    4.33
+   ]
+  },
+  {
+   "id": 1217567,
+   "titulo": "kookaburra remix",
+   "artista": "Vini Vici",
+   "mapper": "eon",
+   "difs": 3,
+   "estrelas": [
+    1.52,
+    3.45
+   ]
+  },
+  {
+   "id": 1213465,
+   "titulo": "1,000,000 TIMES",
+   "artista": "MY FIRST STORY feat. chelly (EGOIST)",
+   "mapper": "angki",
+   "difs": 4,
+   "estrelas": [
+    1.7,
+    4.37
+   ]
+  },
+  {
+   "id": 1159083,
+   "titulo": "Lost Within",
+   "artista": "A Himitsu",
+   "mapper": "PokeSky",
+   "difs": 1,
+   "estrelas": [
+    3.77,
+    3.77
+   ]
+  },
+  {
+   "id": 1156843,
+   "titulo": "5150",
+   "artista": "THE ORAL CIGARETTES",
+   "mapper": "Pairoxd",
+   "difs": 4,
+   "estrelas": [
+    2.18,
+    4.39
+   ]
+  },
+  {
+   "id": 1141872,
+   "titulo": "ReI",
+   "artista": "THE ORAL CIGARETTES",
+   "mapper": "Stelar",
+   "difs": 4,
+   "estrelas": [
+    1.35,
+    4.45
+   ]
+  },
+  {
+   "id": 1140163,
+   "titulo": "Nhelv",
+   "artista": "Silentroom",
+   "mapper": "Leniane",
+   "difs": 5,
+   "estrelas": [
+    1.59,
+    4.78
+   ]
+  },
+  {
+   "id": 1139370,
+   "titulo": "Dance With Nightsky",
+   "artista": "HyuN",
+   "mapper": "Unpredictable",
+   "difs": 4,
+   "estrelas": [
+    1.54,
+    3.25
+   ]
+  },
+  {
+   "id": 1103524,
+   "titulo": "Drop The Fire",
+   "artista": "KASAI HARCORES",
+   "mapper": "eon",
+   "difs": 3,
+   "estrelas": [
+    3.12,
+    5.06
+   ]
+  },
+  {
+   "id": 1088347,
+   "titulo": "Tenohira de odoru",
+   "artista": "sokoninaru",
+   "mapper": "Shinitagari",
+   "difs": 4,
+   "estrelas": [
+    2.12,
+    4.91
+   ]
+  },
+  {
+   "id": 1017310,
+   "titulo": "Sesshoku (Cut Ver.)",
+   "artista": "THE ORAL CIGARETTES",
+   "mapper": "-[ Peachy ]-",
+   "difs": 4,
+   "estrelas": [
+    1.93,
+    4.39
+   ]
+  },
+  {
+   "id": 912201,
+   "titulo": "INF-B <L-aste-R>",
+   "artista": "Kaneko Chiharu",
+   "mapper": "SpectorDG",
+   "difs": 5,
+   "estrelas": [
+    1.48,
+    5
+   ]
+  },
+  {
+   "id": 765055,
+   "titulo": "Paradigm Shift",
+   "artista": "Morimori Atsushi",
+   "mapper": "eiri-",
+   "difs": 4,
+   "estrelas": [
+    1.5,
+    4.47
+   ]
+  },
+  {
+   "id": 723633,
+   "titulo": "Whiplash ft. josh pan (sakuraburst Remix)",
+   "artista": "X&G",
+   "mapper": "error_exe777",
+   "difs": 3,
+   "estrelas": [
+    1.56,
+    3.45
+   ]
+  },
+  {
+   "id": 694349,
+   "titulo": "MONSTER",
+   "artista": "Reol",
+   "mapper": "atian540",
+   "difs": 4,
+   "estrelas": [
+    1.41,
+    3.6
+   ]
+  },
+  {
+   "id": 692910,
+   "titulo": "Equinox",
+   "artista": "Billx",
+   "mapper": "Janko",
+   "difs": 4,
+   "estrelas": [
+    1.56,
+    4.65
+   ]
+  },
+  {
+   "id": 680986,
+   "titulo": "Einen Jodler hoer ich gern",
+   "artista": "Takeo Ischi",
+   "mapper": "Feerum",
+   "difs": 4,
+   "estrelas": [
+    0.83,
+    2.73
+   ]
+  },
+  {
+   "id": 666119,
+   "titulo": "Crow's Ghost",
+   "artista": "Twenty Knives",
+   "mapper": "Shoegazer",
+   "difs": 5,
+   "estrelas": [
+    1.73,
+    3.9
+   ]
+  },
+  {
+   "id": 657834,
+   "titulo": "Abyss Of The Darkness (Cut Ver.)",
+   "artista": "DJ CHUCKY",
+   "mapper": "AutotelicBrown",
+   "difs": 4,
+   "estrelas": [
+    3.18,
+    5.34
+   ]
+  },
+  {
+   "id": 622946,
+   "titulo": "fuego (sakuraburst remix)",
+   "artista": "KOAN Sound & Asa",
+   "mapper": "Couil",
+   "difs": 4,
+   "estrelas": [
+    1.54,
+    4.26
+   ]
+  },
+  {
+   "id": 597690,
+   "titulo": "Grimm (Kobaryo's FTN-Remix)",
+   "artista": "RoughSketch feat.Aikapin",
+   "mapper": "CHARGE",
+   "difs": 6,
+   "estrelas": [
+    1.45,
+    5.31
+   ]
+  },
+  {
+   "id": 591442,
+   "titulo": "Nostalgic (Nightcore Mix)",
+   "artista": "S3RL feat Harri Rush",
+   "mapper": "nold_1702",
+   "difs": 2,
+   "estrelas": [
+    2.89,
+    4.02
+   ]
+  },
+  {
+   "id": 575053,
+   "titulo": "Exit This Earth's Atomosphere",
+   "artista": "Camellia",
+   "mapper": "Protastic101",
+   "difs": 6,
+   "estrelas": [
+    1.49,
+    5.33
+   ]
+  },
+  {
+   "id": 574129,
+   "titulo": "Stray in Chaos",
+   "artista": "Fear, and Loathing in Las Vegas",
+   "mapper": "puxtu",
+   "difs": 2,
+   "estrelas": [
+    3.29,
+    4.27
+   ]
+  },
+  {
+   "id": 555076,
+   "titulo": "Trigger (Zekk Remix)",
+   "artista": "Dustvoxx",
+   "mapper": "Wonki",
+   "difs": 4,
+   "estrelas": [
+    1.93,
+    5.22
+   ]
+  },
+  {
+   "id": 537860,
+   "titulo": "CITRUS MONSTER",
+   "artista": "D-Cee",
+   "mapper": "Hakurei Yoru",
+   "difs": 5,
+   "estrelas": [
+    2.52,
+    5.34
+   ]
+  },
+  {
+   "id": 511435,
+   "titulo": "Mobbyca",
+   "artista": "ARM",
+   "mapper": "_Stan",
+   "difs": 4,
+   "estrelas": [
+    1.48,
+    3.87
+   ]
+  },
+  {
+   "id": 480298,
+   "titulo": "Mikasa",
+   "artista": "Veil of Maya",
+   "mapper": "Bergy",
+   "difs": 2,
+   "estrelas": [
+    3.4,
+    4.72
+   ]
+  },
+  {
+   "id": 475591,
+   "titulo": "Tenshinranman Haikara Hime",
+   "artista": "capitaro",
+   "mapper": "Syadow-",
+   "difs": 4,
+   "estrelas": [
+    1.47,
+    3.92
+   ]
+  },
+  {
+   "id": 440508,
+   "titulo": "Big Money",
+   "artista": "The Quick Brown Fox",
+   "mapper": "Mage",
+   "difs": 5,
+   "estrelas": [
+    1.45,
+    5.42
+   ]
+  },
+  {
+   "id": 409025,
+   "titulo": "If You Can't Hang",
+   "artista": "Sleeping With Sirens",
+   "mapper": "pishifat",
+   "difs": 2,
+   "estrelas": [
+    3.1,
+    3.97
+   ]
+  },
+  {
+   "id": 398366,
+   "titulo": "Orange File",
+   "artista": "deadmau5",
+   "mapper": "Hydria",
+   "difs": 3,
+   "estrelas": [
+    1.58,
+    3.3
+   ]
+  },
+  {
+   "id": 385444,
+   "titulo": "eastward",
+   "artista": "ginkiha",
+   "mapper": "Rizqy",
+   "difs": 3,
+   "estrelas": [
+    1.96,
+    4.39
+   ]
+  },
+  {
+   "id": 381397,
+   "titulo": "Anemoi",
+   "artista": "ginkiha",
+   "mapper": "[ A v a l o n ]",
+   "difs": 6,
+   "estrelas": [
+    1.45,
+    4.54
+   ]
+  },
+  {
+   "id": 368064,
+   "titulo": "A Match Into Water",
+   "artista": "Pierce The Veil",
+   "mapper": "puxtu",
+   "difs": 4,
+   "estrelas": [
+    1.49,
+    4.1
+   ]
+  },
+  {
+   "id": 357060,
+   "titulo": "Kakuzetsu Thanatos",
+   "artista": "Rohi",
+   "mapper": "_underjoy",
+   "difs": 5,
+   "estrelas": [
+    1.42,
+    5.36
+   ]
+  },
+  {
+   "id": 277421,
+   "titulo": "Senbonzakura",
+   "artista": "Lindsey Stirling",
+   "mapper": "MrSergio",
+   "difs": 2,
+   "estrelas": [
+    2.09,
+    3.3
+   ]
+  }
+ ]
+}
