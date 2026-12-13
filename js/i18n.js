@@ -116,8 +116,31 @@ function casar(tag) {
   return null;
 }
 
-/** A língua salva ou, na primeira visita, a do navegador (pt-BR se não for nenhuma das cinco). */
+/** ?lang=en no endereço: cada língua tem um endereço próprio, para as buscas acharem as cinco (hreflang no index.html). */
+function linguaDoEndereco() {
+  try {
+    return casar(new URLSearchParams(location.search).get("lang"));
+  } catch {
+    return null;
+  }
+}
+
+/** O canonical acompanha o endereço: com ?lang, o da língua; sem, a raiz (que escolhe a língua sozinha, o x-default). */
+function marcarCanonico() {
+  let l = document.querySelector('link[rel="canonical"]');
+  if (!l) {
+    l = document.createElement("link");
+    l.rel = "canonical";
+    document.head.appendChild(l);
+  }
+  const temLang = new URLSearchParams(location.search).has("lang");
+  l.href = location.origin + location.pathname + (temLang ? `?lang=${atual.cod}` : "");
+}
+
+/** A língua do endereço (?lang=), a salva ou, na primeira visita, a do navegador (pt-BR se não for nenhuma das cinco). */
 export function linguaInicial() {
+  const u = linguaDoEndereco();
+  if (u) return u;
   try {
     const s = localStorage.getItem(CHAVE);
     if (LINGUAS.some((l) => l.cod === s)) return s;
@@ -144,12 +167,14 @@ export async function carregar(cod) {
   atual = l;
   avisados.clear();
   document.documentElement.lang = l.cod;
+  marcarCanonico();
 }
 
 /** Troca a língua, guarda a escolha e avisa a página (evento "fube:lingua"). */
 export async function mudarLingua(cod) {
   if (cod === atual.cod) return;
   try { localStorage.setItem(CHAVE, cod); } catch { /* sem localStorage */ }
+  history.replaceState(history.state, "", `${location.pathname}?lang=${cod}${location.hash}`);
   await carregar(cod);
   window.dispatchEvent(new CustomEvent("fube:lingua"));
 }

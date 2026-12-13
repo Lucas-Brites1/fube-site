@@ -8,11 +8,11 @@ export default async function perfil(el, { args }) {
   let j;
   try { j = await api.perfil(nome); } catch { j = undefined; }
   if (!j) {
-    document.title = t("Jogador não encontrado") + " — Fube";
+    document.title = t("Jogador não encontrado no Fube");
     el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${j === undefined ? t("Não deu para abrir o perfil") : t("Ninguém com esse nome")}</h1><p>${t("Confira o nome de usuário ou busque na lista de jogadores.")}</p><a class="btn btn-prim" href="#/jogadores?q=${encodeURIComponent(nome)}">${icone("busca")} ${t("Buscar “{0}”", nome)}</a></div></div>`);
     return;
   }
-  document.title = `${j.nome} — Fube`;
+  document.title = t("{0} no Fube", j.nome);
   const agora = api.agora();
   const meu = api.sessao()?.nome?.toLowerCase() === j.nome.toLowerCase();
   const capaSet = j.melhores[0] ? api.mapa(j.melhores[0].setId) : null;

@@ -24,7 +24,7 @@ const CHAMADA = 2554787;
 const fonte = (x) => ({ srcset: `${imgJogo(x.img + "-qp.jpg")} 540w, ${imgJogo(x.img + "-q.jpg")} 900w`, src: imgJogo(x.img + "-qp.jpg") });
 
 export default async function inicio(el) {
-  document.title = t("Fube — jogo de ritmo 4K");
+  document.title = t("Fube: jogo de ritmo 4K grátis, no estilo osu!mania e Quaver");
   const sets = api.mapas();
   let top = [];
   const [r, rel] = await Promise.all([api.ranking("fp").catch(() => null), api.release()]);
@@ -42,7 +42,7 @@ export default async function inicio(el) {
   <section class="heroi" style="${estiloArte(MUSICA_DO_MENU, "g")}">
     <div class="wrap">
       <div>
-        <h1 class="lockup"><svg aria-hidden="true"><use href="#i-marca"/></svg>FUBE</h1>
+        <h1 class="lockup"><svg aria-hidden="true"><use href="#i-marca"/></svg>FUBE<span class="so-leitor">${t(", jogo de ritmo 4K")}</span></h1>
         <p class="tag">${th("Jogo de ritmo <b>4K</b> grátis para Windows. Quatro teclas, um cubo de vidro para cada uma, e os mapas 4K da comunidade.")}</p>
         <div class="acoes">
           <a class="btn btn-prim btn-grande" href="#/baixar">${icone("baixar")} ${t("Baixar para Windows")} <span class="dica">${rel ? tam || "FB1.0" : t("em breve")}</span></a>

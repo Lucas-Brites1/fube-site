@@ -33,7 +33,6 @@ export default {
   "Não deu para abrir esta página.": "Couldn't open this page.",
   "O servidor pode estar fora do ar.": "The server might be down.",
   "Voltar ao início": "Back to home",
-  "Não achei": "Not found",
   "Essa face do cubo está vazia": "This face of the cube is empty",
   "Erro 404: o endereço não leva a nenhuma página. Gire o cubo de volta para o início ou procure um mapa.": "Error 404: this address doesn't lead to any page. Turn the cube back to home or look for a map.",
   "Ver os mapas": "Browse maps",
@@ -322,7 +321,6 @@ export default {
   "{0} ou arrastar gira o cubo entre Entrar e Criar conta, como no jogo.": "{0} or dragging turns the cube between Sign in and Create account, as in the game.",
 
   // js/paginas/inicio.js
-  "Fube — jogo de ritmo 4K": "Fube — 4K rhythm game",
   "Baixar para Windows": "Download for Windows",
   "em breve": "soon",
   "Teclas {0}": "Keys {0}",
@@ -367,7 +365,6 @@ export default {
   "{0} jogador|{0} jogadores": "{0} player|{0} players",
 
   // js/paginas/mapa.js
-  "Mapa não encontrado": "Map not found",
   "Esse mapa não está aqui": "That map isn't here",
   "Talvez ele tenha saído da lista. Busque pelo nome ou pelo artista.": "Maybe it left the list. Search by name or artist.",
   "Ou use o botão Baixar no Fube, lá em cima. Ele abre o jogo, se estiver fechado, e baixa o set inteiro.": "Or use the Download in Fube button up top. It opens the game if it's closed and downloads the whole set.",
@@ -444,7 +441,6 @@ export default {
   // js/paginas/noticias.js
   "O que entrou no jogo, contado com calma e com capturas de tela. A lista completa de mudanças fica no changelog.": "What's new in the game, told properly and with screenshots. The full list of changes is in the changelog.",
   "Ler a notícia": "Read more",
-  "Notícia não encontrada": "Post not found",
   "Essa notícia não existe": "That post doesn't exist",
   "O endereço pode ter mudado. Todas as notícias estão na lista.": "The address may have changed. All the news is in the list.",
   "A notícia mais nova": "Latest post",
@@ -455,7 +451,6 @@ export default {
   "Corrigido": "Fixed",
 
   // js/paginas/perfil.js
-  "Jogador não encontrado": "Player not found",
   "Não deu para abrir o perfil": "Couldn't open the profile",
   "Ninguém com esse nome": "Nobody by that name",
   "Confira o nome de usuário ou busque na lista de jogadores.": "Check the username or search the player list.",
@@ -508,7 +503,6 @@ export default {
   "O menu do Fube.": "Fube's menu.",
 
   // index.html
-  "Fube é um jogo de ritmo 4K com tema de cubo: biblioteca em dado, pista de 4 cubos, X1 online, editor de mapas e ranking por FP.": "Fube is a cube-themed 4K rhythm game: a library on a die, a 4-cube track, online X1, a map editor and FP rankings.",
   "Pular para o conteúdo": "Skip to content",
   "Fube, início": "Fube, home",
   "Buscar mapas e jogadores": "Search maps and players",
@@ -544,4 +538,25 @@ export default {
   "O Fube Beta 1.0 acabou de sair. As contas aparecem aqui assim que alguém cria uma, no jogo ou no site.": "Fube Beta 1.0 just came out. Accounts show up here as soon as someone creates one, in the game or on the site.",
   "Estes são os mapas do <b>pack inicial</b>, mapas 4K da comunidade escolhidos para começar. Cada dificuldade tem estrelas, cor de nível e FP. No jogo, busque o nome em <b>Mapas</b> e aperte Enter.": "These are the maps in the <b>starter pack</b>, community 4K maps picked to get you started. Every difficulty has stars, a level color and FP. In the game, search the name in <b>Maps</b> and press Enter.",
   "O Fube Beta 1.0 acabou de sair e ninguém tem recorde ainda. Jogue um mapa com a sua conta e você entra aqui.": "Fube Beta 1.0 just came out and nobody has a record yet. Play a map with your account and you'll show up here.",
+  // títulos sem traço e descrição para as buscas (13 dez)
+  "Página não encontrada no Fube": "Page not found on Fube",
+  "Baixar o Fube grátis para Windows": "Download Fube for Windows, free",
+  "Como jogar Fube, o jogo de ritmo 4K": "How to play Fube, the 4K rhythm game",
+  "Sua conta no Fube": "Your Fube account",
+  "Criar conta no Fube": "Create a Fube account",
+  "Entrar no Fube": "Sign in to Fube",
+  "Fube: jogo de ritmo 4K grátis, no estilo osu!mania e Quaver": "Fube: free 4K rhythm game like osu!mania and Quaver",
+  "Jogadores do Fube": "Fube players",
+  "Mapa não encontrado no Fube": "Map not found on Fube",
+  "{0} de {1}, mapa 4K no Fube": "{0} by {1}, 4K map on Fube",
+  "Mapas 4K do Fube": "Fube 4K maps",
+  "Notícias do Fube": "Fube news",
+  "Notícia não encontrada no Fube": "Post not found on Fube",
+  "{0}, nas notícias do Fube": "{0}, in Fube news",
+  "Changelog do Fube": "Fube changelog",
+  "Jogador não encontrado no Fube": "Player not found on Fube",
+  "{0} no Fube": "{0} on Fube",
+  "Ranking global do Fube": "Fube global rankings",
+  "Jogo de ritmo 4K grátis para PC, no estilo osu!mania e Quaver. Quatro teclas, mapas 4K da comunidade, ranking global, X1 online e editor de mapas, tudo com tema de cubo.": "Free 4K rhythm game for PC, like osu!mania and Quaver. Four keys, community 4K maps, global rankings, online X1 and a map editor, all with a cube theme.",
+  ", jogo de ritmo 4K": ", 4K rhythm game",
 };

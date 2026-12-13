@@ -29,7 +29,7 @@ const ATALHOS = [
 const TECLAS_TRADUZIDAS = new Set(["1 a 7", "Alt + roda", "Espaço"]);
 
 export default async function comoJogar(el) {
-  document.title = t("Como jogar") + " — Fube";
+  document.title = t("Como jogar Fube, o jogo de ritmo 4K");
   const j8 = janelas(8, 5).ms;
   const jFacil = janelas(8, 1.5).ms;
   const pesos = [100, 98.36, 65.57, 32.79, 16.39, 0];

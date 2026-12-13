@@ -116,7 +116,7 @@ export function ir(hash) {
 }
 
 function pagina404() {
-  document.title = t("Não achei") + " — Fube";
+  document.title = t("Página não encontrada no Fube");
   return html`<div class="wrap erro404"><div>
     ${raw(glifoCubo())}
     <h1>${t("Essa face do cubo está vazia")}</h1>

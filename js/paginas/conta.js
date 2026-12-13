@@ -8,7 +8,7 @@ import { arrastaCubo } from "../cubo3d.js";
 export default async function conta(el, { args }) {
   const s = api.sessao();
   if (s) {
-    document.title = t("Conta") + " — Fube";
+    document.title = t("Sua conta no Fube");
     el.innerHTML = String(html`<div class="conta-fundo" style="${fundo()}"><div class="wrap conta-pag" style="grid-template-columns:1fr;justify-items:center">
       <div class="painel conta-feita">
         <div style="display:flex;gap:16px;align-items:center">${avatar(s.nome, 64)}<div><h1 style="font-size:30px">${s.nome}</h1><p class="fraco">${t("Você já entrou na conta Fube.")}</p></div></div>
@@ -84,7 +84,7 @@ export default async function conta(el, { args }) {
     const d = mod4((criar ? 1 : 0) - pos);
     pos += d === 3 ? -1 : d;
     pousa();
-    document.title = (criar ? t("Criar conta") : t("Entrar")) + " — Fube";
+    document.title = criar ? t("Criar conta no Fube") : t("Entrar no Fube");
     fEntrar.inert = criar;
     fCriar.inert = !criar;
     if (semFoco) { semFoco = false; focar = false; }

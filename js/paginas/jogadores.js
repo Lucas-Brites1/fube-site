@@ -4,7 +4,7 @@ import * as api from "../api.js";
 import { cabecalho, setDeCapa } from "../pecas.js";
 
 export default async function jogadores(el, { busca }) {
-  document.title = t("Jogadores") + " — Fube";
+  document.title = t("Jogadores do Fube");
   let q = params(busca).q || "";
   el.innerHTML = String(html`
   ${cabecalho({ titulo: t("Jogadores"), sub: t("Ache um perfil pelo nome de usuário: posição, FP, precisão, notas e os melhores recordes."), set: setDeCapa(2) })}

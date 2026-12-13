@@ -9,7 +9,7 @@ const abas = (ativa) => html`<a href="#/noticias" class="${ativa === "n" ? "on" 
 const meta = (n, longa = false) => html`<span class="meta-n"><span class="chip" style="--c:${n.cor}">${t(n.tag)}</span><time datetime="${n.data}">${longa ? data(Date.parse(n.data)) : dataCurta(Date.parse(n.data))}</time></span>`;
 
 export async function noticias(el) {
-  document.title = t("Notícias") + " — Fube";
+  document.title = t("Notícias do Fube");
   const [primeira, ...resto] = NOTICIAS;
   el.innerHTML = String(html`
   ${cabecalho({ titulo: t("Notícias"), sub: t("O que entrou no jogo, contado com calma e com capturas de tela. A lista completa de mudanças fica no changelog."), set: setDeCapa(3), abas: abas("n") })}
@@ -35,11 +35,11 @@ function texto(s) {
 export async function noticia(el, { args }) {
   const n = NOTICIAS.find((x) => x.slug === args[0]);
   if (!n) {
-    document.title = t("Notícia não encontrada") + " — Fube";
+    document.title = t("Notícia não encontrada no Fube");
     el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${t("Essa notícia não existe")}</h1><p>${t("O endereço pode ter mudado. Todas as notícias estão na lista.")}</p><a class="btn btn-prim" href="#/noticias">${icone("voltar")} ${t("Todas as notícias")}</a></div></div>`);
     return;
   }
-  document.title = `${t(n.titulo)} — Fube`;
+  document.title = t("{0}, nas notícias do Fube", t(n.titulo));
   const i = NOTICIAS.indexOf(n);
   const prox = NOTICIAS[i + 1] || NOTICIAS[0];
   const [img, legenda] = imgNoticia(n, "g");
@@ -65,7 +65,7 @@ export async function noticia(el, { args }) {
 }
 
 export async function changelog(el) {
-  document.title = t("Changelog") + " — Fube";
+  document.title = t("Changelog do Fube");
   el.innerHTML = String(html`
   ${cabecalho({ titulo: t("Changelog"), sub: t("Tudo o que mudou, por build, do mais novo para o mais antigo."), set: setDeCapa(4), abas: abas("c") })}
   <div class="wrap pag">

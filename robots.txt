@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fubegame.com/sitemap.xml

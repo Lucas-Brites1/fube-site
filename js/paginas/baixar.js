@@ -17,7 +17,7 @@ const passos = () => [
 
 // Para quem mantém o site: o botão liga sozinho quando a release de CONFIG.download (js/config.js) tiver o .zip.
 export default async function baixar(el) {
-  document.title = t("Baixar") + " — Fube";
+  document.title = t("Baixar o Fube grátis para Windows");
   const dl = CONFIG.download;
   const rel = await api.release();
   const tam = rel ? megas(rel.bytes) : "";

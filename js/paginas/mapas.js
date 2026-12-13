@@ -18,7 +18,7 @@ const POR_VEZ = 24;
 const semAcento = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 export default async function mapas(el, { busca }) {
-  document.title = t("Mapas") + " — Fube";
+  document.title = t("Mapas 4K do Fube");
   const todos = api.mapas();
   const textoDe = new Map(todos.map((s) => [s.id, semAcento(`${s.t} ${s.a} ${s.c} ${s.tu} ${s.au} ${s.d.map((d) => d.v).join(" ")}`)]));
   const capa = setDeCapa(0);

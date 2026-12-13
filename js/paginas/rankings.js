@@ -7,7 +7,7 @@ const POR_PAG = 50;
 const TIPOS = [["fp", "FP"], ["pontos", k("Pontos")]];
 
 export default async function rankings(el, { busca }) {
-  document.title = t("Rankings") + " — Fube";
+  document.title = t("Ranking global do Fube");
   let p = params(busca);
   const tipoDe = (q) => (q.tipo === "pontos" ? "pontos" : "fp");
   el.innerHTML = String(html`

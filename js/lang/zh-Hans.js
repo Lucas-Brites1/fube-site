@@ -33,7 +33,6 @@ export default {
   "Não deu para abrir esta página.": "无法打开此页面。",
   "O servidor pode estar fora do ar.": "服务器可能无法访问。",
   "Voltar ao início": "返回主页",
-  "Não achei": "未找到",
   "Essa face do cubo está vazia": "方块的这一面是空的",
   "Erro 404: o endereço não leva a nenhuma página. Gire o cubo de volta para o início ou procure um mapa.": "错误 404：这个地址没有对应的页面。把方块转回主页，或者搜索谱面吧。",
   "Ver os mapas": "查看谱面",
@@ -322,7 +321,6 @@ export default {
   "{0} ou arrastar gira o cubo entre Entrar e Criar conta, como no jogo.": "{0} 或拖动，可在登录和注册之间旋转方块，和游戏里一样。",
 
   // js/paginas/inicio.js
-  "Fube — jogo de ritmo 4K": "Fube — 4K 音游",
   "Baixar para Windows": "下载 Windows 版",
   "em breve": "即将推出",
   "Teclas {0}": "按键 {0}",
@@ -367,7 +365,6 @@ export default {
   "{0} jogador|{0} jogadores": "{0} 名玩家",
 
   // js/paginas/mapa.js
-  "Mapa não encontrado": "找不到谱面",
   "Esse mapa não está aqui": "这里没有这张谱面",
   "Talvez ele tenha saído da lista. Busque pelo nome ou pelo artista.": "它可能已经从列表中移除了。试试按名称或艺术家搜索。",
   "Ou use o botão Baixar no Fube, lá em cima. Ele abre o jogo, se estiver fechado, e baixa o set inteiro.": "也可以用上方的“在 Fube 中下载”按钮。如果游戏没开，它会打开游戏，并下载整个谱面集。",
@@ -444,7 +441,6 @@ export default {
   // js/paginas/noticias.js
   "O que entrou no jogo, contado com calma e com capturas de tela. A lista completa de mudanças fica no changelog.": "游戏里新增了什么，配上截图慢慢讲。完整的改动列表请看更新日志。",
   "Ler a notícia": "阅读全文",
-  "Notícia não encontrada": "找不到新闻",
   "Essa notícia não existe": "这条新闻不存在",
   "O endereço pode ter mudado. Todas as notícias estão na lista.": "地址可能变了。所有新闻都在列表里。",
   "A notícia mais nova": "最新一条新闻",
@@ -455,7 +451,6 @@ export default {
   "Corrigido": "修复",
 
   // js/paginas/perfil.js
-  "Jogador não encontrado": "找不到玩家",
   "Não deu para abrir o perfil": "无法打开个人资料",
   "Ninguém com esse nome": "没有叫这个名字的玩家",
   "Confira o nome de usuário ou busque na lista de jogadores.": "请检查用户名，或在玩家列表中搜索。",
@@ -508,7 +503,6 @@ export default {
   "O menu do Fube.": "Fube 的菜单。",
 
   // index.html
-  "Fube é um jogo de ritmo 4K com tema de cubo: biblioteca em dado, pista de 4 cubos, X1 online, editor de mapas e ranking por FP.": "Fube 是一款方块主题的 4K 音游：骰子曲库、四方块轨道、X1 在线对战、谱面编辑器和 FP 排行榜。",
   "Pular para o conteúdo": "跳到正文",
   "Fube, início": "Fube 主页",
   "Buscar mapas e jogadores": "搜索谱面和玩家",
@@ -544,4 +538,25 @@ export default {
   "O Fube Beta 1.0 acabou de sair. As contas aparecem aqui assim que alguém cria uma, no jogo ou no site.": "Fube Beta 1.0 刚刚发布。有人在游戏或网站上创建账号后，就会出现在这里。",
   "Estes são os mapas do <b>pack inicial</b>, mapas 4K da comunidade escolhidos para começar. Cada dificuldade tem estrelas, cor de nível e FP. No jogo, busque o nome em <b>Mapas</b> e aperte Enter.": "这些是<b>入门包</b>里的谱面，都是适合入门的精选社区 4K 谱面。每个难度都有星级、等级颜色和 FP。在游戏里，到<b>谱面</b>搜索名称，然后按 Enter。",
   "O Fube Beta 1.0 acabou de sair e ninguém tem recorde ainda. Jogue um mapa com a sua conta e você entra aqui.": "Fube Beta 1.0 刚刚发布，还没有人有纪录。用你的账号玩一张谱面，你就会出现在这里。",
+  // títulos sem traço e descrição para as buscas (13 dez)
+  "Página não encontrada no Fube": "Fube 上找不到这个页面",
+  "Baixar o Fube grátis para Windows": "免费下载 Windows 版 Fube",
+  "Como jogar Fube, o jogo de ritmo 4K": "Fube 4K 音游玩法介绍",
+  "Sua conta no Fube": "你的 Fube 账号",
+  "Criar conta no Fube": "注册 Fube 账号",
+  "Entrar no Fube": "登录 Fube",
+  "Fube: jogo de ritmo 4K grátis, no estilo osu!mania e Quaver": "Fube：免费 4K 音游，玩法类似 osu!mania 和 Quaver",
+  "Jogadores do Fube": "Fube 玩家",
+  "Mapa não encontrado no Fube": "Fube 上找不到这张谱面",
+  "{0} de {1}, mapa 4K no Fube": "{1}《{0}》，Fube 4K 谱面",
+  "Mapas 4K do Fube": "Fube 4K 谱面",
+  "Notícias do Fube": "Fube 新闻",
+  "Notícia não encontrada no Fube": "Fube 上找不到这篇新闻",
+  "{0}, nas notícias do Fube": "Fube 新闻：{0}",
+  "Changelog do Fube": "Fube 更新日志",
+  "Jogador não encontrado no Fube": "Fube 上找不到这名玩家",
+  "{0} no Fube": "{0} 的 Fube 主页",
+  "Ranking global do Fube": "Fube 全球排行榜",
+  "Jogo de ritmo 4K grátis para PC, no estilo osu!mania e Quaver. Quatro teclas, mapas 4K da comunidade, ranking global, X1 online e editor de mapas, tudo com tema de cubo.": "免费 PC 4K 音游，玩法类似 osu!mania 和 Quaver。四键操作、社区 4K 谱面、全球排行榜、X1 在线对战和谱面编辑器，全部是立方体主题。",
+  ", jogo de ritmo 4K": "，4K 音游",
 };

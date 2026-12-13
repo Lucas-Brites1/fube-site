@@ -6,11 +6,11 @@ import { t, tp } from "../i18n.js";
 export default async function mapa(el, { args, busca }) {
   const set = api.mapa(args[0]);
   if (!set) {
-    document.title = t("Mapa não encontrado") + " — Fube";
+    document.title = t("Mapa não encontrado no Fube");
     el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${t("Esse mapa não está aqui")}</h1><p>${t("Talvez ele tenha saído da lista. Busque pelo nome ou pelo artista.")}</p><a class="btn btn-prim" href="#/mapas">${icone("mapas")} ${t("Ver os mapas")}</a></div></div>`);
     return;
   }
-  document.title = `${set.t} — Fube`;
+  document.title = t("{0} de {1}, mapa 4K no Fube", set.t, set.a);
   const p = params(busca);
   let dif = set.d.find((d) => d.id === Number(p.d)) || set.d[set.d.length - 1];
   const nDif = set.d.length;
