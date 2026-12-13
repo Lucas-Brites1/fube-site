@@ -46,7 +46,7 @@ for (const s of lib.sets) {
   if (!difs.length) continue;
   const d = difs
     .map((x) => ({
-      id: x.beatmapId, v: x.version, st: r2(x.calcStars ?? x.stars ?? 0), od: x.od, hp: x.hp, n: x.notes, h: x.holds,
+      id: x.beatmapId, v: x.version, st: r2(x.stars || x.calcStars || 0), od: x.od, hp: x.hp, n: x.notes, h: x.holds,
       len: Math.round((x.lengthMs || 0) / 1000), bpm: Math.round(x.bpm || 0), nps: r1(x.nps || 0), pk: Math.round(x.peakNps || 0),
     }))
     .sort((a, b) => a.st - b.st);
@@ -82,7 +82,11 @@ const pack = {
   total: sets.length,
   tamanhoMB: Math.round(bytes / 1048576),
   fonte: "mirror",
-  sets: sets.map((s) => ({ id: s.id, titulo: s.t, artista: s.a, mapper: s.c, difs: s.d.length, estrelas: [s.d[0].st, s.d[s.d.length - 1].st] })),
+  // status e d são opcionais para o jogo: com eles o mapa entra com o estado e as estrelas certas antes do recálculo
+  sets: sets.map((s) => ({
+    id: s.id, titulo: s.t, artista: s.a, mapper: s.c, difs: s.d.length, estrelas: [s.d[0].st, s.d[s.d.length - 1].st],
+    status: s.s, d: s.d.map((x) => ({ id: x.id, v: x.v, st: x.st })),
+  })),
 };
 writeFileSync(join(raiz, "data/pack-inicial.json"), JSON.stringify(pack, null, 1) + "\n");
 console.log(`${sets.length} sets (${pack.tamanhoMB} MB na biblioteca), ${artesNovas} artes novas, ${semArte.length} sem arte${semArte.length ? ": " + semArte.join(", ") : ""}`);

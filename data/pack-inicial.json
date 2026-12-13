@@ -12,8 +12,16 @@
    "mapper": "Patr1Ku",
    "difs": 1,
    "estrelas": [
-    3.23,
-    3.23
+    3.22,
+    3.22
+   ],
+   "status": "wip",
+   "d": [
+    {
+     "id": 6047251,
+     "v": "4K Hard",
+     "st": 3.22
+    }
    ]
   },
   {
@@ -25,6 +33,14 @@
    "estrelas": [
     3.74,
     3.74
+   ],
+   "status": "wip",
+   "d": [
+    {
+     "id": 6044261,
+     "v": "Unsubstantial Conscious",
+     "st": 3.74
+    }
    ]
   },
   {
@@ -36,6 +52,34 @@
    "estrelas": [
     1.95,
     4.45
+   ],
+   "status": "pending",
+   "d": [
+    {
+     "id": 6044152,
+     "v": "Servant",
+     "st": 1.95
+    },
+    {
+     "id": 6044151,
+     "v": "Master",
+     "st": 2.54
+    },
+    {
+     "id": 6044150,
+     "v": "Lord",
+     "st": 3.22
+    },
+    {
+     "id": 6044149,
+     "v": "Tyrant",
+     "st": 4.12
+    },
+    {
+     "id": 6044148,
+     "v": "Heretic",
+     "st": 4.45
+    }
    ]
   },
   {
@@ -47,6 +91,39 @@
    "estrelas": [
     2.68,
     5.42
+   ],
+   "status": "pending",
+   "d": [
+    {
+     "id": 6043783,
+     "v": "1.130426%",
+     "st": 2.68
+    },
+    {
+     "id": 6043782,
+     "v": "0.571024%",
+     "st": 3.38
+    },
+    {
+     "id": 6043779,
+     "v": "1.129848%",
+     "st": 3.74
+    },
+    {
+     "id": 6043781,
+     "v": "1.130205%",
+     "st": 4.35
+    },
+    {
+     "id": 6043780,
+     "v": "1.123581%",
+     "st": 5
+    },
+    {
+     "id": 6042697,
+     "v": "1.048596%",
+     "st": 5.42
+    }
    ]
   },
   {
@@ -58,6 +135,14 @@
    "estrelas": [
     3.77,
     3.77
+   ],
+   "status": "wip",
+   "d": [
+    {
+     "id": 6041654,
+     "v": "Insane",
+     "st": 3.77
+    }
    ]
   },
   {
@@ -69,6 +154,14 @@
    "estrelas": [
     3.53,
     3.53
+   ],
+   "status": "wip",
+   "d": [
+    {
+     "id": 6040826,
+     "v": "I WAS ALL FOR YOU",
+     "st": 3.53
+    }
    ]
   },
   {
@@ -79,7 +172,45 @@
    "difs": 7,
    "estrelas": [
     0.97,
-    6.18
+    6.13
+   ],
+   "status": "pending",
+   "d": [
+    {
+     "id": 6040617,
+     "v": "4K Beginner",
+     "st": 0.97
+    },
+    {
+     "id": 6040618,
+     "v": "4K Easy",
+     "st": 1.8
+    },
+    {
+     "id": 6040619,
+     "v": "4K Normal",
+     "st": 2.68
+    },
+    {
+     "id": 6040620,
+     "v": "4K Advanced",
+     "st": 3.21
+    },
+    {
+     "id": 6040621,
+     "v": "4K Hard",
+     "st": 3.69
+    },
+    {
+     "id": 6040622,
+     "v": "4K Insane",
+     "st": 4.88
+    },
+    {
+     "id": 6040623,
+     "v": "4K Expert",
+     "st": 6.13
+    }
    ]
   },
   {
@@ -91,6 +222,29 @@
    "estrelas": [
     1.52,
     5.46
+   ],
+   "status": "pending",
+   "d": [
+    {
+     "id": 6039997,
+     "v": "Easy",
+     "st": 1.52
+    },
+    {
+     "id": 6040000,
+     "v": "Normal",
+     "st": 3.03
+    },
+    {
+     "id": 6039998,
+     "v": "Hard",
+     "st": 4.63
+    },
+    {
+     "id": 6039999,
+     "v": "Insane",
+     "st": 5.46
+    }
    ]
   },
   {
@@ -102,6 +256,14 @@
    "estrelas": [
     4.13,
     4.13
+   ],
+   "status": "pending",
+   "d": [
+    {
+     "id": 6033064,
+     "v": "Desolation",
+     "st": 4.13
+    }
    ]
   },
   {
@@ -113,6 +275,24 @@
    "estrelas": [
     3.84,
     5.47
+   ],
+   "status": "wip",
+   "d": [
+    {
+     "id": 6039575,
+     "v": "Miksolek's Insane",
+     "st": 3.84
+    },
+    {
+     "id": 6040811,
+     "v": "Szyszqu's Expert",
+     "st": 4.5
+    },
+    {
+     "id": 6028551,
+     "v": "wiem ze nie mamy dzis juz nic",
+     "st": 5.47
+    }
    ]
   },
   {
@@ -124,6 +304,14 @@
    "estrelas": [
     3.28,
     3.28
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 6019436,
+     "v": "My Soul, My Heart",
+     "st": 3.28
+    }
    ]
   },
   {
@@ -134,7 +322,25 @@
    "difs": 3,
    "estrelas": [
     1.81,
-    3.03
+    3.02
+   ],
+   "status": "wip",
+   "d": [
+    {
+     "id": 5983949,
+     "v": "Normal",
+     "st": 1.81
+    },
+    {
+     "id": 5983947,
+     "v": "Hard",
+     "st": 2.28
+    },
+    {
+     "id": 5983946,
+     "v": "Calorie Burning",
+     "st": 3.02
+    }
    ]
   },
   {
@@ -146,6 +352,34 @@
    "estrelas": [
     1.1,
     3.96
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5966761,
+     "v": "Beginner",
+     "st": 1.1
+    },
+    {
+     "id": 5966762,
+     "v": "Easy",
+     "st": 1.4
+    },
+    {
+     "id": 5966764,
+     "v": "Normal",
+     "st": 2.14
+    },
+    {
+     "id": 5966763,
+     "v": "Hyper",
+     "st": 3.15
+    },
+    {
+     "id": 5966765,
+     "v": "RAAAAAAAAAAAAA",
+     "st": 3.96
+    }
    ]
   },
   {
@@ -157,6 +391,34 @@
    "estrelas": [
     2.07,
     5.35
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5956065,
+     "v": "why is normal like this",
+     "st": 2.07
+    },
+    {
+     "id": 5956063,
+     "v": "why is keksik's hard like this",
+     "st": 2.84
+    },
+    {
+     "id": 5956062,
+     "v": "why is insane like this",
+     "st": 3.3
+    },
+    {
+     "id": 5956064,
+     "v": "why is menphiss' expert like this",
+     "st": 4.13
+    },
+    {
+     "id": 5956061,
+     "v": "why is enma like this",
+     "st": 5.35
+    }
    ]
   },
   {
@@ -168,6 +430,29 @@
    "estrelas": [
     1.28,
     3.47
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5984739,
+     "v": "milku's Easy",
+     "st": 1.28
+    },
+    {
+     "id": 5984742,
+     "v": "milku's Normal",
+     "st": 2.11
+    },
+    {
+     "id": 5984740,
+     "v": "milku's Hard",
+     "st": 2.82
+    },
+    {
+     "id": 5984741,
+     "v": "milku's Insane",
+     "st": 3.47
+    }
    ]
   },
   {
@@ -179,6 +464,24 @@
    "estrelas": [
     3.14,
     4.41
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5960305,
+     "v": "ApioRojizo's Hard",
+     "st": 3.14
+    },
+    {
+     "id": 5956256,
+     "v": "NikoSek's Insane",
+     "st": 4.02
+    },
+    {
+     "id": 5952973,
+     "v": "Let The Bass Kick!",
+     "st": 4.41
+    }
    ]
   },
   {
@@ -190,6 +493,29 @@
    "estrelas": [
     2.4,
     4.69
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5953811,
+     "v": "Naiibe's Advanced",
+     "st": 2.4
+    },
+    {
+     "id": 5939953,
+     "v": "LeCrazy's Hyper",
+     "st": 3.27
+    },
+    {
+     "id": 5938587,
+     "v": "-Zell's Insane",
+     "st": 4.16
+    },
+    {
+     "id": 5938066,
+     "v": "Hyperventilation",
+     "st": 4.69
+    }
    ]
   },
   {
@@ -200,7 +526,30 @@
    "difs": 4,
    "estrelas": [
     1.09,
-    1.88
+    1.87
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5899021,
+     "v": "Easy",
+     "st": 1.09
+    },
+    {
+     "id": 6013990,
+     "v": "Normal",
+     "st": 1.44
+    },
+    {
+     "id": 5899022,
+     "v": "Hard",
+     "st": 1.73
+    },
+    {
+     "id": 6013947,
+     "v": "Insane",
+     "st": 1.87
+    }
    ]
   },
   {
@@ -212,6 +561,19 @@
    "estrelas": [
     3.71,
     4.53
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5928072,
+     "v": "Insane",
+     "st": 3.71
+    },
+    {
+     "id": 5889064,
+     "v": "Sticky Piston & End Rod",
+     "st": 4.53
+    }
    ]
   },
   {
@@ -223,6 +585,14 @@
    "estrelas": [
     3.14,
     3.14
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5884441,
+     "v": "Happy Birthday! Xiao Te",
+     "st": 3.14
+    }
    ]
   },
   {
@@ -234,6 +604,14 @@
    "estrelas": [
     5.42,
     5.42
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5880813,
+     "v": "Anacrusis",
+     "st": 5.42
+    }
    ]
   },
   {
@@ -245,6 +623,24 @@
    "estrelas": [
     3.19,
     4.89
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5877573,
+     "v": "4K Hard",
+     "st": 3.19
+    },
+    {
+     "id": 5877574,
+     "v": "4K Insane",
+     "st": 4.06
+    },
+    {
+     "id": 5877572,
+     "v": "4K Allegory Of The Cave",
+     "st": 4.89
+    }
    ]
   },
   {
@@ -255,7 +651,25 @@
    "difs": 3,
    "estrelas": [
     2.66,
-    4.44
+    4.46
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5880340,
+     "v": "Vexxxx's Advanced",
+     "st": 2.66
+    },
+    {
+     "id": 5882837,
+     "v": "kokor0's Hard",
+     "st": 3.51
+    },
+    {
+     "id": 5872614,
+     "v": "Immersion",
+     "st": 4.46
+    }
    ]
   },
   {
@@ -267,6 +681,29 @@
    "estrelas": [
     2.36,
     4.06
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5874916,
+     "v": "Advanced",
+     "st": 2.36
+    },
+    {
+     "id": 5874831,
+     "v": "Azukkii's Hard",
+     "st": 2.9
+    },
+    {
+     "id": 5871921,
+     "v": "Menphiss' Insane",
+     "st": 3.7
+    },
+    {
+     "id": 5871920,
+     "v": "Expert",
+     "st": 4.06
+    }
    ]
   },
   {
@@ -278,6 +715,24 @@
    "estrelas": [
     3.46,
     5.48
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5885547,
+     "v": "Insane",
+     "st": 3.46
+    },
+    {
+     "id": 5867977,
+     "v": "Extra",
+     "st": 4.23
+    },
+    {
+     "id": 5867978,
+     "v": "Metamorphose",
+     "st": 5.48
+    }
    ]
   },
   {
@@ -289,6 +744,24 @@
    "estrelas": [
     2.85,
     4.3
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5883040,
+     "v": "For | Hard",
+     "st": 2.85
+    },
+    {
+     "id": 5883041,
+     "v": "My | Insane",
+     "st": 3.49
+    },
+    {
+     "id": 5867801,
+     "v": "Show | Extra",
+     "st": 4.3
+    }
    ]
   },
   {
@@ -300,6 +773,24 @@
    "estrelas": [
     4.02,
     5.5
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5881626,
+     "v": "Insane+",
+     "st": 4.02
+    },
+    {
+     "id": 5881601,
+     "v": "Sey's Extra",
+     "st": 4.97
+    },
+    {
+     "id": 5849866,
+     "v": "Op. 2",
+     "st": 5.5
+    }
    ]
   },
   {
@@ -311,6 +802,19 @@
    "estrelas": [
     3.81,
     4.64
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5847382,
+     "v": "Menphiss' Insane",
+     "st": 3.81
+    },
+    {
+     "id": 5845498,
+     "v": "Don't you care about me anymore?",
+     "st": 4.64
+    }
    ]
   },
   {
@@ -322,6 +826,14 @@
    "estrelas": [
     4.76,
     4.76
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5839959,
+     "v": "Dauntless",
+     "st": 4.76
+    }
    ]
   },
   {
@@ -333,6 +845,19 @@
    "estrelas": [
     4.64,
     5.01
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5838997,
+     "v": "Hydria x Zaeem Insane",
+     "st": 4.64
+    },
+    {
+     "id": 5836808,
+     "v": "Touch the Core",
+     "st": 5.01
+    }
    ]
   },
   {
@@ -344,6 +869,44 @@
    "estrelas": [
     1.56,
     7.28
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5833573,
+     "v": "Easy",
+     "st": 1.56
+    },
+    {
+     "id": 5833578,
+     "v": "Normal",
+     "st": 2.11
+    },
+    {
+     "id": 5833576,
+     "v": "Hard",
+     "st": 3.44
+    },
+    {
+     "id": 5833577,
+     "v": "Insane",
+     "st": 4.05
+    },
+    {
+     "id": 5833574,
+     "v": "Expert",
+     "st": 5
+    },
+    {
+     "id": 5833575,
+     "v": "Extreme",
+     "st": 5.74
+    },
+    {
+     "id": 5833579,
+     "v": "Seventh Impact",
+     "st": 7.28
+    }
    ]
   },
   {
@@ -354,7 +917,30 @@
    "difs": 4,
    "estrelas": [
     3.36,
-    6.11
+    6.1
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5824371,
+     "v": "HARD",
+     "st": 3.36
+    },
+    {
+     "id": 5824372,
+     "v": "INSANE",
+     "st": 4.29
+    },
+    {
+     "id": 5824370,
+     "v": "EXPERT",
+     "st": 5.11
+    },
+    {
+     "id": 5824369,
+     "v": "D1SASTR0US CATASTR0PH3",
+     "st": 6.1
+    }
    ]
   },
   {
@@ -366,6 +952,19 @@
    "estrelas": [
     3.02,
     3.7
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5949958,
+     "v": "Foxide's Hyper",
+     "st": 3.02
+    },
+    {
+     "id": 5822548,
+     "v": "Infinite Sky",
+     "st": 3.7
+    }
    ]
   },
   {
@@ -377,6 +976,14 @@
    "estrelas": [
     3.85,
     3.85
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5820889,
+     "v": "8-Bit LOVE!!!",
+     "st": 3.85
+    }
    ]
   },
   {
@@ -388,6 +995,24 @@
    "estrelas": [
     1.97,
     4.5
+   ],
+   "status": "wip",
+   "d": [
+    {
+     "id": 5823455,
+     "v": "login (WIP)",
+     "st": 1.97
+    },
+    {
+     "id": 5817396,
+     "v": "addiction (WIP)",
+     "st": 3.27
+    },
+    {
+     "id": 5837700,
+     "v": "overdose",
+     "st": 4.5
+    }
    ]
   },
   {
@@ -399,6 +1024,39 @@
    "estrelas": [
     1.33,
     5.41
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5843414,
+     "v": "AVEL'S EASY",
+     "st": 1.33
+    },
+    {
+     "id": 5815674,
+     "v": "NORMAL",
+     "st": 2.06
+    },
+    {
+     "id": 5841585,
+     "v": "HARD",
+     "st": 2.75
+    },
+    {
+     "id": 5815672,
+     "v": "MIGHTY'S HYPER",
+     "st": 3.4
+    },
+    {
+     "id": 5832364,
+     "v": "UCITYSM VS. JOHNO'S INSANE",
+     "st": 4.49
+    },
+    {
+     "id": 5815671,
+     "v": "FATE",
+     "st": 5.41
+    }
    ]
   },
   {
@@ -410,6 +1068,24 @@
    "estrelas": [
     1.96,
     2.94
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5842457,
+     "v": "tapperruiii's Normal",
+     "st": 1.96
+    },
+    {
+     "id": 5842455,
+     "v": "tapperruiii's Hard",
+     "st": 2.47
+    },
+    {
+     "id": 5842456,
+     "v": "tapperruiii's Insane",
+     "st": 2.94
+    }
    ]
   },
   {
@@ -421,6 +1097,44 @@
    "estrelas": [
     1.32,
     4.44
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5810308,
+     "v": "easy",
+     "st": 1.32
+    },
+    {
+     "id": 5810312,
+     "v": "normal",
+     "st": 2.04
+    },
+    {
+     "id": 5810310,
+     "v": "hard",
+     "st": 2.9
+    },
+    {
+     "id": 5810215,
+     "v": "insane",
+     "st": 3.6
+    },
+    {
+     "id": 5812034,
+     "v": "expert",
+     "st": 3.91
+    },
+    {
+     "id": 5810309,
+     "v": "extreme",
+     "st": 4.07
+    },
+    {
+     "id": 5810307,
+     "v": "condolence",
+     "st": 4.44
+    }
    ]
   },
   {
@@ -432,6 +1146,34 @@
    "estrelas": [
     1.34,
     3.78
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 6015551,
+     "v": "Avel's Easy",
+     "st": 1.34
+    },
+    {
+     "id": 5845065,
+     "v": "Avel's Intermediate",
+     "st": 1.7
+    },
+    {
+     "id": 5808976,
+     "v": "Normal",
+     "st": 2.15
+    },
+    {
+     "id": 5808974,
+     "v": "Hard",
+     "st": 3.2
+    },
+    {
+     "id": 5808975,
+     "v": "Laritadity",
+     "st": 3.78
+    }
    ]
   },
   {
@@ -443,6 +1185,14 @@
    "estrelas": [
     3.81,
     3.81
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5808298,
+     "v": "Trail's End. Wind's Rest",
+     "st": 3.81
+    }
    ]
   },
   {
@@ -454,6 +1204,29 @@
    "estrelas": [
     1.54,
     3.15
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5807843,
+     "v": "Normal",
+     "st": 1.54
+    },
+    {
+     "id": 5807845,
+     "v": "Sava's Advanced",
+     "st": 1.91
+    },
+    {
+     "id": 5807844,
+     "v": "Sava's Hard",
+     "st": 2.31
+    },
+    {
+     "id": 5807846,
+     "v": "True Love",
+     "st": 3.15
+    }
    ]
   },
   {
@@ -465,6 +1238,14 @@
    "estrelas": [
     3.72,
     3.72
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5807801,
+     "v": "Over the Moon",
+     "st": 3.72
+    }
    ]
   },
   {
@@ -476,6 +1257,24 @@
    "estrelas": [
     3.84,
     5.43
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5829250,
+     "v": "Insane",
+     "st": 3.84
+    },
+    {
+     "id": 5816469,
+     "v": "Nicknem's Extra",
+     "st": 4.05
+    },
+    {
+     "id": 5807459,
+     "v": "Op. 1",
+     "st": 5.43
+    }
    ]
   },
   {
@@ -487,6 +1286,39 @@
    "estrelas": [
     1.49,
     4.41
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5813812,
+     "v": "Easy",
+     "st": 1.49
+    },
+    {
+     "id": 5806960,
+     "v": "tapperruiii's Normal",
+     "st": 2.13
+    },
+    {
+     "id": 5953073,
+     "v": "-Zell's Advanced",
+     "st": 2.74
+    },
+    {
+     "id": 5806958,
+     "v": "Wimpy's Hard",
+     "st": 3.14
+    },
+    {
+     "id": 5813818,
+     "v": "Insane",
+     "st": 3.98
+    },
+    {
+     "id": 5826555,
+     "v": "Avoidant Attachment",
+     "st": 4.41
+    }
    ]
   },
   {
@@ -498,6 +1330,39 @@
    "estrelas": [
     0.86,
     3.55
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5814002,
+     "v": "Flyer's Beginner",
+     "st": 0.86
+    },
+    {
+     "id": 5804044,
+     "v": "Shark's Easy",
+     "st": 1.04
+    },
+    {
+     "id": 5804048,
+     "v": "MiuOtter's Normal",
+     "st": 1.59
+    },
+    {
+     "id": 5804045,
+     "v": "Dereck's Hard",
+     "st": 1.86
+    },
+    {
+     "id": 5804046,
+     "v": "Insane",
+     "st": 2.94
+    },
+    {
+     "id": 5804047,
+     "v": "Marlboro",
+     "st": 3.55
+    }
    ]
   },
   {
@@ -509,6 +1374,19 @@
    "estrelas": [
     4.94,
     5.41
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5802010,
+     "v": "oid45's expert",
+     "st": 4.94
+    },
+    {
+     "id": 5801970,
+     "v": "Vroom",
+     "st": 5.41
+    }
    ]
   },
   {
@@ -520,6 +1398,14 @@
    "estrelas": [
     3.55,
     3.55
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5786956,
+     "v": "Jazz Star",
+     "st": 3.55
+    }
    ]
   },
   {
@@ -531,6 +1417,19 @@
    "estrelas": [
     1.82,
     2.76
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5785797,
+     "v": "CONCEPTE'S NORMAL",
+     "st": 1.82
+    },
+    {
+     "id": 5783690,
+     "v": "XXX",
+     "st": 2.76
+    }
    ]
   },
   {
@@ -542,6 +1441,29 @@
    "estrelas": [
     2.76,
     5.11
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5775435,
+     "v": "Hard",
+     "st": 2.76
+    },
+    {
+     "id": 5775434,
+     "v": "Menphiss' Insane",
+     "st": 3.47
+    },
+    {
+     "id": 5775433,
+     "v": "Expert",
+     "st": 4.39
+    },
+    {
+     "id": 5775432,
+     "v": "Extra",
+     "st": 5.11
+    }
    ]
   },
   {
@@ -552,7 +1474,45 @@
    "difs": 7,
    "estrelas": [
     0.95,
-    5.3
+    5.29
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5764370,
+     "v": "Beginner",
+     "st": 0.95
+    },
+    {
+     "id": 5762096,
+     "v": "Llee's Easy",
+     "st": 1.57
+    },
+    {
+     "id": 5762097,
+     "v": "Snowy's Normal",
+     "st": 2.18
+    },
+    {
+     "id": 5761169,
+     "v": "Menphiss' Hard",
+     "st": 2.97
+    },
+    {
+     "id": 5762321,
+     "v": "Collab Insane",
+     "st": 3.55
+    },
+    {
+     "id": 5763993,
+     "v": "Expert",
+     "st": 4.28
+    },
+    {
+     "id": 5761168,
+     "v": "Deranged Oscillation",
+     "st": 5.29
+    }
    ]
   },
   {
@@ -564,6 +1524,34 @@
    "estrelas": [
     1.88,
     4.83
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5753651,
+     "v": "Intermediate",
+     "st": 1.88
+    },
+    {
+     "id": 5753654,
+     "v": "Advanced",
+     "st": 2.73
+    },
+    {
+     "id": 5753652,
+     "v": "Hard",
+     "st": 3.42
+    },
+    {
+     "id": 5753653,
+     "v": "Insane",
+     "st": 4.13
+    },
+    {
+     "id": 5753650,
+     "v": "Expert",
+     "st": 4.83
+    }
    ]
   },
   {
@@ -574,7 +1562,20 @@
    "difs": 2,
    "estrelas": [
     3.97,
-    4.7
+    4.69
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5752246,
+     "v": "Insane",
+     "st": 3.97
+    },
+    {
+     "id": 5752245,
+     "v": "Another",
+     "st": 4.69
+    }
    ]
   },
   {
@@ -586,6 +1587,14 @@
    "estrelas": [
     3.9,
     3.9
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5751016,
+     "v": "Doko?",
+     "st": 3.9
+    }
    ]
   },
   {
@@ -597,6 +1606,14 @@
    "estrelas": [
     3.6,
     3.6
+   ],
+   "status": "pending",
+   "d": [
+    {
+     "id": 6045719,
+     "v": "so peaceful",
+     "st": 3.6
+    }
    ]
   },
   {
@@ -608,6 +1625,29 @@
    "estrelas": [
     1.67,
     4.13
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5751925,
+     "v": "Easy",
+     "st": 1.67
+    },
+    {
+     "id": 5759020,
+     "v": "Normal",
+     "st": 2.29
+    },
+    {
+     "id": 5790349,
+     "v": "Hard",
+     "st": 2.96
+    },
+    {
+     "id": 5748609,
+     "v": "Teledancer",
+     "st": 4.13
+    }
    ]
   },
   {
@@ -619,6 +1659,14 @@
    "estrelas": [
     3.81,
     3.81
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5742394,
+     "v": "A rising tide of grief, the regret of all I left uncherished.",
+     "st": 3.81
+    }
    ]
   },
   {
@@ -630,6 +1678,14 @@
    "estrelas": [
     3.82,
     3.82
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5730612,
+     "v": "Welcome to mania",
+     "st": 3.82
+    }
    ]
   },
   {
@@ -641,6 +1697,29 @@
    "estrelas": [
     3.49,
     5.4
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5720207,
+     "v": "hyper",
+     "st": 3.49
+    },
+    {
+     "id": 5720208,
+     "v": "insane",
+     "st": 4.28
+    },
+    {
+     "id": 5720206,
+     "v": "Auros's expert",
+     "st": 4.73
+    },
+    {
+     "id": 5720209,
+     "v": "stay with me",
+     "st": 5.4
+    }
    ]
   },
   {
@@ -652,6 +1731,19 @@
    "estrelas": [
     3.11,
     4.03
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5718937,
+     "v": "Dzar03's Hard",
+     "st": 3.11
+    },
+    {
+     "id": 5718938,
+     "v": "I Don't Need You To Succeed",
+     "st": 4.03
+    }
    ]
   },
   {
@@ -662,7 +1754,20 @@
    "difs": 2,
    "estrelas": [
     3.54,
-    4.08
+    4.07
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5712641,
+     "v": "[WARM-UP] VS. AKASHA",
+     "st": 3.54
+    },
+    {
+     "id": 5712642,
+     "v": "[WARNING!!] VS. AHHHHHHHHHHHHHH",
+     "st": 4.07
+    }
    ]
   },
   {
@@ -673,7 +1778,35 @@
    "difs": 5,
    "estrelas": [
     1.1,
-    3.86
+    3.85
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5711487,
+     "v": "Easy Neko",
+     "st": 1.1
+    },
+    {
+     "id": 5798237,
+     "v": "Normal Neko",
+     "st": 1.64
+    },
+    {
+     "id": 5716698,
+     "v": "Advanced Neko",
+     "st": 2.49
+    },
+    {
+     "id": 5716439,
+     "v": "Llee's Hard Neko",
+     "st": 2.88
+    },
+    {
+     "id": 5711489,
+     "v": "Nyanyannyanyan",
+     "st": 3.85
+    }
    ]
   },
   {
@@ -684,7 +1817,45 @@
    "difs": 7,
    "estrelas": [
     1.59,
-    4.47
+    4.46
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5835106,
+     "v": "Kori's Easy",
+     "st": 1.59
+    },
+    {
+     "id": 5835105,
+     "v": "Azukkii's Normal",
+     "st": 2.58
+    },
+    {
+     "id": 5835393,
+     "v": "Foxide's Advanced",
+     "st": 2.74
+    },
+    {
+     "id": 5835108,
+     "v": "Llee's Hard",
+     "st": 3.04
+    },
+    {
+     "id": 5835109,
+     "v": "Zell's Insane",
+     "st": 3.8
+    },
+    {
+     "id": 5835107,
+     "v": "tapperruiii's Insane",
+     "st": 4.12
+    },
+    {
+     "id": 5711111,
+     "v": "Faithful",
+     "st": 4.46
+    }
    ]
   },
   {
@@ -696,6 +1867,29 @@
    "estrelas": [
     1.3,
     3.96
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5711090,
+     "v": "easy",
+     "st": 1.3
+    },
+    {
+     "id": 5711092,
+     "v": "normal",
+     "st": 2.15
+    },
+    {
+     "id": 5711091,
+     "v": "hard",
+     "st": 2.97
+    },
+    {
+     "id": 5711093,
+     "v": "null",
+     "st": 3.96
+    }
    ]
   },
   {
@@ -707,6 +1901,29 @@
    "estrelas": [
     0.8,
     2
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5706927,
+     "v": "-Zell's Beginner",
+     "st": 0.8
+    },
+    {
+     "id": 5703839,
+     "v": "Easy",
+     "st": 1.1
+    },
+    {
+     "id": 5704664,
+     "v": "Terry's Normal",
+     "st": 1.53
+    },
+    {
+     "id": 5705679,
+     "v": "Thank you, Furina",
+     "st": 2
+    }
    ]
   },
   {
@@ -718,6 +1935,29 @@
    "estrelas": [
     3.01,
     4.5
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5701690,
+     "v": "Hard",
+     "st": 3.01
+    },
+    {
+     "id": 5701691,
+     "v": "Insane",
+     "st": 3.55
+    },
+    {
+     "id": 5701689,
+     "v": "Extra",
+     "st": 4.1
+    },
+    {
+     "id": 5837705,
+     "v": "Hush (w/ guden)",
+     "st": 4.5
+    }
    ]
   },
   {
@@ -729,6 +1969,24 @@
    "estrelas": [
     2.43,
     3.61
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5701010,
+     "v": "Basic",
+     "st": 2.43
+    },
+    {
+     "id": 5701008,
+     "v": "Difficult",
+     "st": 3
+    },
+    {
+     "id": 5701009,
+     "v": "Expert",
+     "st": 3.61
+    }
    ]
   },
   {
@@ -740,6 +1998,39 @@
    "estrelas": [
     1.49,
     4.79
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5798733,
+     "v": "omni's easy",
+     "st": 1.49
+    },
+    {
+     "id": 5792349,
+     "v": "normal",
+     "st": 1.98
+    },
+    {
+     "id": 5687974,
+     "v": "advanced",
+     "st": 2.69
+    },
+    {
+     "id": 5687942,
+     "v": "hard",
+     "st": 3.33
+    },
+    {
+     "id": 5687943,
+     "v": "hyper",
+     "st": 3.9
+    },
+    {
+     "id": 5687941,
+     "v": "cycle",
+     "st": 4.79
+    }
    ]
   },
   {
@@ -751,6 +2042,34 @@
    "estrelas": [
     1.56,
     4.25
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5687359,
+     "v": "intermediate",
+     "st": 1.56
+    },
+    {
+     "id": 5687356,
+     "v": "advanced",
+     "st": 2.33
+    },
+    {
+     "id": 5687357,
+     "v": "hard",
+     "st": 3.11
+    },
+    {
+     "id": 5687358,
+     "v": "insane",
+     "st": 3.74
+    },
+    {
+     "id": 5687360,
+     "v": "intro",
+     "st": 4.25
+    }
    ]
   },
   {
@@ -762,6 +2081,24 @@
    "estrelas": [
     2.07,
     3.69
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5682566,
+     "v": "Real and Fake // 4K Advanced",
+     "st": 2.07
+    },
+    {
+     "id": 5682368,
+     "v": "Endless Anthem // 4K Hard",
+     "st": 2.85
+    },
+    {
+     "id": 5680990,
+     "v": "Heart, Love, I, AI // 4K Insane",
+     "st": 3.69
+    }
    ]
   },
   {
@@ -773,6 +2110,24 @@
    "estrelas": [
     3.6,
     5.03
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5676662,
+     "v": "Hard",
+     "st": 3.6
+    },
+    {
+     "id": 5677952,
+     "v": "Insane",
+     "st": 4.36
+    },
+    {
+     "id": 5690945,
+     "v": "Expert",
+     "st": 5.03
+    }
    ]
   },
   {
@@ -784,6 +2139,24 @@
    "estrelas": [
     2.81,
     4.29
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5675900,
+     "v": "hard",
+     "st": 2.81
+    },
+    {
+     "id": 5675901,
+     "v": "insane",
+     "st": 3.59
+    },
+    {
+     "id": 5675628,
+     "v": "byebye o/",
+     "st": 4.29
+    }
    ]
   },
   {
@@ -794,7 +2167,25 @@
    "difs": 3,
    "estrelas": [
     3.17,
-    4.93
+    4.91
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5819170,
+     "v": "Hyper",
+     "st": 3.17
+    },
+    {
+     "id": 5731580,
+     "v": "Collab Insane",
+     "st": 4.02
+    },
+    {
+     "id": 5674315,
+     "v": "Idiosyncratic",
+     "st": 4.91
+    }
    ]
   },
   {
@@ -806,6 +2197,14 @@
    "estrelas": [
     3.76,
     3.76
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5673646,
+     "v": "1024 G1GABY+ES",
+     "st": 3.76
+    }
    ]
   },
   {
@@ -817,6 +2216,14 @@
    "estrelas": [
     3.28,
     3.28
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5656184,
+     "v": "Intergalactic",
+     "st": 3.28
+    }
    ]
   },
   {
@@ -828,6 +2235,14 @@
    "estrelas": [
     3.7,
     3.7
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5650508,
+     "v": "Smile for the Camera",
+     "st": 3.7
+    }
    ]
   },
   {
@@ -839,6 +2254,24 @@
    "estrelas": [
     2.6,
     4.57
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5646684,
+     "v": "jianfeng's Hard",
+     "st": 2.6
+    },
+    {
+     "id": 5644872,
+     "v": "Insane",
+     "st": 3.62
+    },
+    {
+     "id": 5637723,
+     "v": "Sample Chopper",
+     "st": 4.57
+    }
    ]
   },
   {
@@ -850,6 +2283,29 @@
    "estrelas": [
     1.58,
     4.08
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5702164,
+     "v": "Easy",
+     "st": 1.58
+    },
+    {
+     "id": 5682265,
+     "v": "Normal",
+     "st": 2.23
+    },
+    {
+     "id": 5637687,
+     "v": "Hard",
+     "st": 3.12
+    },
+    {
+     "id": 5637688,
+     "v": "Insane",
+     "st": 4.08
+    }
    ]
   },
   {
@@ -861,6 +2317,14 @@
    "estrelas": [
     3.94,
     3.94
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5631747,
+     "v": "Freedom",
+     "st": 3.94
+    }
    ]
   },
   {
@@ -872,6 +2336,34 @@
    "estrelas": [
     1.45,
     4.51
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5628062,
+     "v": "KARTOFLE_EASY://DATABASE_ACCESS",
+     "st": 1.45
+    },
+    {
+     "id": 5628063,
+     "v": "NORMAL://PEACEFUL_MOMENTS",
+     "st": 2.31
+    },
+    {
+     "id": 5628060,
+     "v": "HARD://DISK_DRIVE",
+     "st": 3.24
+    },
+    {
+     "id": 5628061,
+     "v": "INSANE://MEMORIES_OF_YOUTH",
+     "st": 3.83
+    },
+    {
+     "id": 5628059,
+     "v": "ANOTHER://ERROR_403_FORBIDDEN_CONNECTION",
+     "st": 4.51
+    }
    ]
   },
   {
@@ -882,7 +2374,20 @@
    "difs": 2,
    "estrelas": [
     3.54,
-    4.45
+    4.44
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5625252,
+     "v": "Beyond Escape Velocity // 4K Insane",
+     "st": 3.54
+    },
+    {
+     "id": 5625253,
+     "v": "Incredible Relativistic Effect // 4K Expert",
+     "st": 4.44
+    }
    ]
   },
   {
@@ -894,6 +2399,34 @@
    "estrelas": [
     1.6,
     4.46
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5659166,
+     "v": "Normal",
+     "st": 1.6
+    },
+    {
+     "id": 5622520,
+     "v": "Advanced",
+     "st": 2.33
+    },
+    {
+     "id": 5688752,
+     "v": "Hard",
+     "st": 3.27
+    },
+    {
+     "id": 5732767,
+     "v": "Insane",
+     "st": 3.82
+    },
+    {
+     "id": 5726040,
+     "v": "OB[LIV]ION BE/Y[ON]D",
+     "st": 4.46
+    }
    ]
   },
   {
@@ -905,6 +2438,29 @@
    "estrelas": [
     2.11,
     3.55
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5635952,
+     "v": "Adv6nc7d",
+     "st": 2.11
+    },
+    {
+     "id": 5698963,
+     "v": "H6p7r",
+     "st": 2.49
+    },
+    {
+     "id": 5635914,
+     "v": "Ins6n7",
+     "st": 2.96
+    },
+    {
+     "id": 5615858,
+     "v": "6_7",
+     "st": 3.55
+    }
    ]
   },
   {
@@ -916,6 +2472,29 @@
    "estrelas": [
     3.76,
     5.4
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5611379,
+     "v": "Concepte's Hyper",
+     "st": 3.76
+    },
+    {
+     "id": 5611381,
+     "v": "Insane",
+     "st": 4.24
+    },
+    {
+     "id": 5611380,
+     "v": "Extra",
+     "st": 4.93
+    },
+    {
+     "id": 5611382,
+     "v": "Nightmare of Aswang",
+     "st": 5.4
+    }
    ]
   },
   {
@@ -927,6 +2506,49 @@
    "estrelas": [
     1.27,
     6.12
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5607978,
+     "v": "Beginner",
+     "st": 1.27
+    },
+    {
+     "id": 5607979,
+     "v": "Intermediate",
+     "st": 1.52
+    },
+    {
+     "id": 5607984,
+     "v": "Advanced",
+     "st": 2.32
+    },
+    {
+     "id": 5607981,
+     "v": "Hard",
+     "st": 2.94
+    },
+    {
+     "id": 5607982,
+     "v": "Hyper",
+     "st": 3.57
+    },
+    {
+     "id": 5607983,
+     "v": "Insane",
+     "st": 4.27
+    },
+    {
+     "id": 5607980,
+     "v": "Extra",
+     "st": 5.07
+    },
+    {
+     "id": 5607985,
+     "v": "Sayonara",
+     "st": 6.12
+    }
    ]
   },
   {
@@ -938,6 +2560,34 @@
    "estrelas": [
     2.52,
     3.81
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5614537,
+     "v": "P45ta's Advanced",
+     "st": 2.52
+    },
+    {
+     "id": 5604131,
+     "v": "Hard",
+     "st": 2.94
+    },
+    {
+     "id": 5604130,
+     "v": "Insane",
+     "st": 3.46
+    },
+    {
+     "id": 5959668,
+     "v": "Another",
+     "st": 3.78
+    },
+    {
+     "id": 5959669,
+     "v": "Emilo's Keep Movin'",
+     "st": 3.81
+    }
    ]
   },
   {
@@ -949,6 +2599,59 @@
    "estrelas": [
     0.55,
     4.88
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5599548,
+     "v": "starter",
+     "st": 0.55
+    },
+    {
+     "id": 5599539,
+     "v": "beginner",
+     "st": 0.78
+    },
+    {
+     "id": 5599540,
+     "v": "easy",
+     "st": 1.41
+    },
+    {
+     "id": 5599493,
+     "v": "normal",
+     "st": 1.88
+    },
+    {
+     "id": 5598227,
+     "v": "collab hard",
+     "st": 2.35
+    },
+    {
+     "id": 5598225,
+     "v": "insane",
+     "st": 3.19
+    },
+    {
+     "id": 5599492,
+     "v": "another",
+     "st": 3.53
+    },
+    {
+     "id": 5598228,
+     "v": "expert",
+     "st": 3.93
+    },
+    {
+     "id": 5600934,
+     "v": "extra",
+     "st": 4.16
+    },
+    {
+     "id": 5600015,
+     "v": "trash the ploy, turn myself into a poster boy",
+     "st": 4.88
+    }
    ]
   },
   {
@@ -960,6 +2663,34 @@
    "estrelas": [
     1.69,
     4.21
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5596971,
+     "v": "Intermediate",
+     "st": 1.69
+    },
+    {
+     "id": 5596974,
+     "v": "Normal",
+     "st": 2.25
+    },
+    {
+     "id": 5596972,
+     "v": "Hard",
+     "st": 2.95
+    },
+    {
+     "id": 5596973,
+     "v": "Insane",
+     "st": 3.64
+    },
+    {
+     "id": 5596962,
+     "v": "Irrational Mind",
+     "st": 4.21
+    }
    ]
   },
   {
@@ -971,6 +2702,34 @@
    "estrelas": [
     1.5,
     5.32
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5585564,
+     "v": "astat11's Lure | Easy",
+     "st": 1.5
+    },
+    {
+     "id": 5585563,
+     "v": "Abnormal | Normal",
+     "st": 2.55
+    },
+    {
+     "id": 5585565,
+     "v": "astat11's Fable | Hard",
+     "st": 3.63
+    },
+    {
+     "id": 5585567,
+     "v": "Mysterious Tragedy | Insane",
+     "st": 4.52
+    },
+    {
+     "id": 5585566,
+     "v": "Helpless Resistance: Despair",
+     "st": 5.32
+    }
    ]
   },
   {
@@ -982,6 +2741,19 @@
    "estrelas": [
     2.07,
     3.46
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5585391,
+     "v": "NEURO-CLOUD-NORMAL",
+     "st": 2.07
+    },
+    {
+     "id": 5898969,
+     "v": "NEURO-CLOUD-HYPER",
+     "st": 3.46
+    }
    ]
   },
   {
@@ -991,8 +2763,16 @@
    "mapper": "eZmmR",
    "difs": 1,
    "estrelas": [
-    7.68,
-    7.68
+    7.64,
+    7.64
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5582475,
+     "v": "Logix Ficsario | Escha Malier",
+     "st": 7.64
+    }
    ]
   },
   {
@@ -1004,6 +2784,14 @@
    "estrelas": [
     4.68,
     4.68
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5577829,
+     "v": "z |-> z^2 + c",
+     "st": 4.68
+    }
    ]
   },
   {
@@ -1015,6 +2803,39 @@
    "estrelas": [
     1.79,
     4.17
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5576495,
+     "v": "amano's Easy",
+     "st": 1.79
+    },
+    {
+     "id": 5576496,
+     "v": "ara's Normal",
+     "st": 2.27
+    },
+    {
+     "id": 5576497,
+     "v": "ATing's Hard",
+     "st": 2.62
+    },
+    {
+     "id": 5576499,
+     "v": "netzoid's Hyper",
+     "st": 3.11
+    },
+    {
+     "id": 5579880,
+     "v": "kekou's Insane",
+     "st": 3.54
+    },
+    {
+     "id": 5576500,
+     "v": "There's The Door",
+     "st": 4.17
+    }
    ]
   },
   {
@@ -1026,6 +2847,29 @@
    "estrelas": [
     2.15,
     4.04
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5579135,
+     "v": "Advanced",
+     "st": 2.15
+    },
+    {
+     "id": 5579136,
+     "v": "Fejse's Hard",
+     "st": 2.61
+    },
+    {
+     "id": 5579137,
+     "v": "Insane",
+     "st": 3.3
+    },
+    {
+     "id": 5573163,
+     "v": "Able",
+     "st": 4.04
+    }
    ]
   },
   {
@@ -1037,6 +2881,24 @@
    "estrelas": [
     3.67,
     4.84
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5564440,
+     "v": "insane",
+     "st": 3.67
+    },
+    {
+     "id": 5590097,
+     "v": "PlatinumSplash's expert",
+     "st": 4.35
+    },
+    {
+     "id": 5564439,
+     "v": "apple",
+     "st": 4.84
+    }
    ]
   },
   {
@@ -1048,6 +2910,29 @@
    "estrelas": [
     2.14,
     4.14
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5767182,
+     "v": "ADVANCED",
+     "st": 2.14
+    },
+    {
+     "id": 5760448,
+     "v": "HYPER",
+     "st": 2.74
+    },
+    {
+     "id": 5767183,
+     "v": "INSANE",
+     "st": 3.39
+    },
+    {
+     "id": 5550385,
+     "v": "X",
+     "st": 4.14
+    }
    ]
   },
   {
@@ -1057,8 +2942,46 @@
    "mapper": "Murumoo",
    "difs": 7,
    "estrelas": [
-    2.52,
-    7.48
+    2.51,
+    7.41
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5542548,
+     "v": "BASIC!?",
+     "st": 2.51
+    },
+    {
+     "id": 5552251,
+     "v": "HARD!?",
+     "st": 3.27
+    },
+    {
+     "id": 5542547,
+     "v": "ADVANCED!?",
+     "st": 3.82
+    },
+    {
+     "id": 5542549,
+     "v": "EXPERT!?",
+     "st": 4.6
+    },
+    {
+     "id": 5542550,
+     "v": "Niks' MASTER!?",
+     "st": 5.53
+    },
+    {
+     "id": 5542551,
+     "v": "cherrychou's Re:MASTER!?",
+     "st": 6.06
+    },
+    {
+     "id": 5542236,
+     "v": "Goranshin!?",
+     "st": 7.41
+    }
    ]
   },
   {
@@ -1068,8 +2991,16 @@
    "mapper": "Miander",
    "difs": 1,
    "estrelas": [
-    3.53,
-    3.53
+    3.52,
+    3.52
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5534606,
+     "v": "M3n4c!n9 $p4rk",
+     "st": 3.52
+    }
    ]
   },
   {
@@ -1080,7 +3011,55 @@
    "difs": 9,
    "estrelas": [
     0.94,
-    5.21
+    5.24
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5572813,
+     "v": "lower lower lower lower lower lower lower lower diff",
+     "st": 0.94
+    },
+    {
+     "id": 5534501,
+     "v": "lower lower lower lower lower lower lower diff",
+     "st": 1.33
+    },
+    {
+     "id": 5534487,
+     "v": "lower lower lower lower lower lower diff",
+     "st": 1.76
+    },
+    {
+     "id": 5534488,
+     "v": "lower lower lower lower lower diff",
+     "st": 2.15
+    },
+    {
+     "id": 5533154,
+     "v": "lower lower lower lower diff",
+     "st": 2.41
+    },
+    {
+     "id": 5533155,
+     "v": "lower lower lower diff",
+     "st": 2.94
+    },
+    {
+     "id": 5533156,
+     "v": "lower lower diff",
+     "st": 3.65
+    },
+    {
+     "id": 5533157,
+     "v": "lower diff",
+     "st": 4.53
+    },
+    {
+     "id": 5528141,
+     "v": "diff",
+     "st": 5.24
+    }
    ]
   },
   {
@@ -1092,6 +3071,34 @@
    "estrelas": [
     2.44,
     4.67
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5528132,
+     "v": "S4 E1: ADVANCED tutorial",
+     "st": 2.44
+    },
+    {
+     "id": 5528133,
+     "v": "S4 E2: HYPER shadow breakdown",
+     "st": 2.77
+    },
+    {
+     "id": 5528134,
+     "v": "S4 E3: INSANE delusions",
+     "st": 3.46
+    },
+    {
+     "id": 5528135,
+     "v": "S4 E4: EXTRA naiibe & znow synergy",
+     "st": 4.2
+    },
+    {
+     "id": 5528136,
+     "v": "S4 E5: DILF-Free Zone",
+     "st": 4.67
+    }
    ]
   },
   {
@@ -1101,8 +3108,16 @@
    "mapper": "f_ronte",
    "difs": 1,
    "estrelas": [
-    8.18,
-    8.18
+    8.06,
+    8.06
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5527631,
+     "v": "Liberation",
+     "st": 8.06
+    }
    ]
   },
   {
@@ -1114,6 +3129,19 @@
    "estrelas": [
     3.45,
     4.38
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5680424,
+     "v": "Worthless' Hard",
+     "st": 3.45
+    },
+    {
+     "id": 5642316,
+     "v": "Worthless' Prayer and a Promise",
+     "st": 4.38
+    }
    ]
   },
   {
@@ -1125,6 +3153,34 @@
    "estrelas": [
     1.49,
     4.31
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5553635,
+     "v": "Normal",
+     "st": 1.49
+    },
+    {
+     "id": 5519367,
+     "v": "Hard",
+     "st": 2.3
+    },
+    {
+     "id": 5717903,
+     "v": "Hyper",
+     "st": 3.14
+    },
+    {
+     "id": 5515242,
+     "v": "Insane",
+     "st": 3.67
+    },
+    {
+     "id": 5563304,
+     "v": "Menphiss' <3",
+     "st": 4.31
+    }
    ]
   },
   {
@@ -1136,6 +3192,29 @@
    "estrelas": [
     2.51,
     5.09
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5513573,
+     "v": "~=N+ | Aion=~",
+     "st": 2.51
+    },
+    {
+     "id": 5513572,
+     "v": "~=H | Illusions=~",
+     "st": 3.24
+    },
+    {
+     "id": 5513570,
+     "v": "~=Asteria's Temporal Insanity=~",
+     "st": 4.19
+    },
+    {
+     "id": 5513571,
+     "v": "~=Frozen Fate=~",
+     "st": 5.09
+    }
    ]
   },
   {
@@ -1147,6 +3226,34 @@
    "estrelas": [
     1.73,
     4.87
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5514422,
+     "v": "PY'S INTERMEDIATE",
+     "st": 1.73
+    },
+    {
+     "id": 5514426,
+     "v": "PY'S NORMAL",
+     "st": 2.34
+    },
+    {
+     "id": 5514424,
+     "v": "PY'S HARD",
+     "st": 3.15
+    },
+    {
+     "id": 5514425,
+     "v": "PY'S INSANE",
+     "st": 3.91
+    },
+    {
+     "id": 5514423,
+     "v": "PY'S EXTRA",
+     "st": 4.87
+    }
    ]
   },
   {
@@ -1158,6 +3265,19 @@
    "estrelas": [
     3.33,
     3.69
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5634807,
+     "v": "Hyper",
+     "st": 3.33
+    },
+    {
+     "id": 5504238,
+     "v": "Give It To Dem",
+     "st": 3.69
+    }
    ]
   },
   {
@@ -1167,8 +3287,16 @@
    "mapper": "Wimpy Cursed",
    "difs": 1,
    "estrelas": [
-    3.54,
-    3.54
+    3.53,
+    3.53
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5497022,
+     "v": "yearning for mpg points",
+     "st": 3.53
+    }
    ]
   },
   {
@@ -1180,6 +3308,34 @@
    "estrelas": [
     1.42,
     3.85
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5833436,
+     "v": "Enma's Easy // Digital Aurora",
+     "st": 1.42
+    },
+    {
+     "id": 5833438,
+     "v": "Normal // Neon Horizon",
+     "st": 2.1
+    },
+    {
+     "id": 5833437,
+     "v": "Hard // Luminous Grove",
+     "st": 2.66
+    },
+    {
+     "id": 5499132,
+     "v": "Insane // Mirage Pulse",
+     "st": 3.13
+    },
+    {
+     "id": 5490780,
+     "v": "Another // Revitalizing Daydreaming",
+     "st": 3.85
+    }
    ]
   },
   {
@@ -1191,6 +3347,19 @@
    "estrelas": [
     3.96,
     4.89
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5490237,
+     "v": "obSerVable uniVerSe",
+     "st": 3.96
+    },
+    {
+     "id": 5581598,
+     "v": "Expert",
+     "st": 4.89
+    }
    ]
   },
   {
@@ -1202,6 +3371,29 @@
    "estrelas": [
     2.04,
     4.12
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5485819,
+     "v": "Comet // Normal",
+     "st": 2.04
+    },
+    {
+     "id": 5485820,
+     "v": "Nova // Hard",
+     "st": 2.76
+    },
+    {
+     "id": 5485822,
+     "v": "Supernova // Insane",
+     "st": 3.58
+    },
+    {
+     "id": 5485821,
+     "v": "Quasar // Extra",
+     "st": 4.12
+    }
    ]
   },
   {
@@ -1213,6 +3405,34 @@
    "estrelas": [
     1.57,
     3.82
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5484305,
+     "v": "Easy Easy",
+     "st": 1.57
+    },
+    {
+     "id": 5484309,
+     "v": "Normal Normal",
+     "st": 1.99
+    },
+    {
+     "id": 5484307,
+     "v": "Hard Hard",
+     "st": 2.65
+    },
+    {
+     "id": 5484308,
+     "v": "Insane Insane",
+     "st": 3.28
+    },
+    {
+     "id": 5484306,
+     "v": "Expert Expert",
+     "st": 3.82
+    }
    ]
   },
   {
@@ -1224,6 +3444,29 @@
    "estrelas": [
     3.44,
     6.17
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5544194,
+     "v": "Niko's Hyper",
+     "st": 3.44
+    },
+    {
+     "id": 5477050,
+     "v": "Expert",
+     "st": 4.69
+    },
+    {
+     "id": 5630876,
+     "v": "Ultra Rice",
+     "st": 5.77
+    },
+    {
+     "id": 5536034,
+     "v": "riunosk's 321 Galore",
+     "st": 6.17
+    }
    ]
   },
   {
@@ -1233,8 +3476,16 @@
    "mapper": "Ppass",
    "difs": 1,
    "estrelas": [
-    6.03,
-    6.03
+    6.02,
+    6.02
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5468002,
+     "v": "Supernova",
+     "st": 6.02
+    }
    ]
   },
   {
@@ -1246,6 +3497,34 @@
    "estrelas": [
     1.44,
     3.94
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5468022,
+     "v": "Easy | Resolve",
+     "st": 1.44
+    },
+    {
+     "id": 5468023,
+     "v": "Normal | Conviction",
+     "st": 2.17
+    },
+    {
+     "id": 5467965,
+     "v": "Hard | Determination",
+     "st": 2.51
+    },
+    {
+     "id": 5467966,
+     "v": "Insane | P45ta's Daydream",
+     "st": 3.51
+    },
+    {
+     "id": 5467967,
+     "v": "Extra | Overdrive",
+     "st": 3.94
+    }
    ]
   },
   {
@@ -1257,6 +3536,29 @@
    "estrelas": [
     2.38,
     4.7
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5514160,
+     "v": "Normal",
+     "st": 2.38
+    },
+    {
+     "id": 5466600,
+     "v": "Lizyuu's Hard",
+     "st": 3.23
+    },
+    {
+     "id": 5466602,
+     "v": "san's Insane",
+     "st": 4.14
+    },
+    {
+     "id": 5466603,
+     "v": "Resilience",
+     "st": 4.7
+    }
    ]
   },
   {
@@ -1268,6 +3570,39 @@
    "estrelas": [
     1.7,
     4.3
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5465673,
+     "v": "Easy >w<",
+     "st": 1.7
+    },
+    {
+     "id": 5465677,
+     "v": "Normal >w<",
+     "st": 2.28
+    },
+    {
+     "id": 5465672,
+     "v": "Advanced >w<",
+     "st": 2.49
+    },
+    {
+     "id": 5465675,
+     "v": "Hard >w<",
+     "st": 2.94
+    },
+    {
+     "id": 5465676,
+     "v": "Insane >w<",
+     "st": 3.56
+    },
+    {
+     "id": 5465674,
+     "v": "Expert >w<",
+     "st": 4.3
+    }
    ]
   },
   {
@@ -1279,6 +3614,34 @@
    "estrelas": [
     1.53,
     3.6
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5436054,
+     "v": "Moderate",
+     "st": 1.53
+    },
+    {
+     "id": 5435835,
+     "v": "Advanced",
+     "st": 2.38
+    },
+    {
+     "id": 5435524,
+     "v": "Hyper",
+     "st": 2.82
+    },
+    {
+     "id": 5433580,
+     "v": "Another",
+     "st": 3.29
+    },
+    {
+     "id": 5432917,
+     "v": "Can't get a comfortable spot for my right hand",
+     "st": 3.6
+    }
    ]
   },
   {
@@ -1289,7 +3652,60 @@
    "difs": 10,
    "estrelas": [
     0.96,
-    9.34
+    9.26
+   ],
+   "status": "pending",
+   "d": [
+    {
+     "id": 5422016,
+     "v": "Allium | Beginner",
+     "st": 0.96
+    },
+    {
+     "id": 5422015,
+     "v": "Amaryllis | Easy",
+     "st": 1.43
+    },
+    {
+     "id": 5422014,
+     "v": "Azalea | Normal",
+     "st": 2.14
+    },
+    {
+     "id": 5422013,
+     "v": "Blackthorn | Hard",
+     "st": 3.62
+    },
+    {
+     "id": 5422012,
+     "v": "Prunus | Insane",
+     "st": 4.69
+    },
+    {
+     "id": 5422011,
+     "v": "Agapanthus | Expert",
+     "st": 5.55
+    },
+    {
+     "id": 5422010,
+     "v": "Aster | Extra",
+     "st": 6.56
+    },
+    {
+     "id": 5422009,
+     "v": "Astilbe | Extreme",
+     "st": 7.43
+    },
+    {
+     "id": 5623682,
+     "v": "Begonia | Ultra",
+     "st": 8.38
+    },
+    {
+     "id": 5422008,
+     "v": "Carnation | Finale",
+     "st": 9.26
+    }
    ]
   },
   {
@@ -1301,6 +3717,14 @@
    "estrelas": [
     3.78,
     3.78
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5413063,
+     "v": "Incandescent War of the Abyss",
+     "st": 3.78
+    }
    ]
   },
   {
@@ -1311,7 +3735,35 @@
    "difs": 5,
    "estrelas": [
     1.37,
-    5.78
+    5.77
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5555709,
+     "v": "Slowpoke's Intermediate",
+     "st": 1.37
+    },
+    {
+     "id": 5543792,
+     "v": "Lin's Advanced",
+     "st": 2.44
+    },
+    {
+     "id": 5559557,
+     "v": "Maiiy's Hyper",
+     "st": 3.75
+    },
+    {
+     "id": 5543791,
+     "v": "Another",
+     "st": 4.94
+    },
+    {
+     "id": 5391927,
+     "v": "InSensitive!!",
+     "st": 5.77
+    }
    ]
   },
   {
@@ -1321,8 +3773,36 @@
    "mapper": "FAMoss",
    "difs": 5,
    "estrelas": [
-    1.42,
+    1.41,
     4.42
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5441831,
+     "v": "Easy",
+     "st": 1.41
+    },
+    {
+     "id": 5441832,
+     "v": "Normal",
+     "st": 2.43
+    },
+    {
+     "id": 5434470,
+     "v": "Hard",
+     "st": 3.16
+    },
+    {
+     "id": 5391548,
+     "v": "Insane",
+     "st": 3.95
+    },
+    {
+     "id": 5391547,
+     "v": "Crimson",
+     "st": 4.42
+    }
    ]
   },
   {
@@ -1333,7 +3813,25 @@
    "difs": 3,
    "estrelas": [
     2.68,
-    3.77
+    3.76
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5385824,
+     "v": "Hyper",
+     "st": 2.68
+    },
+    {
+     "id": 5390537,
+     "v": "Llee's Insane",
+     "st": 3.16
+    },
+    {
+     "id": 5385814,
+     "v": "Alter Ego",
+     "st": 3.76
+    }
    ]
   },
   {
@@ -1344,7 +3842,55 @@
    "difs": 9,
    "estrelas": [
     0.98,
-    5.71
+    5.73
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5391287,
+     "v": "Beginner",
+     "st": 0.98
+    },
+    {
+     "id": 5383853,
+     "v": "Sya's Easy",
+     "st": 1.15
+    },
+    {
+     "id": 5383851,
+     "v": "Ferdi's Normal",
+     "st": 1.83
+    },
+    {
+     "id": 5391662,
+     "v": "Advanced",
+     "st": 2.43
+    },
+    {
+     "id": 5383852,
+     "v": "Ninaye's Hard",
+     "st": 3.03
+    },
+    {
+     "id": 5396178,
+     "v": "Insane Collab",
+     "st": 3.5
+    },
+    {
+     "id": 5391269,
+     "v": "Another",
+     "st": 4.48
+    },
+    {
+     "id": 5422122,
+     "v": "BadDragon's Expert",
+     "st": 5.06
+    },
+    {
+     "id": 5383850,
+     "v": "BOOM, DARLING!!!",
+     "st": 5.73
+    }
    ]
   },
   {
@@ -1356,6 +3902,29 @@
    "estrelas": [
     2.04,
     4
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5365554,
+     "v": "Normal",
+     "st": 2.04
+    },
+    {
+     "id": 5365552,
+     "v": "Hard",
+     "st": 2.77
+    },
+    {
+     "id": 5365553,
+     "v": "Insane",
+     "st": 3.35
+    },
+    {
+     "id": 5365551,
+     "v": "Flow",
+     "st": 4
+    }
    ]
   },
   {
@@ -1365,8 +3934,31 @@
    "mapper": "G1NYA",
    "difs": 4,
    "estrelas": [
-    2.21,
+    2.2,
     4.75
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5357255,
+     "v": "Normal",
+     "st": 2.2
+    },
+    {
+     "id": 5357057,
+     "v": "AelSan's Hard",
+     "st": 3.01
+    },
+    {
+     "id": 5356754,
+     "v": "Insane",
+     "st": 3.88
+    },
+    {
+     "id": 5352653,
+     "v": "default_diffname",
+     "st": 4.75
+    }
    ]
   },
   {
@@ -1378,6 +3970,29 @@
    "estrelas": [
     2.41,
     4.86
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5349464,
+     "v": "NOVICE",
+     "st": 2.41
+    },
+    {
+     "id": 5348787,
+     "v": "ADVANCED",
+     "st": 3.35
+    },
+    {
+     "id": 5348652,
+     "v": "EXHAUST",
+     "st": 4.13
+    },
+    {
+     "id": 5348535,
+     "v": "TUTORIAL?",
+     "st": 4.86
+    }
    ]
   },
   {
@@ -1389,6 +4004,34 @@
    "estrelas": [
     2.61,
     6.01
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5496016,
+     "v": "kooo's Link Level I",
+     "st": 2.61
+    },
+    {
+     "id": 5724567,
+     "v": "Ainer's Link Level II",
+     "st": 3.23
+    },
+    {
+     "id": 5468042,
+     "v": "Link Level III",
+     "st": 4.25
+    },
+    {
+     "id": 5466697,
+     "v": "Link Level IV",
+     "st": 5.12
+    },
+    {
+     "id": 5344375,
+     "v": "Ignite The Inferno",
+     "st": 6.01
+    }
    ]
   },
   {
@@ -1400,6 +4043,34 @@
    "estrelas": [
     1.68,
     4.6
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5346374,
+     "v": "Beginner",
+     "st": 1.68
+    },
+    {
+     "id": 5346376,
+     "v": "Normal",
+     "st": 2.26
+    },
+    {
+     "id": 5346375,
+     "v": "Hyper",
+     "st": 3.02
+    },
+    {
+     "id": 5343802,
+     "v": "Another",
+     "st": 3.94
+    },
+    {
+     "id": 5343803,
+     "v": "Nova",
+     "st": 4.6
+    }
    ]
   },
   {
@@ -1411,6 +4082,54 @@
    "estrelas": [
     1.1,
     6.98
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5343428,
+     "v": "Beginner",
+     "st": 1.1
+    },
+    {
+     "id": 5339991,
+     "v": "Easy",
+     "st": 1.5
+    },
+    {
+     "id": 5342138,
+     "v": "Normal",
+     "st": 2.29
+    },
+    {
+     "id": 5342137,
+     "v": "Hard",
+     "st": 3.36
+    },
+    {
+     "id": 5341767,
+     "v": "Insane",
+     "st": 4.12
+    },
+    {
+     "id": 5341052,
+     "v": "Expert",
+     "st": 4.87
+    },
+    {
+     "id": 5338803,
+     "v": "Extreme",
+     "st": 5.59
+    },
+    {
+     "id": 5341993,
+     "v": "kilotek's Prayer",
+     "st": 6.24
+    },
+    {
+     "id": 5339691,
+     "v": "Worship",
+     "st": 6.98
+    }
    ]
   },
   {
@@ -1422,6 +4141,34 @@
    "estrelas": [
     1.08,
     3.88
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5339645,
+     "v": "Easy 3",
+     "st": 1.08
+    },
+    {
+     "id": 5340567,
+     "v": "Normal 3",
+     "st": 1.9
+    },
+    {
+     "id": 5341618,
+     "v": "Lumpita's Hard 3",
+     "st": 2.48
+    },
+    {
+     "id": 5339481,
+     "v": "Lumpita's Insane 3",
+     "st": 2.98
+    },
+    {
+     "id": 5337735,
+     "v": "Baby Vocals 3",
+     "st": 3.88
+    }
    ]
   },
   {
@@ -1433,6 +4180,34 @@
    "estrelas": [
     1.45,
     4.33
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5320749,
+     "v": "Easy",
+     "st": 1.45
+    },
+    {
+     "id": 5320751,
+     "v": "Llee's Normal",
+     "st": 2.06
+    },
+    {
+     "id": 5320752,
+     "v": "Llee's Advanced",
+     "st": 2.54
+    },
+    {
+     "id": 5320750,
+     "v": "Hyper",
+     "st": 3.5
+    },
+    {
+     "id": 5320753,
+     "v": "Momentary",
+     "st": 4.33
+    }
    ]
   },
   {
@@ -1444,6 +4219,49 @@
    "estrelas": [
     1.24,
     4.37
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5319612,
+     "v": "easy",
+     "st": 1.24
+    },
+    {
+     "id": 5319616,
+     "v": "normal",
+     "st": 1.87
+    },
+    {
+     "id": 5322112,
+     "v": "advanced",
+     "st": 2.1
+    },
+    {
+     "id": 5319614,
+     "v": "hard",
+     "st": 2.33
+    },
+    {
+     "id": 5322247,
+     "v": "hyper",
+     "st": 2.76
+    },
+    {
+     "id": 5319615,
+     "v": "insane",
+     "st": 3.31
+    },
+    {
+     "id": 5319613,
+     "v": "extra",
+     "st": 3.95
+    },
+    {
+     "id": 5319611,
+     "v": "bye bye",
+     "st": 4.37
+    }
    ]
   },
   {
@@ -1455,6 +4273,34 @@
    "estrelas": [
     2.58,
     5.95
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5528308,
+     "v": "elexire's Advanced",
+     "st": 2.58
+    },
+    {
+     "id": 5498368,
+     "v": "Hyper",
+     "st": 3.66
+    },
+    {
+     "id": 5498370,
+     "v": "Miaurichesu's Insane",
+     "st": 4.55
+    },
+    {
+     "id": 5498369,
+     "v": "Hylotl's Extra",
+     "st": 5.13
+    },
+    {
+     "id": 5318853,
+     "v": "VERMILLION SCOURGE",
+     "st": 5.95
+    }
    ]
   },
   {
@@ -1466,6 +4312,34 @@
    "estrelas": [
     0.96,
     4.09
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5344870,
+     "v": "Marcialus' Easy",
+     "st": 0.96
+    },
+    {
+     "id": 5296947,
+     "v": "Normal",
+     "st": 1.8
+    },
+    {
+     "id": 5296950,
+     "v": "Advanced",
+     "st": 2.57
+    },
+    {
+     "id": 5296949,
+     "v": "Hyper",
+     "st": 3.62
+    },
+    {
+     "id": 5296948,
+     "v": "Eternal Dream",
+     "st": 4.09
+    }
    ]
   },
   {
@@ -1477,6 +4351,34 @@
    "estrelas": [
     0.83,
     4.04
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5284454,
+     "v": "Birth // Beginner",
+     "st": 0.83
+    },
+    {
+     "id": 5284456,
+     "v": "Youth // Easy",
+     "st": 1.29
+    },
+    {
+     "id": 5284457,
+     "v": "Prime // Normal",
+     "st": 2.13
+    },
+    {
+     "id": 5288833,
+     "v": "Aging // Hard",
+     "st": 3.19
+    },
+    {
+     "id": 5324140,
+     "v": "Death // Concepte's Insane",
+     "st": 4.04
+    }
    ]
   },
   {
@@ -1487,7 +4389,35 @@
    "difs": 5,
    "estrelas": [
     1.74,
-    4.7
+    4.69
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5376598,
+     "v": "Normal",
+     "st": 1.74
+    },
+    {
+     "id": 5376003,
+     "v": "Hard",
+     "st": 2.59
+    },
+    {
+     "id": 5375983,
+     "v": "Hyper",
+     "st": 3.11
+    },
+    {
+     "id": 5293728,
+     "v": "Insane",
+     "st": 3.77
+    },
+    {
+     "id": 5280621,
+     "v": "*",
+     "st": 4.69
+    }
    ]
   },
   {
@@ -1499,6 +4429,34 @@
    "estrelas": [
     1.39,
     4.78
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5490688,
+     "v": "VIVI'S EASY",
+     "st": 1.39
+    },
+    {
+     "id": 5451481,
+     "v": "AUTOTELIC'S NORMAL",
+     "st": 2.39
+    },
+    {
+     "id": 5451483,
+     "v": "MYSTIC'S HARD",
+     "st": 3.13
+    },
+    {
+     "id": 5451482,
+     "v": "DOUR'S INSANE",
+     "st": 3.95
+    },
+    {
+     "id": 5278496,
+     "v": "UKIYO",
+     "st": 4.78
+    }
    ]
   },
   {
@@ -1510,6 +4468,34 @@
    "estrelas": [
     1.5,
     4.95
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5682257,
+     "v": "1",
+     "st": 1.5
+    },
+    {
+     "id": 5498639,
+     "v": "3",
+     "st": 2.2
+    },
+    {
+     "id": 5498615,
+     "v": "5",
+     "st": 3.16
+    },
+    {
+     "id": 5498861,
+     "v": "7",
+     "st": 4.04
+    },
+    {
+     "id": 5277910,
+     "v": "Mystery of Night Sky",
+     "st": 4.95
+    }
    ]
   },
   {
@@ -1521,6 +4507,14 @@
    "estrelas": [
     4.07,
     4.07
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5255832,
+     "v": "Amor Hereos",
+     "st": 4.07
+    }
    ]
   },
   {
@@ -1532,6 +4526,24 @@
    "estrelas": [
     3.1,
     4.26
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5233172,
+     "v": "hyper",
+     "st": 3.1
+    },
+    {
+     "id": 5655512,
+     "v": "insane",
+     "st": 3.7
+    },
+    {
+     "id": 5233173,
+     "v": "jovial merryment",
+     "st": 4.26
+    }
    ]
   },
   {
@@ -1543,6 +4555,14 @@
    "estrelas": [
     3.71,
     3.71
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5233170,
+     "v": "Ascension",
+     "st": 3.71
+    }
    ]
   },
   {
@@ -1554,6 +4574,39 @@
    "estrelas": [
     1.6,
     4.44
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5228135,
+     "v": "easy~",
+     "st": 1.6
+    },
+    {
+     "id": 5228139,
+     "v": "normal~",
+     "st": 2.15
+    },
+    {
+     "id": 5228137,
+     "v": "hard~",
+     "st": 2.77
+    },
+    {
+     "id": 5353451,
+     "v": "hyper~",
+     "st": 3.32
+    },
+    {
+     "id": 5228138,
+     "v": "insane~",
+     "st": 3.83
+    },
+    {
+     "id": 5228136,
+     "v": "halo~",
+     "st": 4.44
+    }
    ]
   },
   {
@@ -1565,6 +4618,44 @@
    "estrelas": [
     1.12,
     4.91
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5226556,
+     "v": "4K - Beginner",
+     "st": 1.12
+    },
+    {
+     "id": 5226557,
+     "v": "4K - Easy",
+     "st": 1.41
+    },
+    {
+     "id": 5226560,
+     "v": "4K - Normal",
+     "st": 1.99
+    },
+    {
+     "id": 5226558,
+     "v": "4K - Hard",
+     "st": 2.8
+    },
+    {
+     "id": 5245089,
+     "v": "4K - Insane",
+     "st": 3.56
+    },
+    {
+     "id": 5226559,
+     "v": "4K - Another",
+     "st": 4.15
+    },
+    {
+     "id": 5226561,
+     "v": "4K - Transformation",
+     "st": 4.91
+    }
    ]
   },
   {
@@ -1576,6 +4667,24 @@
    "estrelas": [
     2.12,
     3.21
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5225996,
+     "v": "Advanced",
+     "st": 2.12
+    },
+    {
+     "id": 5225986,
+     "v": "Hard",
+     "st": 2.75
+    },
+    {
+     "id": 5222896,
+     "v": "(925) TO-NIGHT",
+     "st": 3.21
+    }
    ]
   },
   {
@@ -1587,6 +4696,34 @@
    "estrelas": [
     1.5,
     4.62
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5219819,
+     "v": "Easy",
+     "st": 1.5
+    },
+    {
+     "id": 5219823,
+     "v": "Normal",
+     "st": 2.17
+    },
+    {
+     "id": 5219820,
+     "v": "Hard",
+     "st": 2.83
+    },
+    {
+     "id": 5219821,
+     "v": "Insane",
+     "st": 3.58
+    },
+    {
+     "id": 5219822,
+     "v": "Mania",
+     "st": 4.62
+    }
    ]
   },
   {
@@ -1598,6 +4735,19 @@
    "estrelas": [
     3.72,
     4.45
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5234912,
+     "v": "concepte's insane",
+     "st": 3.72
+    },
+    {
+     "id": 5218288,
+     "v": "ultra hyper kool gurlllll",
+     "st": 4.45
+    }
    ]
   },
   {
@@ -1609,6 +4759,29 @@
    "estrelas": [
     1.19,
     2.61
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5219721,
+     "v": "numan // Dzar03's 4K Past",
+     "st": 1.19
+    },
+    {
+     "id": 5219722,
+     "v": "tanto // RalseiMania's 4K Present",
+     "st": 1.33
+    },
+    {
+     "id": 5219720,
+     "v": "nisatta // 4K Future",
+     "st": 2.06
+    },
+    {
+     "id": 5219723,
+     "v": "tuymauske un inkar=an // 4K Beyond",
+     "st": 2.61
+    }
    ]
   },
   {
@@ -1620,6 +4793,34 @@
    "estrelas": [
     1.76,
     5.67
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5214040,
+     "v": "hyahya's Easy",
+     "st": 1.76
+    },
+    {
+     "id": 5214041,
+     "v": "Mafufu's Normal",
+     "st": 2.59
+    },
+    {
+     "id": 5214043,
+     "v": "Uwwal's Hard",
+     "st": 3.28
+    },
+    {
+     "id": 5214039,
+     "v": "ExNeko's Insane",
+     "st": 4.41
+    },
+    {
+     "id": 5214042,
+     "v": "Silver",
+     "st": 5.67
+    }
    ]
   },
   {
@@ -1631,6 +4832,29 @@
    "estrelas": [
     1.5,
     4.27
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5218375,
+     "v": "Easy",
+     "st": 1.5
+    },
+    {
+     "id": 5217602,
+     "v": "Normal",
+     "st": 2.32
+    },
+    {
+     "id": 5216522,
+     "v": "Hard",
+     "st": 3.39
+    },
+    {
+     "id": 5213836,
+     "v": "Insane",
+     "st": 4.27
+    }
    ]
   },
   {
@@ -1642,6 +4866,49 @@
    "estrelas": [
     1.92,
     5.34
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5977953,
+     "v": "Normal",
+     "st": 1.92
+    },
+    {
+     "id": 5977952,
+     "v": "Advanced",
+     "st": 2.58
+    },
+    {
+     "id": 5977954,
+     "v": "Breakrio's Hard",
+     "st": 2.98
+    },
+    {
+     "id": 5254923,
+     "v": "Hyper",
+     "st": 3.45
+    },
+    {
+     "id": 5254924,
+     "v": "Insane",
+     "st": 4.23
+    },
+    {
+     "id": 5254678,
+     "v": "QwertYui345's Another",
+     "st": 4.75
+    },
+    {
+     "id": 5254677,
+     "v": "oid45's Extra",
+     "st": 4.79
+    },
+    {
+     "id": 5211436,
+     "v": "Cracked Ceramic",
+     "st": 5.34
+    }
    ]
   },
   {
@@ -1653,6 +4920,39 @@
    "estrelas": [
     2.08,
     6.16
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5216823,
+     "v": "Avel's BASIC",
+     "st": 2.08
+    },
+    {
+     "id": 5211834,
+     "v": "ADVANCED",
+     "st": 2.6
+    },
+    {
+     "id": 5211836,
+     "v": "EXPERT",
+     "st": 3.48
+    },
+    {
+     "id": 5211384,
+     "v": "DenYi's MASTER",
+     "st": 4.58
+    },
+    {
+     "id": 5211837,
+     "v": "Wonki's Re:MASTER",
+     "st": 5.63
+    },
+    {
+     "id": 5211661,
+     "v": "End of The World",
+     "st": 6.16
+    }
    ]
   },
   {
@@ -1664,6 +4964,14 @@
    "estrelas": [
     3.7,
     3.7
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5196327,
+     "v": "Legibility",
+     "st": 3.7
+    }
    ]
   },
   {
@@ -1675,6 +4983,34 @@
    "estrelas": [
     2.22,
     3.91
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5193601,
+     "v": "Normal",
+     "st": 2.22
+    },
+    {
+     "id": 5193599,
+     "v": "Hard",
+     "st": 2.88
+    },
+    {
+     "id": 5610666,
+     "v": "Insane",
+     "st": 3.7
+    },
+    {
+     "id": 5193600,
+     "v": "My Own Revenge",
+     "st": 3.86
+    },
+    {
+     "id": 5197198,
+     "v": "Ema's Before It All",
+     "st": 3.91
+    }
    ]
   },
   {
@@ -1686,6 +5022,24 @@
    "estrelas": [
     2.11,
     3.88
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5185295,
+     "v": "Normal",
+     "st": 2.11
+    },
+    {
+     "id": 5185160,
+     "v": "Hard",
+     "st": 2.97
+    },
+    {
+     "id": 5184877,
+     "v": "Copy",
+     "st": 3.88
+    }
    ]
   },
   {
@@ -1697,6 +5051,14 @@
    "estrelas": [
     3.6,
     3.6
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5176844,
+     "v": "III. Rondo: Allegro",
+     "st": 3.6
+    }
    ]
   },
   {
@@ -1708,6 +5070,24 @@
    "estrelas": [
     1.89,
     3.31
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5171127,
+     "v": "Normal",
+     "st": 1.89
+    },
+    {
+     "id": 5173695,
+     "v": "Hard",
+     "st": 2.44
+    },
+    {
+     "id": 5161007,
+     "v": "Catharsis",
+     "st": 3.31
+    }
    ]
   },
   {
@@ -1719,6 +5099,34 @@
    "estrelas": [
     1.58,
     4.45
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5159024,
+     "v": "Kantan",
+     "st": 1.58
+    },
+    {
+     "id": 5159021,
+     "v": "Futsuu",
+     "st": 2.26
+    },
+    {
+     "id": 5159025,
+     "v": "Muzukashii",
+     "st": 3.01
+    },
+    {
+     "id": 5159026,
+     "v": "Oni",
+     "st": 3.72
+    },
+    {
+     "id": 5159023,
+     "v": "Inner Oni",
+     "st": 4.45
+    }
    ]
   },
   {
@@ -1728,8 +5136,36 @@
    "mapper": "Wishtynite",
    "difs": 5,
    "estrelas": [
-    1.61,
+    1.6,
     5.12
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5149987,
+     "v": "Easy",
+     "st": 1.6
+    },
+    {
+     "id": 5149991,
+     "v": "Normal",
+     "st": 2.19
+    },
+    {
+     "id": 5149989,
+     "v": "Hard",
+     "st": 3.11
+    },
+    {
+     "id": 5149990,
+     "v": "Insane",
+     "st": 4.25
+    },
+    {
+     "id": 5218786,
+     "v": "Expert",
+     "st": 5.12
+    }
    ]
   },
   {
@@ -1740,7 +5176,35 @@
    "difs": 5,
    "estrelas": [
     2.55,
-    5.08
+    5.01
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5093556,
+     "v": "Sava's BASIC",
+     "st": 2.55
+    },
+    {
+     "id": 5093555,
+     "v": "Fawcro's ADVANCED",
+     "st": 2.98
+    },
+    {
+     "id": 5105949,
+     "v": "EXPERT",
+     "st": 3.69
+    },
+    {
+     "id": 5093554,
+     "v": "AelSan's MASTER",
+     "st": 4.58
+    },
+    {
+     "id": 5092476,
+     "v": "Game Changer",
+     "st": 5.01
+    }
    ]
   },
   {
@@ -1752,6 +5216,34 @@
    "estrelas": [
     1.35,
     5.3
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5059724,
+     "v": "Easy",
+     "st": 1.35
+    },
+    {
+     "id": 5059728,
+     "v": "Normal",
+     "st": 2.1
+    },
+    {
+     "id": 5059725,
+     "v": "Hard",
+     "st": 3.32
+    },
+    {
+     "id": 5059727,
+     "v": "Insane",
+     "st": 4.36
+    },
+    {
+     "id": 5059726,
+     "v": "The Cure",
+     "st": 5.3
+    }
    ]
   },
   {
@@ -1763,6 +5255,49 @@
    "estrelas": [
     0.75,
     5.24
+   ],
+   "status": "pending",
+   "d": [
+    {
+     "id": 5054948,
+     "v": "Beginner",
+     "st": 0.75
+    },
+    {
+     "id": 5054950,
+     "v": "Easy",
+     "st": 1.11
+    },
+    {
+     "id": 5054955,
+     "v": "Normal",
+     "st": 1.85
+    },
+    {
+     "id": 5054952,
+     "v": "Hard",
+     "st": 2.27
+    },
+    {
+     "id": 5054953,
+     "v": "Hyper",
+     "st": 2.62
+    },
+    {
+     "id": 5054954,
+     "v": "Insane",
+     "st": 3.37
+    },
+    {
+     "id": 5054951,
+     "v": "Extra",
+     "st": 4.06
+    },
+    {
+     "id": 5054949,
+     "v": "Don't cry",
+     "st": 5.24
+    }
    ]
   },
   {
@@ -1774,6 +5309,29 @@
    "estrelas": [
     1.64,
     3.63
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5058094,
+     "v": "Easy",
+     "st": 1.64
+    },
+    {
+     "id": 5085382,
+     "v": "Normal",
+     "st": 2.26
+    },
+    {
+     "id": 5053973,
+     "v": "Sillot's Hard",
+     "st": 2.84
+    },
+    {
+     "id": 5058069,
+     "v": "X",
+     "st": 3.63
+    }
    ]
   },
   {
@@ -1785,6 +5343,14 @@
    "estrelas": [
     3.56,
     3.56
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5046129,
+     "v": "|TIDAL WAVE|",
+     "st": 3.56
+    }
    ]
   },
   {
@@ -1796,6 +5362,29 @@
    "estrelas": [
     2.92,
     5.41
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5054463,
+     "v": "Hard",
+     "st": 2.92
+    },
+    {
+     "id": 5043917,
+     "v": "Insane",
+     "st": 3.84
+    },
+    {
+     "id": 5481248,
+     "v": "Expert",
+     "st": 4.84
+    },
+    {
+     "id": 5041004,
+     "v": "Murderer",
+     "st": 5.41
+    }
    ]
   },
   {
@@ -1807,6 +5396,44 @@
    "estrelas": [
     1.64,
     5.46
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5001312,
+     "v": "3ASY",
+     "st": 1.64
+    },
+    {
+     "id": 5001315,
+     "v": "N0RM4L",
+     "st": 2.54
+    },
+    {
+     "id": 5001314,
+     "v": "P45H4LK4'5 H4RD",
+     "st": 3.12
+    },
+    {
+     "id": 5007262,
+     "v": "LUMP1T4'5 HYP3R",
+     "st": 3.78
+    },
+    {
+     "id": 5001311,
+     "v": "B14CK'5 1NS4N3",
+     "st": 4.43
+    },
+    {
+     "id": 5001313,
+     "v": "3XP3RT",
+     "st": 4.88
+    },
+    {
+     "id": 5000765,
+     "v": "SCH17Z0M4N1A",
+     "st": 5.46
+    }
    ]
   },
   {
@@ -1818,6 +5445,34 @@
    "estrelas": [
     2.26,
     4.28
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5059476,
+     "v": "PeachMarrow's Normal",
+     "st": 2.26
+    },
+    {
+     "id": 5064317,
+     "v": "rinstea's Hard",
+     "st": 3.23
+    },
+    {
+     "id": 5348247,
+     "v": "Unpredictable's Insane",
+     "st": 4.01
+    },
+    {
+     "id": 5036665,
+     "v": "Guise's Another",
+     "st": 4.09
+    },
+    {
+     "id": 4994457,
+     "v": "Another",
+     "st": 4.28
+    }
    ]
   },
   {
@@ -1829,6 +5484,29 @@
    "estrelas": [
     2.14,
     4.13
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5046300,
+     "v": "Normal",
+     "st": 2.14
+    },
+    {
+     "id": 5041394,
+     "v": "Advanced",
+     "st": 2.71
+    },
+    {
+     "id": 5010622,
+     "v": "Hyper",
+     "st": 3.37
+    },
+    {
+     "id": 4988648,
+     "v": "Insane",
+     "st": 4.13
+    }
    ]
   },
   {
@@ -1840,6 +5518,24 @@
    "estrelas": [
     3.35,
     4.72
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5383910,
+     "v": "Avel's Hard",
+     "st": 3.35
+    },
+    {
+     "id": 5383909,
+     "v": "Gamesnake's Insane",
+     "st": 3.81
+    },
+    {
+     "id": 4975359,
+     "v": "Sandwich chaud fait de pain de mie grille",
+     "st": 4.72
+    }
    ]
   },
   {
@@ -1851,6 +5547,34 @@
    "estrelas": [
     1.7,
     4.33
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5054345,
+     "v": "Karin's Easy",
+     "st": 1.7
+    },
+    {
+     "id": 4968743,
+     "v": "Stelar's Normal",
+     "st": 2.11
+    },
+    {
+     "id": 4968740,
+     "v": "Initial's Hard",
+     "st": 3.01
+    },
+    {
+     "id": 4968742,
+     "v": "Insane",
+     "st": 3.78
+    },
+    {
+     "id": 4968739,
+     "v": "Eternity",
+     "st": 4.33
+    }
    ]
   },
   {
@@ -1861,7 +5585,45 @@
    "difs": 7,
    "estrelas": [
     1.22,
-    7.03
+    7.05
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5068771,
+     "v": "EASY",
+     "st": 1.22
+    },
+    {
+     "id": 4968015,
+     "v": "BASIC",
+     "st": 2.01
+    },
+    {
+     "id": 4966774,
+     "v": "ADVANCED",
+     "st": 2.64
+    },
+    {
+     "id": 4966532,
+     "v": "EXPERT",
+     "st": 3.46
+    },
+    {
+     "id": 4965335,
+     "v": "MASTER",
+     "st": 4.45
+    },
+    {
+     "id": 4965336,
+     "v": "ULTIMA",
+     "st": 5.78
+    },
+    {
+     "id": 4965337,
+     "v": "TOTAL DESTRUCTION TILL THE WORLD'S END",
+     "st": 7.05
+    }
    ]
   },
   {
@@ -1872,7 +5634,35 @@
    "difs": 5,
    "estrelas": [
     1.45,
-    4.59
+    4.58
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4953488,
+     "v": "Past",
+     "st": 1.45
+    },
+    {
+     "id": 5184287,
+     "v": "Present",
+     "st": 2.15
+    },
+    {
+     "id": 5186239,
+     "v": "Future",
+     "st": 3.15
+    },
+    {
+     "id": 5192843,
+     "v": "Beyond",
+     "st": 4.08
+    },
+    {
+     "id": 5205714,
+     "v": "Revival of Arcaea",
+     "st": 4.58
+    }
    ]
   },
   {
@@ -1884,6 +5674,24 @@
    "estrelas": [
     3.35,
     4.92
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5149875,
+     "v": "Hard",
+     "st": 3.35
+    },
+    {
+     "id": 5149876,
+     "v": "myu's Insane",
+     "st": 4.3
+    },
+    {
+     "id": 4952587,
+     "v": "Prelude",
+     "st": 4.92
+    }
    ]
   },
   {
@@ -1895,6 +5703,34 @@
    "estrelas": [
     1.42,
     3.67
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4940074,
+     "v": "Normal",
+     "st": 1.42
+    },
+    {
+     "id": 4937283,
+     "v": "Advanced",
+     "st": 1.92
+    },
+    {
+     "id": 4937282,
+     "v": "Hard",
+     "st": 2.51
+    },
+    {
+     "id": 4937280,
+     "v": "Flade's Hyper",
+     "st": 2.89
+    },
+    {
+     "id": 4937281,
+     "v": "0.0",
+     "st": 3.67
+    }
    ]
   },
   {
@@ -1906,6 +5742,34 @@
    "estrelas": [
     2.03,
     4.78
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4932524,
+     "v": "Normal",
+     "st": 2.03
+    },
+    {
+     "id": 4932527,
+     "v": "Advanced",
+     "st": 2.7
+    },
+    {
+     "id": 4932525,
+     "v": "Hyper",
+     "st": 3.31
+    },
+    {
+     "id": 4932526,
+     "v": "Another",
+     "st": 4.28
+    },
+    {
+     "id": 5439518,
+     "v": "Of his flaming blade",
+     "st": 4.78
+    }
    ]
   },
   {
@@ -1917,6 +5781,14 @@
    "estrelas": [
     3.74,
     3.74
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4924528,
+     "v": "<<OVER//POWER>>",
+     "st": 3.74
+    }
    ]
   },
   {
@@ -1928,6 +5800,19 @@
    "estrelas": [
     3.42,
     4.17
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5034987,
+     "v": "caracol's Insane",
+     "st": 3.42
+    },
+    {
+     "id": 4916218,
+     "v": "Constellation",
+     "st": 4.17
+    }
    ]
   },
   {
@@ -1939,6 +5824,29 @@
    "estrelas": [
     3.5,
     5.2
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5186079,
+     "v": "Gamesnake's Hyper",
+     "st": 3.5
+    },
+    {
+     "id": 5186078,
+     "v": "Felix's Insane",
+     "st": 4.29
+    },
+    {
+     "id": 5186080,
+     "v": "Reyi's Expert",
+     "st": 4.75
+    },
+    {
+     "id": 4910398,
+     "v": "Keep on holding to the fragments",
+     "st": 5.2
+    }
    ]
   },
   {
@@ -1950,6 +5858,29 @@
    "estrelas": [
     2.39,
     5.31
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5822075,
+     "v": "Advanced",
+     "st": 2.39
+    },
+    {
+     "id": 5822072,
+     "v": "Hyper",
+     "st": 3.38
+    },
+    {
+     "id": 5822073,
+     "v": "Insane",
+     "st": 4.47
+    },
+    {
+     "id": 5822074,
+     "v": "Lavender",
+     "st": 5.31
+    }
    ]
   },
   {
@@ -1961,6 +5892,19 @@
    "estrelas": [
     3.39,
     4.12
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4888947,
+     "v": "Another (White Billows)",
+     "st": 3.39
+    },
+    {
+     "id": 4884057,
+     "v": "Extra (Devoured Beast)",
+     "st": 4.12
+    }
    ]
   },
   {
@@ -1972,6 +5916,14 @@
    "estrelas": [
     3.9,
     3.9
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4876429,
+     "v": "JUST PRETEND",
+     "st": 3.9
+    }
    ]
   },
   {
@@ -1983,6 +5935,44 @@
    "estrelas": [
     1.94,
     5.61
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5011965,
+     "v": "NORMAL",
+     "st": 1.94
+    },
+    {
+     "id": 4939738,
+     "v": "ADVANCED",
+     "st": 2.44
+    },
+    {
+     "id": 4939737,
+     "v": "HARD",
+     "st": 3.03
+    },
+    {
+     "id": 4921680,
+     "v": "INSANE",
+     "st": 3.61
+    },
+    {
+     "id": 4915247,
+     "v": "ANOTHER",
+     "st": 4.4
+    },
+    {
+     "id": 4915248,
+     "v": "EXTRA",
+     "st": 4.94
+    },
+    {
+     "id": 4915250,
+     "v": "KEEP ON WISHING",
+     "st": 5.61
+    }
    ]
   },
   {
@@ -1994,6 +5984,19 @@
    "estrelas": [
     3.17,
     3.64
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5532259,
+     "v": "Naiibe's Hard",
+     "st": 3.17
+    },
+    {
+     "id": 5308805,
+     "v": "Spacial Tension",
+     "st": 3.64
+    }
    ]
   },
   {
@@ -2005,6 +6008,39 @@
    "estrelas": [
     2.48,
     6.22
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5094405,
+     "v": "Advanced",
+     "st": 2.48
+    },
+    {
+     "id": 5082011,
+     "v": "Superboy's Hard",
+     "st": 3.31
+    },
+    {
+     "id": 5426120,
+     "v": "Enma's Nsane",
+     "st": 3.83
+    },
+    {
+     "id": 5094404,
+     "v": "Concepte's Xpert",
+     "st": 4.36
+    },
+    {
+     "id": 5077507,
+     "v": "Mio's Xtra",
+     "st": 5.41
+    },
+    {
+     "id": 4855959,
+     "v": "Boink Boink",
+     "st": 6.22
+    }
    ]
   },
   {
@@ -2016,6 +6052,29 @@
    "estrelas": [
     1.86,
     4.68
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4862189,
+     "v": "Normal",
+     "st": 1.86
+    },
+    {
+     "id": 4862187,
+     "v": "Hard",
+     "st": 2.95
+    },
+    {
+     "id": 4862188,
+     "v": "Insane",
+     "st": 3.84
+    },
+    {
+     "id": 4852308,
+     "v": "Souzouryoku",
+     "st": 4.68
+    }
    ]
   },
   {
@@ -2027,6 +6086,29 @@
    "estrelas": [
     3.16,
     5.07
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4856972,
+     "v": "Hyper",
+     "st": 3.16
+    },
+    {
+     "id": 4857459,
+     "v": "kilotek's Insane",
+     "st": 3.74
+    },
+    {
+     "id": 4857460,
+     "v": "Will's Another",
+     "st": 4.39
+    },
+    {
+     "id": 4885370,
+     "v": "<2",
+     "st": 5.07
+    }
    ]
   },
   {
@@ -2038,6 +6120,39 @@
    "estrelas": [
     1.3,
     4.24
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4847949,
+     "v": "Beginner",
+     "st": 1.3
+    },
+    {
+     "id": 4847950,
+     "v": "Easy",
+     "st": 1.35
+    },
+    {
+     "id": 4847954,
+     "v": "Normal",
+     "st": 1.99
+    },
+    {
+     "id": 4847952,
+     "v": "Hard",
+     "st": 2.75
+    },
+    {
+     "id": 4847953,
+     "v": "Insane",
+     "st": 3.36
+    },
+    {
+     "id": 4847951,
+     "v": "You",
+     "st": 4.24
+    }
    ]
   },
   {
@@ -2047,8 +6162,26 @@
    "mapper": "Scotty",
    "difs": 3,
    "estrelas": [
-    3.33,
-    4.99
+    3.32,
+    5.01
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4848128,
+     "v": "insane",
+     "st": 3.32
+    },
+    {
+     "id": 4899948,
+     "v": "apol's another",
+     "st": 4.27
+    },
+    {
+     "id": 4844562,
+     "v": "phonetic",
+     "st": 5.01
+    }
    ]
   },
   {
@@ -2059,7 +6192,40 @@
    "difs": 6,
    "estrelas": [
     1.37,
-    4.93
+    4.92
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5379679,
+     "v": "(: / Easy \\ :)",
+     "st": 1.37
+    },
+    {
+     "id": 4835184,
+     "v": "[: / Normal \\ :]",
+     "st": 2.11
+    },
+    {
+     "id": 5222146,
+     "v": "(: / Advanced \\ :)",
+     "st": 2.64
+    },
+    {
+     "id": 4835183,
+     "v": "\\: / Concepte's Hard \\ :/",
+     "st": 3.14
+    },
+    {
+     "id": 4835187,
+     "v": "=-= / ThatGoy's Insane \\ =-=",
+     "st": 3.93
+    },
+    {
+     "id": 4835185,
+     "v": "\\.>-<./ / Krasavitsa Meow  \\  \\.>-<./",
+     "st": 4.92
+    }
    ]
   },
   {
@@ -2071,6 +6237,29 @@
    "estrelas": [
     2.47,
     4.53
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4831979,
+     "v": "nicknem's normal...",
+     "st": 2.47
+    },
+    {
+     "id": 4831977,
+     "v": "kingkiller's hard...",
+     "st": 3.26
+    },
+    {
+     "id": 4831978,
+     "v": "insane...",
+     "st": 3.91
+    },
+    {
+     "id": 4831980,
+     "v": "ruin...",
+     "st": 4.53
+    }
    ]
   },
   {
@@ -2082,6 +6271,29 @@
    "estrelas": [
     1.3,
     3.29
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4997461,
+     "v": "anatha's Easy",
+     "st": 1.3
+    },
+    {
+     "id": 4827617,
+     "v": "Normal",
+     "st": 2.07
+    },
+    {
+     "id": 4826173,
+     "v": "Hard",
+     "st": 2.72
+    },
+    {
+     "id": 4826119,
+     "v": "<3",
+     "st": 3.29
+    }
    ]
   },
   {
@@ -2093,6 +6305,19 @@
    "estrelas": [
     3.38,
     4.28
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5981440,
+     "v": "Bubba's Insane",
+     "st": 3.38
+    },
+    {
+     "id": 4821300,
+     "v": "Dissolution",
+     "st": 4.28
+    }
    ]
   },
   {
@@ -2104,6 +6329,39 @@
    "estrelas": [
     1.29,
     4.4
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5385844,
+     "v": "Revv's Easy",
+     "st": 1.29
+    },
+    {
+     "id": 5385840,
+     "v": "Normal",
+     "st": 2.05
+    },
+    {
+     "id": 5385842,
+     "v": "Hard",
+     "st": 3.15
+    },
+    {
+     "id": 5385843,
+     "v": "Apol's Insane",
+     "st": 3.77
+    },
+    {
+     "id": 5385841,
+     "v": "elexire's Phosphorescent",
+     "st": 4.15
+    },
+    {
+     "id": 4807251,
+     "v": "Gleaming Nights",
+     "st": 4.4
+    }
    ]
   },
   {
@@ -2115,6 +6373,29 @@
    "estrelas": [
     2.62,
     4.83
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4795605,
+     "v": "Advanced",
+     "st": 2.62
+    },
+    {
+     "id": 4795606,
+     "v": "Avalon's Hard",
+     "st": 3.14
+    },
+    {
+     "id": 4795607,
+     "v": "Avalon's Insane",
+     "st": 3.94
+    },
+    {
+     "id": 4795608,
+     "v": "Tonight, We Go To War.",
+     "st": 4.83
+    }
    ]
   },
   {
@@ -2125,7 +6406,30 @@
    "difs": 4,
    "estrelas": [
     3.17,
-    5.4
+    5.39
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5117274,
+     "v": "Stage 1",
+     "st": 3.17
+    },
+    {
+     "id": 5117275,
+     "v": "Stage 2",
+     "st": 4.16
+    },
+    {
+     "id": 4820395,
+     "v": "Stage 3",
+     "st": 4.85
+    },
+    {
+     "id": 4786302,
+     "v": "DLC",
+     "st": 5.39
+    }
    ]
   },
   {
@@ -2137,6 +6441,29 @@
    "estrelas": [
     1.23,
     3.49
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5653575,
+     "v": "dragon's fragments // easy",
+     "st": 1.23
+    },
+    {
+     "id": 5646385,
+     "v": "reflection // advanced",
+     "st": 2.12
+    },
+    {
+     "id": 5543480,
+     "v": "relapse // hyper",
+     "st": 3.06
+    },
+    {
+     "id": 5653576,
+     "v": "dragon's obsession",
+     "st": 3.49
+    }
    ]
   },
   {
@@ -2148,6 +6475,29 @@
    "estrelas": [
     1.46,
     4.09
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5222688,
+     "v": "Easy",
+     "st": 1.46
+    },
+    {
+     "id": 5222690,
+     "v": "Normal",
+     "st": 2.32
+    },
+    {
+     "id": 5222689,
+     "v": "Hard",
+     "st": 3.21
+    },
+    {
+     "id": 4757028,
+     "v": "Armageddon",
+     "st": 4.09
+    }
    ]
   },
   {
@@ -2159,6 +6509,24 @@
    "estrelas": [
     2.87,
     4.37
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5306404,
+     "v": "Mono's Hard",
+     "st": 2.87
+    },
+    {
+     "id": 4849054,
+     "v": "elexire's Insane",
+     "st": 3.59
+    },
+    {
+     "id": 4746373,
+     "v": "Sojourner",
+     "st": 4.37
+    }
    ]
   },
   {
@@ -2170,6 +6538,34 @@
    "estrelas": [
     1.51,
     4.31
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4694569,
+     "v": "EZ",
+     "st": 1.51
+    },
+    {
+     "id": 4694572,
+     "v": "NM",
+     "st": 2.06
+    },
+    {
+     "id": 4694570,
+     "v": "HD",
+     "st": 2.7
+    },
+    {
+     "id": 4694573,
+     "v": "Peachy's MX",
+     "st": 3.67
+    },
+    {
+     "id": 4694574,
+     "v": "SC",
+     "st": 4.31
+    }
    ]
   },
   {
@@ -2181,6 +6577,19 @@
    "estrelas": [
     3.28,
     4.02
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5042057,
+     "v": "Hard",
+     "st": 3.28
+    },
+    {
+     "id": 4692998,
+     "v": "~ BIBIDI BOBBIDI BOOWA ~",
+     "st": 4.02
+    }
    ]
   },
   {
@@ -2192,6 +6601,29 @@
    "estrelas": [
     1.63,
     3.83
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4775481,
+     "v": "Johno's Intermediate",
+     "st": 1.63
+    },
+    {
+     "id": 4691165,
+     "v": "Advanced",
+     "st": 2.16
+    },
+    {
+     "id": 4688912,
+     "v": "Hyper",
+     "st": 3.18
+    },
+    {
+     "id": 4685762,
+     "v": "Viscous Mastication",
+     "st": 3.83
+    }
    ]
   },
   {
@@ -2203,6 +6635,29 @@
    "estrelas": [
     2.61,
     4.29
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4662429,
+     "v": "Advanced",
+     "st": 2.61
+    },
+    {
+     "id": 4662428,
+     "v": "Hard",
+     "st": 3.16
+    },
+    {
+     "id": 5459861,
+     "v": "Stereotype's Insane",
+     "st": 3.69
+    },
+    {
+     "id": 4651253,
+     "v": "Swamping",
+     "st": 4.29
+    }
    ]
   },
   {
@@ -2213,7 +6668,25 @@
    "difs": 3,
    "estrelas": [
     3.25,
-    5.1
+    5.07
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5108957,
+     "v": "Alocado de Ninaye",
+     "st": 3.25
+    },
+    {
+     "id": 5107930,
+     "v": "Experto",
+     "st": 3.98
+    },
+    {
+     "id": 5260473,
+     "v": "Ecos de un amor azul",
+     "st": 5.07
+    }
    ]
   },
   {
@@ -2225,6 +6698,29 @@
    "estrelas": [
     3.35,
     5.28
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4644594,
+     "v": "Hard",
+     "st": 3.35
+    },
+    {
+     "id": 4644593,
+     "v": "Insane",
+     "st": 4.01
+    },
+    {
+     "id": 4644596,
+     "v": "Avel's Extra",
+     "st": 4.89
+    },
+    {
+     "id": 4644595,
+     "v": "Bring me back to the place I want to be",
+     "st": 5.28
+    }
    ]
   },
   {
@@ -2236,6 +6732,39 @@
    "estrelas": [
     1.1,
     4.83
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4719462,
+     "v": "Easy",
+     "st": 1.1
+    },
+    {
+     "id": 5249974,
+     "v": "Normal",
+     "st": 1.83
+    },
+    {
+     "id": 4668107,
+     "v": "Advanced",
+     "st": 2.31
+    },
+    {
+     "id": 4646688,
+     "v": "Avel's Hard",
+     "st": 2.96
+    },
+    {
+     "id": 4668108,
+     "v": "Zircon's Insane",
+     "st": 3.85
+    },
+    {
+     "id": 4642343,
+     "v": "Full Combo?",
+     "st": 4.83
+    }
    ]
   },
   {
@@ -2245,8 +6774,56 @@
    "mapper": "Flade",
    "difs": 9,
    "estrelas": [
-    1.64,
+    1.63,
     5.45
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4610967,
+     "v": "EASY",
+     "st": 1.63
+    },
+    {
+     "id": 4610972,
+     "v": "NORMAL",
+     "st": 2.27
+    },
+    {
+     "id": 4610966,
+     "v": "ADVANCED",
+     "st": 2.68
+    },
+    {
+     "id": 4610970,
+     "v": "HARD",
+     "st": 3.11
+    },
+    {
+     "id": 4613506,
+     "v": "HYPER",
+     "st": 3.52
+    },
+    {
+     "id": 4610971,
+     "v": "ANOTHER",
+     "st": 3.92
+    },
+    {
+     "id": 4610968,
+     "v": "EXTRA",
+     "st": 4.55
+    },
+    {
+     "id": 4610969,
+     "v": "EXTREME",
+     "st": 5.19
+    },
+    {
+     "id": 4610936,
+     "v": "YOUR EMPTY EYES",
+     "st": 5.45
+    }
    ]
   },
   {
@@ -2258,6 +6835,29 @@
    "estrelas": [
     2.51,
     4.25
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4623153,
+     "v": "Mongol's ADVANCED",
+     "st": 2.51
+    },
+    {
+     "id": 4582754,
+     "v": "bagjettka's HARD",
+     "st": 3.17
+    },
+    {
+     "id": 4582755,
+     "v": "HYPER",
+     "st": 3.69
+    },
+    {
+     "id": 4582756,
+     "v": "TEKK",
+     "st": 4.25
+    }
    ]
   },
   {
@@ -2268,7 +6868,30 @@
    "difs": 4,
    "estrelas": [
     3.03,
-    4.79
+    4.78
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4636764,
+     "v": "can you save me now? | collab hard",
+     "st": 3.03
+    },
+    {
+     "id": 4566920,
+     "v": "i get lost up in the clouds | insane",
+     "st": 3.64
+    },
+    {
+     "id": 4566921,
+     "v": "you were my gravity | extra",
+     "st": 4.2
+    },
+    {
+     "id": 4566922,
+     "v": "now my world is shattering | extra+",
+     "st": 4.78
+    }
    ]
   },
   {
@@ -2280,6 +6903,34 @@
    "estrelas": [
     2.33,
     5.2
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4543048,
+     "v": "Ppass' Hyper",
+     "st": 2.33
+    },
+    {
+     "id": 4543047,
+     "v": "Another",
+     "st": 3.17
+    },
+    {
+     "id": 4543046,
+     "v": "White Another",
+     "st": 3.87
+    },
+    {
+     "id": 4634390,
+     "v": "Black Another",
+     "st": 4.54
+    },
+    {
+     "id": 4543049,
+     "v": "Selitation's Supernova",
+     "st": 5.2
+    }
    ]
   },
   {
@@ -2291,6 +6942,54 @@
    "estrelas": [
     1.48,
     5.39
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4465669,
+     "v": "easy",
+     "st": 1.48
+    },
+    {
+     "id": 4465672,
+     "v": "normal",
+     "st": 2.15
+    },
+    {
+     "id": 4884253,
+     "v": "advanced",
+     "st": 2.52
+    },
+    {
+     "id": 4884312,
+     "v": "matthew's hard",
+     "st": 2.91
+    },
+    {
+     "id": 4882979,
+     "v": "michi's hyper",
+     "st": 3.43
+    },
+    {
+     "id": 4887563,
+     "v": "crazybanger's insane",
+     "st": 3.73
+    },
+    {
+     "id": 4881723,
+     "v": "another",
+     "st": 4.03
+    },
+    {
+     "id": 4885393,
+     "v": "extra",
+     "st": 4.61
+    },
+    {
+     "id": 4881573,
+     "v": "fraud",
+     "st": 5.39
+    }
    ]
   },
   {
@@ -2302,6 +7001,34 @@
    "estrelas": [
     1.58,
     4.4
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4446590,
+     "v": "Easy",
+     "st": 1.58
+    },
+    {
+     "id": 4446593,
+     "v": "Normal",
+     "st": 2.27
+    },
+    {
+     "id": 5152308,
+     "v": "Hard",
+     "st": 2.92
+    },
+    {
+     "id": 5152309,
+     "v": "Insane",
+     "st": 3.51
+    },
+    {
+     "id": 4446589,
+     "v": "Counterstrike",
+     "st": 4.4
+    }
    ]
   },
   {
@@ -2313,6 +7040,34 @@
    "estrelas": [
     1.17,
     4.43
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4434105,
+     "v": "Lumpita's Easy",
+     "st": 1.17
+    },
+    {
+     "id": 4430172,
+     "v": "aaa's Normal",
+     "st": 2.03
+    },
+    {
+     "id": 4430169,
+     "v": "Shiro's Hard",
+     "st": 3.19
+    },
+    {
+     "id": 4430170,
+     "v": "Sam's Insane",
+     "st": 3.79
+    },
+    {
+     "id": 4430171,
+     "v": "Mogged.",
+     "st": 4.43
+    }
    ]
   },
   {
@@ -2324,6 +7079,69 @@
    "estrelas": [
     0.88,
     7.03
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4405146,
+     "v": "Basic",
+     "st": 0.88
+    },
+    {
+     "id": 4405147,
+     "v": "Beginner",
+     "st": 1.27
+    },
+    {
+     "id": 4405151,
+     "v": "Intermediate",
+     "st": 1.63
+    },
+    {
+     "id": 4405152,
+     "v": "Standard",
+     "st": 2.47
+    },
+    {
+     "id": 4405144,
+     "v": "Advanced",
+     "st": 3.4
+    },
+    {
+     "id": 4405150,
+     "v": "Hyper",
+     "st": 3.92
+    },
+    {
+     "id": 4405145,
+     "v": "Another",
+     "st": 4.63
+    },
+    {
+     "id": 4405154,
+     "v": "Ultimate",
+     "st": 5.27
+    },
+    {
+     "id": 4405153,
+     "v": "Supreme",
+     "st": 5.92
+    },
+    {
+     "id": 4405148,
+     "v": "Beyond",
+     "st": 6.09
+    },
+    {
+     "id": 4405149,
+     "v": "Finale",
+     "st": 6.46
+    },
+    {
+     "id": 4405155,
+     "v": "Vulnerant omnes, ultima necat",
+     "st": 7.03
+    }
    ]
   },
   {
@@ -2335,6 +7153,24 @@
    "estrelas": [
     2.36,
     4.3
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4637849,
+     "v": "Saemitsu's BASIC",
+     "st": 2.36
+    },
+    {
+     "id": 4427859,
+     "v": "Ran's ADVANCED",
+     "st": 3.25
+    },
+    {
+     "id": 4401169,
+     "v": "EXPERT",
+     "st": 4.3
+    }
    ]
   },
   {
@@ -2344,8 +7180,31 @@
    "mapper": "PouriK",
    "difs": 4,
    "estrelas": [
-    2.4,
+    2.41,
     4.34
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4673904,
+     "v": "netzoid's normal love with u",
+     "st": 2.41
+    },
+    {
+     "id": 4688755,
+     "v": "will's hard love with u",
+     "st": 3.17
+    },
+    {
+     "id": 4673903,
+     "v": "n4ive's insane love with u",
+     "st": 3.93
+    },
+    {
+     "id": 5162861,
+     "v": "I luv u",
+     "st": 4.34
+    }
    ]
   },
   {
@@ -2357,6 +7216,34 @@
    "estrelas": [
     1.66,
     4.09
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4368207,
+     "v": "lumpita's easy",
+     "st": 1.66
+    },
+    {
+     "id": 4362258,
+     "v": "chrisse's normal",
+     "st": 1.95
+    },
+    {
+     "id": 4566770,
+     "v": "vincus' advanced",
+     "st": 2.69
+    },
+    {
+     "id": 4376794,
+     "v": "sillot's hard",
+     "st": 3.44
+    },
+    {
+     "id": 4343838,
+     "v": "mystery",
+     "st": 4.09
+    }
    ]
   },
   {
@@ -2368,6 +7255,29 @@
    "estrelas": [
     1.95,
     3.59
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4316366,
+     "v": "intermediate",
+     "st": 1.95
+    },
+    {
+     "id": 4316364,
+     "v": "advanced",
+     "st": 2.44
+    },
+    {
+     "id": 4316365,
+     "v": "hyper",
+     "st": 3.07
+    },
+    {
+     "id": 4313219,
+     "v": "lucid",
+     "st": 3.59
+    }
    ]
   },
   {
@@ -2379,6 +7289,34 @@
    "estrelas": [
     1.38,
     5.31
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4273482,
+     "v": "medkek's Easy",
+     "st": 1.38
+    },
+    {
+     "id": 4269089,
+     "v": "Normal",
+     "st": 2.28
+    },
+    {
+     "id": 4269071,
+     "v": "Hard",
+     "st": 3.31
+    },
+    {
+     "id": 4269038,
+     "v": "Insane",
+     "st": 4.53
+    },
+    {
+     "id": 4268995,
+     "v": "Extra",
+     "st": 5.31
+    }
    ]
   },
   {
@@ -2390,6 +7328,29 @@
    "estrelas": [
     2.2,
     4.32
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4254743,
+     "v": "NORMAL",
+     "st": 2.2
+    },
+    {
+     "id": 4254741,
+     "v": "HARD",
+     "st": 2.97
+    },
+    {
+     "id": 4254742,
+     "v": "INSANE",
+     "st": 3.49
+    },
+    {
+     "id": 4254113,
+     "v": "EXTRA",
+     "st": 4.32
+    }
    ]
   },
   {
@@ -2401,6 +7362,19 @@
    "estrelas": [
     3.79,
     4.47
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4686162,
+     "v": "Insane",
+     "st": 3.79
+    },
+    {
+     "id": 4230160,
+     "v": "A-2 LIGHTS",
+     "st": 4.47
+    }
    ]
   },
   {
@@ -2411,7 +7385,35 @@
    "difs": 5,
    "estrelas": [
     3.86,
-    8.03
+    7.97
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 5077057,
+     "v": "STRUCTURAL FLAW | HYPER",
+     "st": 3.86
+    },
+    {
+     "id": 5077056,
+     "v": "ORDERLY DELUSION | ANOTHER",
+     "st": 4.72
+    },
+    {
+     "id": 5077054,
+     "v": "INSTITUTION FALLACY | EXTRA",
+     "st": 5.75
+    },
+    {
+     "id": 5077055,
+     "v": "NETWORK FAILURE | EXTREME",
+     "st": 6.75
+    },
+    {
+     "id": 4569830,
+     "v": "COMPLEX MISCONCEPTION | ULTRA",
+     "st": 7.97
+    }
    ]
   },
   {
@@ -2422,7 +7424,70 @@
    "difs": 12,
    "estrelas": [
     1.41,
-    6.64
+    6.56
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4083527,
+     "v": "Tuning | Beginner",
+     "st": 1.41
+    },
+    {
+     "id": 4065320,
+     "v": "keksik's Whisper | Easy",
+     "st": 1.62
+    },
+    {
+     "id": 4075661,
+     "v": "Melody | Intermediate",
+     "st": 1.99
+    },
+    {
+     "id": 4074494,
+     "v": "Acoustic | Normal",
+     "st": 2.34
+    },
+    {
+     "id": 4079878,
+     "v": "Harmony | Advanced",
+     "st": 2.83
+    },
+    {
+     "id": 4072880,
+     "v": "Ultra | Hard",
+     "st": 3.16
+    },
+    {
+     "id": 4085430,
+     "v": "aqua's Instruments | Hyper",
+     "st": 3.91
+    },
+    {
+     "id": 4072879,
+     "v": "cai_ji_ccc's Master | Insane",
+     "st": 4.29
+    },
+    {
+     "id": 4065138,
+     "v": "Purification | Another",
+     "st": 4.78
+    },
+    {
+     "id": 4056018,
+     "v": "Ninaye's Moonlight | Extra",
+     "st": 4.85
+    },
+    {
+     "id": 4055136,
+     "v": "Howling Soul | Expert",
+     "st": 5.34
+    },
+    {
+     "id": 4047521,
+     "v": "Fight For Your Life | Finale",
+     "st": 6.56
+    }
    ]
   },
   {
@@ -2434,6 +7499,34 @@
    "estrelas": [
     1.64,
     5.12
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4166440,
+     "v": "Normal",
+     "st": 1.64
+    },
+    {
+     "id": 4030281,
+     "v": "Hard",
+     "st": 2.54
+    },
+    {
+     "id": 4165561,
+     "v": "Hyper",
+     "st": 3.34
+    },
+    {
+     "id": 4030280,
+     "v": "Insane",
+     "st": 4.37
+    },
+    {
+     "id": 4030278,
+     "v": "Extra Town",
+     "st": 5.12
+    }
    ]
   },
   {
@@ -2444,7 +7537,40 @@
    "difs": 6,
    "estrelas": [
     1.39,
-    5.77
+    5.78
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3950494,
+     "v": "Easy",
+     "st": 1.39
+    },
+    {
+     "id": 3950495,
+     "v": "Normal",
+     "st": 2.46
+    },
+    {
+     "id": 3950493,
+     "v": "Hard",
+     "st": 3.58
+    },
+    {
+     "id": 3950498,
+     "v": "Vexxxx's Insane",
+     "st": 4.29
+    },
+    {
+     "id": 3950497,
+     "v": "Vexxxx's Another",
+     "st": 5.16
+    },
+    {
+     "id": 3950496,
+     "v": "Universe",
+     "st": 5.78
+    }
    ]
   },
   {
@@ -2456,6 +7582,24 @@
    "estrelas": [
     2.25,
     4.42
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4046856,
+     "v": "White Normal",
+     "st": 2.25
+    },
+    {
+     "id": 3981210,
+     "v": "Gray Hard",
+     "st": 3.09
+    },
+    {
+     "id": 3917375,
+     "v": "Red Killer",
+     "st": 4.42
+    }
    ]
   },
   {
@@ -2467,6 +7611,24 @@
    "estrelas": [
     2.03,
     3.33
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3935271,
+     "v": "Normal",
+     "st": 2.03
+    },
+    {
+     "id": 3935220,
+     "v": "Hard",
+     "st": 2.76
+    },
+    {
+     "id": 3885490,
+     "v": "Neuf vies",
+     "st": 3.33
+    }
    ]
   },
   {
@@ -2478,6 +7640,39 @@
    "estrelas": [
     1.74,
     5.05
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4907459,
+     "v": "~ easy ~",
+     "st": 1.74
+    },
+    {
+     "id": 4907461,
+     "v": "~ normal ~",
+     "st": 2.49
+    },
+    {
+     "id": 4907460,
+     "v": "~ hard ~",
+     "st": 3.06
+    },
+    {
+     "id": 4909471,
+     "v": "~ insane ~",
+     "st": 3.92
+    },
+    {
+     "id": 4907462,
+     "v": "~ extra ~",
+     "st": 4.49
+    },
+    {
+     "id": 4592614,
+     "v": "~ dis fangz r 4 u only ~",
+     "st": 5.05
+    }
    ]
   },
   {
@@ -2488,7 +7683,50 @@
    "difs": 8,
    "estrelas": [
     1.32,
-    5.51
+    5.48
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3696433,
+     "v": "Past | Easy",
+     "st": 1.32
+    },
+    {
+     "id": 3878910,
+     "v": "Retrace our Journey | Normal",
+     "st": 1.92
+    },
+    {
+     "id": 3715315,
+     "v": "Present | Toko's Advanced",
+     "st": 2.49
+    },
+    {
+     "id": 3715313,
+     "v": "Take her Hand | Maxim's Hard",
+     "st": 3.26
+    },
+    {
+     "id": 3715311,
+     "v": "Future | Alleyne's Insane",
+     "st": 4.19
+    },
+    {
+     "id": 3715314,
+     "v": "Contemplate Finality | Maxus' Another",
+     "st": 4.57
+    },
+    {
+     "id": 3715312,
+     "v": "Beyond | CS' Extra",
+     "st": 4.95
+    },
+    {
+     "id": 3695815,
+     "v": "Transcend your Limit | Fatal End",
+     "st": 5.48
+    }
    ]
   },
   {
@@ -2500,6 +7738,29 @@
    "estrelas": [
     1.6,
     4.09
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3657449,
+     "v": "Easy",
+     "st": 1.6
+    },
+    {
+     "id": 3657452,
+     "v": "Normal",
+     "st": 2.37
+    },
+    {
+     "id": 3657451,
+     "v": "Hard",
+     "st": 3.11
+    },
+    {
+     "id": 3657450,
+     "v": "Jinsei",
+     "st": 4.09
+    }
    ]
   },
   {
@@ -2511,6 +7772,29 @@
    "estrelas": [
     2.27,
     4.6
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3606643,
+     "v": "Normal",
+     "st": 2.27
+    },
+    {
+     "id": 3606741,
+     "v": "Hard",
+     "st": 2.97
+    },
+    {
+     "id": 3749937,
+     "v": "Insane",
+     "st": 3.46
+    },
+    {
+     "id": 3604481,
+     "v": "CyberNoob",
+     "st": 4.6
+    }
    ]
   },
   {
@@ -2522,6 +7806,39 @@
    "estrelas": [
     1.82,
     5.37
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3530797,
+     "v": "Stage 1: Tutorial",
+     "st": 1.82
+    },
+    {
+     "id": 3531226,
+     "v": "Stage 2: Warm-Up",
+     "st": 2.61
+    },
+    {
+     "id": 3531224,
+     "v": "Stage 3: vs. Murumoo",
+     "st": 3.32
+    },
+    {
+     "id": 3531225,
+     "v": "Stage 4: vs. Mid Boss Aruel",
+     "st": 4.22
+    },
+    {
+     "id": 3531223,
+     "v": "Stage 5: vs. Gatekeeper Akasha",
+     "st": 4.68
+    },
+    {
+     "id": 3528053,
+     "v": "Boss Stage: NANAHIRA SHOWDOWN",
+     "st": 5.37
+    }
    ]
   },
   {
@@ -2531,8 +7848,26 @@
    "mapper": "DarkeBluu",
    "difs": 3,
    "estrelas": [
-    2.17,
+    2.16,
     3.88
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3494259,
+     "v": "Advanced",
+     "st": 2.16
+    },
+    {
+     "id": 3478771,
+     "v": "Hyper",
+     "st": 3.05
+    },
+    {
+     "id": 3413565,
+     "v": "Cosmodrome",
+     "st": 3.88
+    }
    ]
   },
   {
@@ -2544,6 +7879,14 @@
    "estrelas": [
     3.57,
     3.57
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3411314,
+     "v": "Terminal",
+     "st": 3.57
+    }
    ]
   },
   {
@@ -2555,6 +7898,29 @@
    "estrelas": [
     1.46,
     3.63
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3271444,
+     "v": "Easy",
+     "st": 1.46
+    },
+    {
+     "id": 3271460,
+     "v": "X_Devil's Normal",
+     "st": 2.16
+    },
+    {
+     "id": 3271459,
+     "v": "Mirsaaa's Hard",
+     "st": 2.9
+    },
+    {
+     "id": 3277900,
+     "v": "Immortal",
+     "st": 3.63
+    }
    ]
   },
   {
@@ -2566,6 +7932,34 @@
    "estrelas": [
     1.7,
     4.05
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3175825,
+     "v": "Pairo's Normal",
+     "st": 1.7
+    },
+    {
+     "id": 3242770,
+     "v": "Advanced",
+     "st": 2.25
+    },
+    {
+     "id": 3161135,
+     "v": "Yuno's Hard",
+     "st": 3.23
+    },
+    {
+     "id": 3683775,
+     "v": "GoldenJumper's Insane",
+     "st": 3.85
+    },
+    {
+     "id": 3146208,
+     "v": "Humanoid",
+     "st": 4.05
+    }
    ]
   },
   {
@@ -2575,8 +7969,16 @@
    "mapper": "Pairoxd",
    "difs": 1,
    "estrelas": [
-    3.66,
-    3.66
+    3.67,
+    3.67
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 4726956,
+     "v": "Resilience",
+     "st": 3.67
+    }
    ]
   },
   {
@@ -2588,6 +7990,19 @@
    "estrelas": [
     3.28,
     3.99
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2841869,
+     "v": "Yuno's Hyper",
+     "st": 3.28
+    },
+    {
+     "id": 3021302,
+     "v": "Kairos",
+     "st": 3.99
+    }
    ]
   },
   {
@@ -2599,6 +8014,29 @@
    "estrelas": [
     2.87,
     5.07
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2745427,
+     "v": "Niks' Hard",
+     "st": 2.87
+    },
+    {
+     "id": 2745426,
+     "v": "Hyper",
+     "st": 3.57
+    },
+    {
+     "id": 2745425,
+     "v": "Rhezie's Expert",
+     "st": 4.55
+    },
+    {
+     "id": 2744859,
+     "v": "Extra",
+     "st": 5.07
+    }
    ]
   },
   {
@@ -2610,6 +8048,19 @@
    "estrelas": [
     3.02,
     4.33
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2665661,
+     "v": "Desync's Hard",
+     "st": 3.02
+    },
+    {
+     "id": 2665660,
+     "v": "boom",
+     "st": 4.33
+    }
    ]
   },
   {
@@ -2621,6 +8072,24 @@
    "estrelas": [
     1.52,
     3.45
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2534083,
+     "v": "Normal",
+     "st": 1.52
+    },
+    {
+     "id": 2534082,
+     "v": "Hard",
+     "st": 2.67
+    },
+    {
+     "id": 2533314,
+     "v": "bird.wav",
+     "st": 3.45
+    }
    ]
   },
   {
@@ -2632,6 +8101,29 @@
    "estrelas": [
     1.7,
     4.37
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2529309,
+     "v": "EASY",
+     "st": 1.7
+    },
+    {
+     "id": 2529310,
+     "v": "NORMAL",
+     "st": 2.32
+    },
+    {
+     "id": 2525496,
+     "v": "HARD",
+     "st": 3.46
+    },
+    {
+     "id": 2525497,
+     "v": "ANTIPATHY",
+     "st": 4.37
+    }
    ]
   },
   {
@@ -2643,6 +8135,14 @@
    "estrelas": [
     3.77,
     3.77
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2418690,
+     "v": "Lost Yourself Within The World",
+     "st": 3.77
+    }
    ]
   },
   {
@@ -2654,6 +8154,29 @@
    "estrelas": [
     2.18,
     4.39
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2414122,
+     "v": "Normal",
+     "st": 2.18
+    },
+    {
+     "id": 2414026,
+     "v": "Hard",
+     "st": 2.9
+    },
+    {
+     "id": 2433459,
+     "v": "Insane",
+     "st": 3.59
+    },
+    {
+     "id": 2417214,
+     "v": "Krafty's Eternity",
+     "st": 4.39
+    }
    ]
   },
   {
@@ -2665,6 +8188,29 @@
    "estrelas": [
     1.35,
     4.45
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2385211,
+     "v": "LLENN's Easy",
+     "st": 1.35
+    },
+    {
+     "id": 2386275,
+     "v": "Tsukasa's Normal",
+     "st": 2.17
+    },
+    {
+     "id": 2384812,
+     "v": "Daeng's Hard",
+     "st": 3.27
+    },
+    {
+     "id": 2384814,
+     "v": "Insane",
+     "st": 4.45
+    }
    ]
   },
   {
@@ -2676,6 +8222,34 @@
    "estrelas": [
     1.59,
     4.78
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2410818,
+     "v": "Normal",
+     "st": 1.59
+    },
+    {
+     "id": 2410725,
+     "v": "Advanced",
+     "st": 2.34
+    },
+    {
+     "id": 2410558,
+     "v": "Hyper",
+     "st": 3.12
+    },
+    {
+     "id": 2410391,
+     "v": "Another",
+     "st": 4.15
+    },
+    {
+     "id": 2381505,
+     "v": "Black Another",
+     "st": 4.78
+    }
    ]
   },
   {
@@ -2686,7 +8260,30 @@
    "difs": 4,
    "estrelas": [
     1.54,
-    3.25
+    3.24
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2786121,
+     "v": "Easy",
+     "st": 1.54
+    },
+    {
+     "id": 2786122,
+     "v": "Normal",
+     "st": 2.1
+    },
+    {
+     "id": 2698511,
+     "v": "FAMoss' Hard",
+     "st": 2.36
+    },
+    {
+     "id": 2379968,
+     "v": "Stargazer",
+     "st": 3.24
+    }
    ]
   },
   {
@@ -2696,8 +8293,26 @@
    "mapper": "eon",
    "difs": 3,
    "estrelas": [
-    3.12,
+    3.11,
     5.06
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2305677,
+     "v": "Hard",
+     "st": 3.11
+    },
+    {
+     "id": 2309379,
+     "v": "Madoka's Insane",
+     "st": 4.03
+    },
+    {
+     "id": 2305400,
+     "v": "Magma",
+     "st": 5.06
+    }
    ]
   },
   {
@@ -2709,6 +8324,29 @@
    "estrelas": [
     2.12,
     4.91
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2356843,
+     "v": "Normal",
+     "st": 2.12
+    },
+    {
+     "id": 2275693,
+     "v": "Hard",
+     "st": 3.16
+    },
+    {
+     "id": 2275694,
+     "v": "Lacrima's Insane",
+     "st": 4.03
+    },
+    {
+     "id": 2278050,
+     "v": "Lacrima's The End",
+     "st": 4.91
+    }
    ]
   },
   {
@@ -2720,6 +8358,29 @@
    "estrelas": [
     1.93,
     4.39
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2129229,
+     "v": "Normal",
+     "st": 1.93
+    },
+    {
+     "id": 2129227,
+     "v": "Sya's Hard",
+     "st": 2.81
+    },
+    {
+     "id": 2129228,
+     "v": "Insane",
+     "st": 3.57
+    },
+    {
+     "id": 2129226,
+     "v": "Eternity",
+     "st": 4.39
+    }
    ]
   },
   {
@@ -2731,6 +8392,34 @@
    "estrelas": [
     1.48,
     5
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1906429,
+     "v": "BASIC",
+     "st": 1.48
+    },
+    {
+     "id": 1906430,
+     "v": "NOVICE",
+     "st": 2.34
+    },
+    {
+     "id": 1906438,
+     "v": "ExNeko's ADVANCED",
+     "st": 3.44
+    },
+    {
+     "id": 1906431,
+     "v": "Wonki's EXHAUST",
+     "st": 4.19
+    },
+    {
+     "id": 1905636,
+     "v": "GRAVITY",
+     "st": 5
+    }
    ]
   },
   {
@@ -2742,6 +8431,29 @@
    "estrelas": [
     1.5,
     4.47
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1608660,
+     "v": "Beginner",
+     "st": 1.5
+    },
+    {
+     "id": 1608659,
+     "v": "CS' Normal",
+     "st": 2.14
+    },
+    {
+     "id": 1608658,
+     "v": "CS' Hyper",
+     "st": 3.26
+    },
+    {
+     "id": 1608657,
+     "v": "CS' Another",
+     "st": 4.47
+    }
    ]
   },
   {
@@ -2753,6 +8465,24 @@
    "estrelas": [
     1.56,
     3.45
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1529232,
+     "v": "normal",
+     "st": 1.56
+    },
+    {
+     "id": 1527940,
+     "v": "hyper",
+     "st": 2.45
+    },
+    {
+     "id": 1527737,
+     "v": "break out",
+     "st": 3.45
+    }
    ]
   },
   {
@@ -2764,6 +8494,29 @@
    "estrelas": [
     1.41,
     3.6
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1469008,
+     "v": "Fadill's EZ",
+     "st": 1.41
+    },
+    {
+     "id": 1469010,
+     "v": "NM",
+     "st": 1.93
+    },
+    {
+     "id": 1469011,
+     "v": "Umo's HD",
+     "st": 2.94
+    },
+    {
+     "id": 1469009,
+     "v": "MX",
+     "st": 3.6
+    }
    ]
   },
   {
@@ -2775,6 +8528,29 @@
    "estrelas": [
     1.56,
     4.65
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1490808,
+     "v": "Moskas' Easy",
+     "st": 1.56
+    },
+    {
+     "id": 1476082,
+     "v": "Normal",
+     "st": 2.35
+    },
+    {
+     "id": 1473379,
+     "v": "Hard",
+     "st": 3.44
+    },
+    {
+     "id": 1466198,
+     "v": "Insane",
+     "st": 4.65
+    }
    ]
   },
   {
@@ -2785,7 +8561,30 @@
    "difs": 4,
    "estrelas": [
     0.83,
-    2.73
+    2.72
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1439799,
+     "v": "Einfach",
+     "st": 0.83
+    },
+    {
+     "id": 1439801,
+     "v": "Normal",
+     "st": 1.4
+    },
+    {
+     "id": 1439800,
+     "v": "Schwer",
+     "st": 2.04
+    },
+    {
+     "id": 1439847,
+     "v": "Irrsinnig",
+     "st": 2.72
+    }
    ]
   },
   {
@@ -2795,8 +8594,36 @@
    "mapper": "Shoegazer",
    "difs": 5,
    "estrelas": [
-    1.73,
+    1.72,
     3.9
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1409896,
+     "v": "Normal",
+     "st": 1.72
+    },
+    {
+     "id": 1414006,
+     "v": "Advanced",
+     "st": 2.28
+    },
+    {
+     "id": 1414005,
+     "v": "Hard",
+     "st": 2.63
+    },
+    {
+     "id": 1411677,
+     "v": "Insane",
+     "st": 3.4
+    },
+    {
+     "id": 1411678,
+     "v": "Observer",
+     "st": 3.9
+    }
    ]
   },
   {
@@ -2808,6 +8635,29 @@
    "estrelas": [
     3.18,
     5.34
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 3781286,
+     "v": "Hyper",
+     "st": 3.18
+    },
+    {
+     "id": 3781287,
+     "v": "Insane",
+     "st": 3.79
+    },
+    {
+     "id": 3781285,
+     "v": "Extra",
+     "st": 4.25
+    },
+    {
+     "id": 1393350,
+     "v": "Abyss",
+     "st": 5.34
+    }
    ]
   },
   {
@@ -2818,7 +8668,30 @@
    "difs": 4,
    "estrelas": [
     1.54,
-    4.26
+    4.25
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1313119,
+     "v": "EZ",
+     "st": 1.54
+    },
+    {
+     "id": 1313122,
+     "v": "NM",
+     "st": 2.2
+    },
+    {
+     "id": 1313120,
+     "v": "HD",
+     "st": 3.52
+    },
+    {
+     "id": 1313121,
+     "v": "MX",
+     "st": 4.25
+    }
    ]
   },
   {
@@ -2830,6 +8703,39 @@
    "estrelas": [
     1.45,
     5.31
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1272429,
+     "v": "Easy",
+     "st": 1.45
+    },
+    {
+     "id": 1271991,
+     "v": "Normal",
+     "st": 2.1
+    },
+    {
+     "id": 1271990,
+     "v": "Comet's Hard",
+     "st": 3.29
+    },
+    {
+     "id": 1264210,
+     "v": "Insane",
+     "st": 4.17
+    },
+    {
+     "id": 1297386,
+     "v": "Extra",
+     "st": 4.64
+    },
+    {
+     "id": 1263478,
+     "v": "Grimmpossible",
+     "st": 5.31
+    }
    ]
   },
   {
@@ -2841,6 +8747,19 @@
    "estrelas": [
     2.89,
     4.02
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1328939,
+     "v": "Tofu's HD",
+     "st": 2.89
+    },
+    {
+     "id": 1596135,
+     "v": "Tofu's MX",
+     "st": 4.02
+    }
    ]
   },
   {
@@ -2852,6 +8771,39 @@
    "estrelas": [
     1.49,
     5.33
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1241954,
+     "v": "9.8 m/s",
+     "st": 1.49
+    },
+    {
+     "id": 1265674,
+     "v": "340.29 m/s",
+     "st": 2.08
+    },
+    {
+     "id": 1265675,
+     "v": "463.89 m/s",
+     "st": 2.93
+    },
+    {
+     "id": 1218547,
+     "v": "1.023 km/s",
+     "st": 3.76
+    },
+    {
+     "id": 1263100,
+     "v": "7.667 km/s",
+     "st": 4.62
+    },
+    {
+     "id": 1217803,
+     "v": "11.186 km/s",
+     "st": 5.33
+    }
    ]
   },
   {
@@ -2863,6 +8815,19 @@
    "estrelas": [
     3.29,
     4.27
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1485850,
+     "v": "HD",
+     "st": 3.29
+    },
+    {
+     "id": 1216040,
+     "v": "MX",
+     "st": 4.27
+    }
    ]
   },
   {
@@ -2874,6 +8839,29 @@
    "estrelas": [
     1.93,
     5.22
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1174926,
+     "v": "Normal",
+     "st": 1.93
+    },
+    {
+     "id": 1175035,
+     "v": "Hard",
+     "st": 3.18
+    },
+    {
+     "id": 1175036,
+     "v": "Insane",
+     "st": 4.53
+    },
+    {
+     "id": 1174927,
+     "v": "Trigger",
+     "st": 5.22
+    }
    ]
   },
   {
@@ -2885,6 +8873,34 @@
    "estrelas": [
     2.52,
     5.34
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 2156036,
+     "v": "Alleyne's Normal",
+     "st": 2.52
+    },
+    {
+     "id": 3821681,
+     "v": "8230's Hard",
+     "st": 3.01
+    },
+    {
+     "id": 2154067,
+     "v": "MEIDAN's Hyper",
+     "st": 3.68
+    },
+    {
+     "id": 2154014,
+     "v": "DawnX's Insane",
+     "st": 4.48
+    },
+    {
+     "id": 2154013,
+     "v": "Alleyne's Monster",
+     "st": 5.34
+    }
    ]
   },
   {
@@ -2896,6 +8912,29 @@
    "estrelas": [
     1.48,
     3.87
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1087187,
+     "v": "EZ",
+     "st": 1.48
+    },
+    {
+     "id": 1089442,
+     "v": "NM",
+     "st": 2.11
+    },
+    {
+     "id": 1087189,
+     "v": "HD",
+     "st": 3.24
+    },
+    {
+     "id": 1087188,
+     "v": "MX",
+     "st": 3.87
+    }
    ]
   },
   {
@@ -2907,6 +8946,19 @@
    "estrelas": [
     3.4,
     4.72
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1215685,
+     "v": "puxtu's HD",
+     "st": 3.4
+    },
+    {
+     "id": 1215686,
+     "v": "puxtu's MX",
+     "st": 4.72
+    }
    ]
   },
   {
@@ -2918,6 +8970,29 @@
    "estrelas": [
     1.47,
     3.92
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 1016101,
+     "v": "EZ",
+     "st": 1.47
+    },
+    {
+     "id": 1016104,
+     "v": "NM",
+     "st": 2.19
+    },
+    {
+     "id": 1016102,
+     "v": "HD",
+     "st": 3.05
+    },
+    {
+     "id": 1016103,
+     "v": "MX",
+     "st": 3.92
+    }
    ]
   },
   {
@@ -2929,6 +9004,34 @@
    "estrelas": [
     1.45,
     5.42
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 947780,
+     "v": "Penny [EZ]",
+     "st": 1.45
+    },
+    {
+     "id": 947781,
+     "v": "Nickel [NM]",
+     "st": 2.14
+    },
+    {
+     "id": 947779,
+     "v": "Dime [HD]",
+     "st": 3.2
+    },
+    {
+     "id": 947778,
+     "v": "Quarter [MX]",
+     "st": 4.34
+    },
+    {
+     "id": 1009933,
+     "v": "Shana's Dollar [SC]",
+     "st": 5.42
+    }
    ]
   },
   {
@@ -2938,8 +9041,21 @@
    "mapper": "pishifat",
    "difs": 2,
    "estrelas": [
-    3.1,
+    3.09,
     3.97
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 888022,
+     "v": "puxtu's HD",
+     "st": 3.09
+    },
+    {
+     "id": 888023,
+     "v": "puxtu's MX",
+     "st": 3.97
+    }
    ]
   },
   {
@@ -2951,6 +9067,24 @@
    "estrelas": [
     1.58,
     3.3
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 866196,
+     "v": "Normal",
+     "st": 1.58
+    },
+    {
+     "id": 866195,
+     "v": "Hard",
+     "st": 2.35
+    },
+    {
+     "id": 866194,
+     "v": "Emptiness",
+     "st": 3.3
+    }
    ]
   },
   {
@@ -2962,6 +9096,24 @@
    "estrelas": [
     1.96,
     4.39
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 841924,
+     "v": "Normal",
+     "st": 1.96
+    },
+    {
+     "id": 841923,
+     "v": "1's Hyper",
+     "st": 3.01
+    },
+    {
+     "id": 841922,
+     "v": "Another",
+     "st": 4.39
+    }
    ]
   },
   {
@@ -2973,6 +9125,39 @@
    "estrelas": [
     1.45,
     4.54
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 837833,
+     "v": "Easy",
+     "st": 1.45
+    },
+    {
+     "id": 834372,
+     "v": "Normal",
+     "st": 2.1
+    },
+    {
+     "id": 834371,
+     "v": "Hard",
+     "st": 2.79
+    },
+    {
+     "id": 860097,
+     "v": "Rizka's Hyper",
+     "st": 3.08
+    },
+    {
+     "id": 862667,
+     "v": "1's Another",
+     "st": 4.19
+    },
+    {
+     "id": 834370,
+     "v": "Daybreak",
+     "st": 4.54
+    }
    ]
   },
   {
@@ -2984,6 +9169,29 @@
    "estrelas": [
     1.49,
     4.1
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 822560,
+     "v": "EZ",
+     "st": 1.49
+    },
+    {
+     "id": 822561,
+     "v": "NM",
+     "st": 2.25
+    },
+    {
+     "id": 808922,
+     "v": "HD",
+     "st": 3.1
+    },
+    {
+     "id": 807081,
+     "v": "MX",
+     "st": 4.1
+    }
    ]
   },
   {
@@ -2994,7 +9202,35 @@
    "difs": 5,
    "estrelas": [
     1.42,
-    5.36
+    5.35
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 805282,
+     "v": "Tidek's Easy",
+     "st": 1.42
+    },
+    {
+     "id": 799922,
+     "v": "Normal",
+     "st": 2.04
+    },
+    {
+     "id": 791833,
+     "v": "Hard",
+     "st": 3.08
+    },
+    {
+     "id": 790529,
+     "v": "Insane",
+     "st": 4.48
+    },
+    {
+     "id": 785580,
+     "v": "Isolation",
+     "st": 5.35
+    }
    ]
   },
   {
@@ -3006,6 +9242,19 @@
    "estrelas": [
     2.09,
     3.3
+   ],
+   "status": "ranked",
+   "d": [
+    {
+     "id": 671990,
+     "v": "Harby's NM",
+     "st": 2.09
+    },
+    {
+     "id": 671989,
+     "v": "Harby's HD",
+     "st": 3.3
+    }
    ]
   }
  ]

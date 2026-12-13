@@ -61,7 +61,7 @@ export default async function baixar(el) {
     <section class="painel" aria-labelledby="tAviso">
       <div class="painel-cab"><h2 id="tAviso">${t("Se o Windows avisar")}</h2></div>
       <div class="painel-corpo aviso-windows">
-        <p>${th("O Fube ainda não tem assinatura digital, então na primeira vez o Windows pode mostrar <b>“O Windows protegeu o computador”</b>. Isso é o filtro SmartScreen, que avisa sobre qualquer programa novo, não uma acusação de vírus. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.")}</p>
+        <p>${th("O Fube ainda não tem assinatura digital, então na primeira vez o Windows pode mostrar <b>“O Windows protegeu o computador”</b>. Esse aviso vem do filtro SmartScreen, que aparece para qualquer programa novo, e não quer dizer que o Windows achou um vírus. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.")}</p>
         <p>${t("O .zip traz o jogo como o Unity gera, sem instalador e sem nada empacotado. Cada versão passa pelo antivírus do Windows antes de ser publicada.")}</p>
         <p class="fraco">${th("Para conferir se o arquivo chegou inteiro, rode no PowerShell, na pasta do download: {0}. O resultado tem que ser igual ao SHA-256 acima.", html`<code>Get-FileHash .\\${arquivo}</code>`)}</p>
       </div>
@@ -92,7 +92,7 @@ export default async function baixar(el) {
           ${packMB ? html`<div><b>≈ ${n1(packMB / 1024)} GB</b><span>${t("para baixar")}</span></div>` : ""}
         </div>
         <p>${t("Mapas 4K da comunidade, escolhidos para começar, do primeiro mapa fácil aos de dedo rápido. Na primeira vez que você abre o Fube, ele pergunta se quer baixar o pack. Os mapas vêm do mirror, um set por vez, e o que já estiver na sua biblioteca é pulado.")}</p>
-        <p class="fraco">${t("Música e arte de cada mapa são dos seus artistas e mapeadores. O Fube não hospeda os arquivos: o jogo baixa cada set pelo número dele.")}</p>
+        <p class="fraco">${t("Música e arte de cada mapa são dos seus artistas e mapeadores. O Fube não hospeda os arquivos. O jogo baixa cada set pelo número dele.")}</p>
       </div>
     </section>
     <div class="aviso aviso-mint">${icone("info")}<span><b>${t("Já tem mapas 4K?")}</b> ${t("Arraste um pacote .osz ou .fubox para a janela do Fube e ele entra na biblioteca. Um .osu ou .fubo abre no editor.")}</span></div>

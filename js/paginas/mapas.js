@@ -36,7 +36,7 @@ export default async function mapas(el, { busca }) {
   }
 
   el.innerHTML = String(html`
-  ${cabecalho({ titulo: t("Mapas"), sub: th("Os mapas do <b>pack inicial</b>: mapas 4K da comunidade, escolhidos para começar. Cada dificuldade tem estrelas, cor de nível e FP. No jogo, busque o nome em <b>Mapas</b> e aperte Enter."), set: capa })}
+  ${cabecalho({ titulo: t("Mapas"), sub: th("Estes são os mapas do <b>pack inicial</b>, mapas 4K da comunidade escolhidos para começar. Cada dificuldade tem estrelas, cor de nível e FP. No jogo, busque o nome em <b>Mapas</b> e aperte Enter."), set: capa })}
   <div class="wrap pag">
     <div class="painel filtro-painel">
       <label class="busca-grande">
