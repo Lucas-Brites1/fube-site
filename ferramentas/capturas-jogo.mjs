@@ -32,7 +32,7 @@ const TABELA = {
   "06d-partida": { d: [480, 360, 720, 405], q: 350 },
   "06g-frenesi": {},
   "06k-frenesi-pontos": { d: [517, 33, 800, 450] },
-  "08-resultados": { d: [800, 40, 720, 405], q: 700 },
+  "08-resultados": { d: [538, 170, 800, 450], q: 532 }, // tela de resultados da FB1.2: título, rank, pontos e acertos
   "c14-muitas-playlists": { d: [64, 108, 800, 450] },
   "x1-2-06-partida": { d: [32, 96, 800, 450], q: 350 },
 };
