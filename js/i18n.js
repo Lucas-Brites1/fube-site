@@ -4,7 +4,7 @@
 //   t("Baixar mapas")                            texto fixo
 //   t("{0} de {1}", n0(a), n0(b))                com valores: {0}, {1}… (número cru sai formatado na língua)
 //   tp(n, "{0} mapa|{0} mapas")                  plural: pt/en/es um|vários; ru um|poucos|muitos; zh uma forma só
-//   t("julgamento::Bom")                         mesmo texto com sentidos diferentes (em pt-BR aparece só "Bom")
+//   t("conta::Sair")                             mesmo texto com sentidos diferentes (em pt-BR aparece só "Sair")
 //   th("Aperte {0} para jogar", tecla("Enter"))  texto com HTML (<b>, <strong>…) e peças html`` (fica em base.js)
 //   k("Início")                                  só marca a chave numa lista fixa; traduza ao mostrar, com t()
 //

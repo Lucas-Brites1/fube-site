@@ -134,14 +134,14 @@ export const COR = {
 /** Paleta dos cubos da pista (Theme.CubePalette). */
 export const PALETA = ["#3BE59A", "#4A8DFF", "#FF5FA2", "#FFB547", "#9B7BFF", "#38D6F0", "#FF7A59", "#B8F04A", "#E6EAF2", "#FF4D5E"];
 
-/** Os julgamentos, com os nomes e as cores do jogo (o nome sai na língua escolhida; .toUpperCase() dá o do HUD). */
+/** Os julgamentos, com os nomes e as cores do jogo. Os nomes ficam em inglês em todas as línguas, como no jogo. */
 export const JULG = [
-  { get nome() { return t("julgamento::Perfeito"); }, cor: "#F3F0FF" },
-  { get nome() { return t("julgamento::Ótimo"); }, cor: "#FFD84A" },
-  { get nome() { return t("julgamento::Bom"); }, cor: "#6BE38A" },
-  { get nome() { return t("julgamento::OK"); }, cor: "#4FB3FF" },
-  { get nome() { return t("julgamento::Ruim"); }, cor: "#B98CFF" },
-  { get nome() { return t("julgamento::Errou"); }, cor: "#FF5A64" },
+  { nome: "FLAWLESS", cor: "#F3F0FF" },
+  { nome: "PERFECT", cor: "#FFD84A" },
+  { nome: "GREAT", cor: "#6BE38A" },
+  { nome: "GOOD", cor: "#4FB3FF" },
+  { nome: "OKAY", cor: "#B98CFF" },
+  { nome: "MISS", cor: "#FF5A64" },
 ];
 
 const STOPS = ["#3BE59A", "#38D6F0", "#4A8DFF", "#9B7BFF", "#FF5FA2", "#FF7A59", "#FF4D5E"].map(rgb);
@@ -212,7 +212,7 @@ export const PONTOS_JULG = [1000, 980, 660, 330, 160, 0];
 export const multCombo = (combo) => 1 + Math.min(Math.max(0, combo), 1000) / 100;
 /**
  * Frenesi: enchendo (antes de soltar), quanto cada julgamento põe no cubo; aceso, quanto muda por nota. Encher do zero
- * pede 30 PERFEITOS; depois de apagar o cubo trinca e enche na metade da velocidade. Aceso, cada nota vale ×2.
+ * pede 30 FLAWLESS; depois de apagar o cubo trinca e enche na metade da velocidade. Aceso, cada nota vale ×2.
  */
 export const FRENESI = {
   enchendo: [0.034, 0.024, 0.01, 0, -0.12, -0.3],
@@ -224,7 +224,7 @@ export const FRENESI = {
   foraDaConta: 40,
 };
 
-/** O máximo de pontos num mapa com tantos julgamentos (notas + fins de seguradas): tudo PERFEITO e o frenesi assim que dá. */
+/** O máximo de pontos num mapa com tantos julgamentos (notas + fins de seguradas): tudo FLAWLESS e o frenesi assim que dá. */
 export function pontosMax(total) {
   let s = 0;
   for (let k = 0; k < total; k++) s += Math.round(PONTOS_JULG[0] * multCombo(k) * (k >= FRENESI.encher ? FRENESI.bonus : 1));
@@ -253,7 +253,7 @@ function janela(od, a0, a5, a10) {
 }
 const SPREAD = [1, 0.8, 0.6, 0.45, 0.3, 0.2];
 
-/** Janelas do Fube (HitWindows.For): as da OD, alargadas nos mapas fáceis (até 1,5★ o Perfeito vale ±50 ms). */
+/** Janelas do Fube (HitWindows.For): as da OD, alargadas nos mapas fáceis (até 1,5★ o FLAWLESS vale ±50 ms). */
 export function janelas(od, st) {
   od = Math.max(0, Math.min(10, od));
   const base = [

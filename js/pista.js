@@ -142,7 +142,7 @@ export class Pista {
     while (this.gerado * beat < ate + 2000) {
       const b0 = Math.max(this.gerado, 2);
       const tipo = r();
-      // erro de tempo do autoplay: sorteado uma vez por nota, quase sempre dentro do Perfeito
+      // erro de tempo do autoplay: sorteado uma vez por nota, quase sempre dentro do FLAWLESS
       const erro = () => (r() - 0.5) * 2 * (r() < 0.82 ? 11 : 30);
       const add = (lane, b, fim = null) => this.notas.push({ lane, t: b * beat, fim: fim != null ? fim * beat : null, erro: erro() });
       if (tipo < 0.28) {

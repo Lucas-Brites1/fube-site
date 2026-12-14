@@ -15,10 +15,10 @@ export const CONFIG = {
   // o botão liga sozinho, com o tamanho e o SHA-256 que o GitHub informa. url preenchida passa por cima disso.
   download: {
     repo: "Lucas-Brites1/fube-site",
-    tag: "FB1.1",
-    arquivo: "Fube-FB1.1-Windows.zip",
+    tag: "FB1.2",
+    arquivo: "Fube-FB1.2-Windows.zip",
     // texto em pt-BR, traduzido na página (k marca a chave): ao trocar, ponha a tradução nova em js/lang/
-    versao: k("FB1.1 · Fube Beta 1.1"),
+    versao: k("FB1.2 · Fube Beta 1.2"),
     url: "",
   },
 

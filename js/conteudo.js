@@ -11,8 +11,8 @@ export const NOTICIAS = [
     titulo: k("Mudanças na pontuação, no frenesi e no FP"),
     resumo: k("Desde 12 de dezembro, os pontos não têm mais limite, o frenesi aceso dobra os pontos de cada nota e o FP passou a contar o tempo com o frenesi aceso."),
     corpo: [
-      k("Desde 12 de dezembro, a pontuação de uma partida não para mais em 1.000.000. Cada nota soma o valor do julgamento × o multiplicador do combo × 2, se o frenesi estiver aceso. Os valores são **PERFEITO 1000**, ÓTIMO 980, BOM 660, OK 330, RUIM 160 e ERRO 0. O combo é o número de julgamentos seguidos sem ERRO, e o multiplicador é **1 + combo ÷ 100**, até ×11 no combo 1000. Por isso, mapas com mais notas e combos mais longos dão mais pontos."),
-      k("O frenesi é um bônus que fica no cubinho embaixo da barra de vida. O cubinho enche com acertos e, quando está cheio, você acende o frenesi com o Espaço. Antes, ele ficava aceso por 8 segundos. Agora fica aceso enquanto você continuar acertando: cada PERFEITO soma 0,6% ao cubinho e cada ÓTIMO soma 0,2%, enquanto BOM tira 4%, OK tira 10%, RUIM tira 25% e ERRO tira 50%. Na prática, com **98,5% de precisão ou mais e sem ERRO**, a primeira ativação dura até o fim do mapa."),
+      k("Desde 12 de dezembro, a pontuação de uma partida não para mais em 1.000.000. Cada nota soma o valor do julgamento × o multiplicador do combo × 2, se o frenesi estiver aceso. Os valores são **FLAWLESS 1000**, PERFECT 980, GREAT 660, GOOD 330, OKAY 160 e MISS 0. O combo é o número de julgamentos seguidos sem MISS, e o multiplicador é **1 + combo ÷ 100**, até ×11 no combo 1000. Por isso, mapas com mais notas e combos mais longos dão mais pontos."),
+      k("O frenesi é um bônus que fica no cubinho embaixo da barra de vida. O cubinho enche com acertos e, quando está cheio, você acende o frenesi com o Espaço. Antes, ele ficava aceso por 8 segundos. Agora fica aceso enquanto você continuar acertando: cada FLAWLESS soma 0,6% ao cubinho e cada PERFECT soma 0,2%, enquanto GREAT tira 4%, GOOD tira 10%, OKAY tira 25% e MISS tira 50%. Na prática, com **98,5% de precisão ou mais e sem MISS**, a primeira ativação dura até o fim do mapa."),
       k("Se o frenesi apagar, o cubinho fica trincado e volta a encher do zero, na metade da velocidade, até você acender de novo. Enquanto ele está aceso, as notas e as seguradas soltam chamas da cor da coluna."),
       k("FP (Fube Points) é o número que define a sua posição no ranking. Cada recorde vale uma quantidade de FP que depende das estrelas do mapa, da precisão e de quanto do mapa você jogou com o frenesi aceso: **26,6 × estrelas^2,1 × ((precisão − 75%) ÷ 25%)^2,2 × (1 + 0,3 × frenesi)**. Com a mudança, os valores de FP aumentaram. Num mapa de 3,5★, 98% com o frenesi aceso o mapa todo dá cerca de **400 FP**, e 100% dá 480. Sem o frenesi, os mesmos 98% dão cerca de 307."),
       k("O frenesi não vale igual no mapa todo. Cada nota tocada com ele aceso pesa conforme quantas notas há nos 2 segundos em volta dela, então manter o frenesi aceso nas partes com mais notas aumenta mais o FP."),
@@ -78,10 +78,10 @@ export const NOTICIAS = [
     tag: k("Jogabilidade"),
     cor: "#FFC94A",
     titulo: k("Janelas de acerto maiores nos mapas fáceis"),
-    resumo: k("Nos mapas de até 1,5★, o PERFEITO vale ±50 ms, qualquer que seja a OD. O aumento diminui até sumir nos mapas de 4★, e os recordes continuam comparáveis."),
+    resumo: k("Nos mapas de até 1,5★, o FLAWLESS vale ±50 ms, qualquer que seja a OD. O aumento diminui até sumir nos mapas de 4★, e os recordes continuam comparáveis."),
     corpo: [
-      k("Cada julgamento tem uma janela, a margem de erro em milissegundos, e o tamanho das janelas vem da OD do mapa. Agora, nos mapas fáceis, as janelas ficam maiores: até **1,5★ o PERFEITO vale ±50 ms**. O aumento diminui em linha reta até sumir em **4★**. Num mapa de OD 8, por exemplo, o PERFEITO vale ±43 ms em 2★ e ±30 ms em 3★."),
-      k("As outras janelas aumentam menos: a do ÓTIMO cresce 80% do que a do PERFEITO cresceu, a do BOM 60%, e assim por diante. Assim, o aumento vai mais para os acertos precisos, e as janelas maiores não pegam um toque que era para a nota seguinte."),
+      k("Cada julgamento tem uma janela, a margem de erro em milissegundos, e o tamanho das janelas vem da OD do mapa. Agora, nos mapas fáceis, as janelas ficam maiores: até **1,5★ o FLAWLESS vale ±50 ms**. O aumento diminui em linha reta até sumir em **4★**. Num mapa de OD 8, por exemplo, o FLAWLESS vale ±43 ms em 2★ e ±30 ms em 3★."),
+      k("As outras janelas aumentam menos: a do PERFECT cresce 80% do que a do FLAWLESS cresceu, a do GREAT 60%, e assim por diante. Assim, o aumento vai mais para os acertos precisos, e as janelas maiores não pegam um toque que era para a nota seguinte."),
       k("O tamanho das janelas depende só do mapa. Todos os jogadores têm as mesmas janelas num mesmo mapa, então os recordes continuam comparáveis."),
     ],
   },
@@ -102,6 +102,15 @@ export const NOTICIAS = [
 
 export const CHANGELOG = [
   {
+    data: "2026-12-14", build: k("Barra, julgamentos e tela"), itens: [
+      ["melhorou", k("Julgamentos com nomes novos, em inglês nas 5 línguas: FLAWLESS, PERFECT, GREAT, GOOD, OKAY e MISS. Antes eram PERFEITO, ÓTIMO, BOM, OK, RUIM e ERROU. Janelas, pontos e precisão não mudaram.")],
+      ["melhorou", k("O julgamento aparece grande na pista, escrito em cubinhos na cor do julgamento, e troca a cada toque.")],
+      ["novo", k("Ajustes → Jogo: altura, tamanho e opacidade do julgamento; frenesi nas notas, nas laterais da pista e nos cubos de acerto, cada um com a sua chave, e a intensidade dele; aviso de frenesi pronto, uma linha fina na base da pista.")],
+      ["novo", k("Ajustes → Tela: modo da janela (tela cheia sem bordas, tela cheia exclusiva ou janela), resolução, taxa de atualização (só na exclusiva) e monitor. Eles só mudam em Aplicar a tela, e a tela volta como estava se você não confirmar em 15 segundos. Também tem VSync, limite de FPS (360 por padrão) e Mostrar FPS.")],
+      ["melhorou", k("Seleção de músicas: barra de baixo nova, com um botão grande para cada atalho (voltar, mods, aleatória, ordem, favoritar, guardar em, filtro, playlists e autoplay). A tecla de cada um aparece ao passar o mouse. No canto direito fica o cubo JOGAR, que abre a partida como o Enter.")],
+    ],
+  },
+  {
     data: "2026-12-13", build: k("Online e mods"), itens: [
       ["novo", k("Online: lista de jogadores online (F10), conversa cifrada de ponta a ponta, Fubot, assistir partidas ao vivo, amigos e bloqueios.")],
       ["novo", k("Ranking global com os 100 jogadores com mais FP, na opção Ranking do menu e aqui no site. Entram os recordes feitos com a conta.")],
@@ -115,8 +124,8 @@ export const CHANGELOG = [
   },
   {
     data: "2026-12-12", build: k("Pontuação"), itens: [
-      ["novo", k("Os pontos não têm mais limite: cada PERFEITO vale 1000 × o multiplicador do combo (até ×11) × 2 com o frenesi aceso.")],
-      ["novo", k("O frenesi aceso dura enquanto você continuar acertando, em vez de 8 segundos. Com 98,5% e sem ERRO, a primeira ativação dura até o fim do mapa.")],
+      ["novo", k("Os pontos não têm mais limite: cada FLAWLESS vale 1000 × o multiplicador do combo (até ×11) × 2 com o frenesi aceso.")],
+      ["novo", k("O frenesi aceso dura enquanto você continuar acertando, em vez de 8 segundos. Com 98,5% e sem MISS, a primeira ativação dura até o fim do mapa.")],
       ["melhorou", k("FP maior e com frenesi: num mapa de 3,5★, 98% com o frenesi aceso o mapa todo dá cerca de 400 FP, e 100% dá 480. O frenesi aumenta o FP em até 30%.")],
       ["melhorou", k("Resultados mostram quanto do mapa teve o frenesi aceso e onde, na linha do tempo.")],
       ["melhorou", k("Recordes antigos ficam guardados como pontuação antiga.")],
@@ -161,8 +170,8 @@ export const CHANGELOG = [
   {
     data: "2026-12-12", build: k("Métricas"), itens: [
       ["novo", k("Estrelas calculadas pelo Fube para mapas importados (erro médio de 0,002★ nos testes).")],
-      ["novo", k("Cartão do mapa embaixo do dado da biblioteca, com estrelas, BPM, duração, notas, OD, HP e janela do PERFEITO.")],
-      ["melhorou", k("Janelas de acerto maiores nos mapas fáceis: até 1,5★, o PERFEITO vale ±50 ms.")],
+      ["novo", k("Cartão do mapa embaixo do dado da biblioteca, com estrelas, BPM, duração, notas, OD, HP e janela do FLAWLESS.")],
+      ["melhorou", k("Janelas de acerto maiores nos mapas fáceis: até 1,5★, o FLAWLESS vale ±50 ms.")],
       ["melhorou", k("Notas seguradas com visual novo: um tubo da cor da coluna, com uma moldura branca no fim que marca a hora de soltar.")],
       ["corrigido", k("Mapas com + no nome tocam o áudio de novo.")],
     ],

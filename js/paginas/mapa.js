@@ -156,7 +156,7 @@ export default async function mapa(el, { args, busca, ir }) {
     const jan = janelas(dif.od, dif.st);
     const maxJ = jan.ms[5];
     $("#janelas").innerHTML = String(html`<div class="janelas">${JULG.map((j, i) => html`<div class="janela" style="--c:${j.cor}"><span style="color:${j.cor}">${j.nome}</span><span class="bar"><i style="width:${(jan.ms[i] / maxJ) * 100}%"></i></span><b class="num">${t("±{0} ms", n0(Math.floor(jan.ms[i])))}</b></div>`)}</div>
-      <p class="fraco" style="font-size:14px">${jan.ease >= 0.5 ? html`<span class="mint">${t("Janelas maiores:")}</span> ${t("este mapa é fácil, então as janelas ficam maiores, principalmente a do PERFEITO.")}` : t("Quanto maior a OD, menores as janelas.")}</p>`);
+      <p class="fraco" style="font-size:14px">${jan.ease >= 0.5 ? html`<span class="mint">${t("Janelas maiores:")}</span> ${t("este mapa é fácil, então as janelas ficam maiores, principalmente a do FLAWLESS.")}` : t("Quanto maior a OD, menores as janelas.")}</p>`);
 
     // pontos máximos: cada segurada julga o começo e o fim, então são n + h julgamentos (Chart.JudgementCount)
     $("#info").innerHTML = String(html`<div class="linhas-info">
