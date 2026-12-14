@@ -1,10 +1,24 @@
-import { html, raw, th, icone, n0, n1, n2, pct, pctx, corNivel, duracao, chipStatus, chipNota, avatar, janelas, JULG, params, ha, glifoCubo, estiloArte, cuboMini, fpDe, pontosMax } from "../base.js";
+import { html, raw, th, icone, n0, n1, n2, pct, pctx, corNivel, duracao, chipStatus, chipNota, avatar, janelas, JULG, params, ha, glifoCubo, estiloArte, cuboMini, fpDe, pontosMax, registrarArte } from "../base.js";
+import { lerOsu } from "../osu.js";
 import * as api from "../api.js";
 import { linkNoJogo, textoMods } from "../pecas.js";
 import { t, tp } from "../i18n.js";
 
-export default async function mapa(el, { args, busca }) {
-  const set = api.mapa(args[0]);
+export default async function mapa(el, { args, busca, ir }) {
+  // os mapas do pack estão no site; os outros vêm do catálogo do mirror (catboy.best), na hora
+  let set = api.mapa(args[0]);
+  if (!set) {
+    try {
+      set = await api.setCatalogo(args[0]);
+    } catch (e) {
+      if (!(e instanceof api.ForaDoAr)) throw e;
+      document.title = t("Catálogo do mirror fora do ar");
+      el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${t("A busca no catálogo do mirror está fora do ar")}</h1><p>${t("Este mapa não está no pack inicial, e o site busca os outros no catboy.best, que não respondeu. Tente de novo daqui a pouco.")}</p><div class="vazio-acoes"><button class="btn btn-prim" type="button" id="denovo">${t("Tentar de novo")}</button><a class="btn btn-sec" href="#/mapas">${icone("mapas")} ${t("Ver os mapas")}</a></div></div></div>`);
+      el.querySelector("#denovo").onclick = () => ir(location.hash);
+      return;
+    }
+    registrarArte(set);
+  }
   if (!set) {
     document.title = t("Mapa não encontrado no Fube");
     el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${t("Esse mapa não está aqui")}</h1><p>${t("Talvez ele tenha saído da lista. Busque pelo nome ou pelo artista.")}</p><a class="btn btn-prim" href="#/mapas">${icone("mapas")} ${t("Ver os mapas")}</a></div></div>`);
@@ -30,7 +44,7 @@ export default async function mapa(el, { args, busca }) {
         <div class="dif-atual" id="difAtual"></div>
         <h1>${set.t}</h1>
         <p class="art">${set.a}${set.tu && set.tu !== set.t ? html`<span class="un">${set.tu}${set.au && set.au !== set.a ? ` · ${set.au}` : ""}</span>` : ""}</p>
-        <div class="mapa-quem">${chipStatus(set.s)}<span>${th("mapa de {0}", html`<b>${set.c}</b>`)}</span><span class="num">${tp(nDif, "{0} dificuldade 4K|{0} dificuldades 4K")}</span><span class="num mais-fraco">${t("set {0}", String(set.id))}</span></div>
+        <div class="mapa-quem">${chipStatus(set.s)}<span>${th("mapa de {0}", html`<b>${set.c}</b>`)}</span><span class="num">${tp(nDif, "{0} dificuldade 4K|{0} dificuldades 4K")}</span><span class="num mais-fraco">${t("set {0}", String(set.id))}</span>${set.catalogo ? html`<span class="mais-fraco">${t("do catálogo do mirror")}</span>` : ""}</div>
         <div class="mapa-acoes">
           ${noJogo
             ? html`<a class="btn btn-prim" href="${noJogo}" id="noJogo">${icone("baixar")} ${t("Baixar no Fube")}</a>
@@ -91,24 +105,51 @@ export default async function mapa(el, { args, busca }) {
   const barra = (nome, val, max, txt, cor) =>
     html`<div class="barra-l"><span>${nome}</span><span class="trilho"><i style="width:${Math.max(2, Math.min(100, (val / max) * 100))}%;--c:${cor}"></i></span><b class="num">${txt}</b></div>`;
 
+  // mapa do catálogo: o catboy não informa densidade nem pico, então a página lê o .osu da dificuldade
+  // (as mesmas contas do jogo, em js/osu.js) e redesenha os números quando ele chega
+  const contas = new Map();
+  function carregarContas(d) {
+    if (!contas.has(d.id)) {
+      contas.set(d.id, api.osuDaDif(d.id).then((txt) => {
+        if (!txt) return false;
+        const c = lerOsu(txt);
+        Object.assign(d, { od: c.od, hp: c.hp, n: c.n, h: c.h, len: c.len, bpm: c.bpm, nps: c.nps, pk: c.pk, osu: true });
+        return true;
+      }).catch(() => false));
+    }
+    return contas.get(d.id);
+  }
+  const semConta = (d) => set.catalogo && !d.osu;
+
   async function mostrar() {
+    mostrarNumeros();
+    if (semConta(dif)) {
+      const d = dif;
+      carregarContas(d).then((ok) => { if (d === dif) mostrarNumeros(ok ? "" : "falhou"); });
+    }
+    await mostrarPlacar();
+  }
+
+  function mostrarNumeros(estado = "") {
     const cor = corNivel(dif.st);
+    const falta = semConta(dif) ? (estado === "falhou" ? "–" : "…") : null;
     $("#difs").innerHTML = String(html`${set.d.map((d) => html`<button type="button" role="option" class="dif ${d.id === dif.id ? "on" : ""}" aria-selected="${d.id === dif.id}" data-id="${d.id}" style="--c:${corNivel(d.st)}" title="${d.v} · ${n2(d.st)}★" aria-label="${d.v}, ${t("{0} estrelas", n2(d.st))}">${cuboMini(corNivel(d.st))}</button>`)}`);
     $("#difAtual").innerHTML = String(html`<span class="st num" style="--c:${cor}">${n2(dif.st)}★</span><span>${dif.v}</span>`);
 
-    const pctSeg = dif.h / Math.max(1, dif.n + dif.h);
+    // n = todas as notas (as seguradas incluídas) e h = só as seguradas, como o jogo conta (Chart.Notes.Count e HoldCount)
+    const pctSeg = dif.h / Math.max(1, dif.n);
     $("#ficha").innerHTML = String(html`
       <div class="ficha-nums">
         <div>${icone("relogio")}<span><b class="num">${duracao(dif.len)}</b><small>${t("duração")}</small></span></div>
         <div>${icone("metronomo")}<span><b class="num">${n0(dif.bpm)}</b><small>BPM</small></span></div>
-        <div>${icone("pista")}<span><b class="num">${n0(dif.n + dif.h)}</b><small>${t("notas")}</small></span></div>
+        <div>${icone("pista")}<span><b class="num">${n0(dif.n)}</b><small>${t("notas")}</small></span></div>
         <div>${icone("segurada")}<span><b class="num">${pctSeg >= 0.01 ? pctx(Math.round(pctSeg * 100) / 100) : "0"}</b><small>${t("seguradas")}</small></span></div>
       </div>
       <div class="barras">
         ${barra(t("Precisão (OD)"), dif.od, 10, n1(dif.od), "var(--text)")}
         ${barra(t("Vida (HP)"), dif.hp, 10, n1(dif.hp), "var(--text)")}
-        ${barra(t("Notas/seg."), dif.nps, 24, n1(dif.nps), "var(--text)")}
-        ${barra(t("Pico"), dif.pk, 40, n0(dif.pk), "var(--text)")}
+        ${barra(t("Notas/seg."), dif.nps, 24, falta || n1(dif.nps), "var(--text)")}
+        ${barra(t("Pico"), dif.pk, 40, falta || n0(dif.pk), "var(--text)")}
         ${barra(t("Estrelas"), dif.st, 10, n2(dif.st), cor)}
       </div>`);
 
@@ -117,15 +158,19 @@ export default async function mapa(el, { args, busca }) {
     $("#janelas").innerHTML = String(html`<div class="janelas">${JULG.map((j, i) => html`<div class="janela" style="--c:${j.cor}"><span style="color:${j.cor}">${j.nome}</span><span class="bar"><i style="width:${(jan.ms[i] / maxJ) * 100}%"></i></span><b class="num">${t("±{0} ms", n0(Math.floor(jan.ms[i])))}</b></div>`)}</div>
       <p class="fraco" style="font-size:14px">${jan.ease >= 0.5 ? html`<span class="mint">${t("Janelas mais largas:")}</span> ${t("nas fáceis, o Fube alarga o Perfeito para quem está começando.")}` : t("Quanto maior o OD, mais apertada cada janela.")}</p>`);
 
+    // pontos máximos: cada segurada julga o começo e o fim, então são n + h julgamentos (Chart.JudgementCount)
     $("#info").innerHTML = String(html`<div class="linhas-info">
       <div><span>${t("Dificuldade")}</span><b>${dif.v}</b></div>
-      <div><span>${t("Densidade")}</span><b class="num">${t("{0} média · {1} pico", n1(dif.nps), n0(dif.pk))}</b></div>
-      <div><span>${t("Notas e seguradas")}</span><b class="num">${n0(dif.n)} + ${n0(dif.h)}</b></div>
+      <div><span>${t("Densidade")}</span><b class="num">${falta || t("{0} média · {1} pico", n1(dif.nps), n0(dif.pk))}</b></div>
+      <div><span>${t("Notas e seguradas")}</span><b class="num">${n0(dif.n)} · ${n0(dif.h)}</b></div>
       <div><span>${t("FP com 98% e frenesi")}</span><b class="num mint">${n0(fpDe(dif.st, 0.98, 1))} FP</b></div>
       <div><span>${t("FP com 100% e frenesi")}</span><b class="num">${n0(fpDe(dif.st, 1, 1))} FP</b></div>
       <div><span>${t("Pontos máximos")}</span><b class="num">${n0(pontosMax(dif.n + dif.h))}</b></div>
-    </div>`);
+    </div>
+    ${set.catalogo ? html`<p class="fraco nota-fonte">${t("As estrelas vêm do catálogo do mirror. O Fube usa essas mesmas estrelas depois de baixar o mapa, e o FP desta página é calculado a partir delas.")}${estado === "falhou" ? " " + t("Não deu para ler o arquivo desta dificuldade, então densidade e pico ficam de fora.") : ""}</p>` : ""}`);
+  }
 
+  async function mostrarPlacar() {
     $("#placarTit").textContent = `${t("Placar")} · ${dif.v}`;
     $("#placar").innerHTML = String(html`<p class="fraco" style="padding:18px">${t("Carregando…")}</p>`);
     let lista = [];

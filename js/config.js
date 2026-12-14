@@ -24,4 +24,8 @@ export const CONFIG = {
 
   // O pack inicial: os sets que o jogo oferece baixar (pelo mirror) na primeira vez que abre. Lista em data/pack-inicial.json.
   pack: "data/pack-inicial.json",
+
+  // A aba "Catálogo do mirror" da página de mapas busca ao vivo neste serviço, o mesmo que o mirror do jogo consulta
+  // (mania-mirror, MIRROR_CATBOY_SEARCH). Ele aceita pedidos vindos de qualquer site.
+  catalogo: "https://catboy.best",
 };

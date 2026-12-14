@@ -421,6 +421,14 @@ html:not(:lang(ru)) [data-l="ru"], html:not(:lang(zh)) [data-l="zh-Hans"] { font
 .res-cab h2 { font-size: 18px; }
 .res-cab span { color: var(--text-3); font-size: 14px; }
 
+/* aba Catálogo do mirror: as linhas que o catálogo não usa somem, e uma nota diz de onde vêm as estrelas */
+.filtro-painel [hidden], .mais [hidden] { display: none; }
+.fonte-nota { display: flex; align-items: flex-start; gap: 9px; margin: 0; color: var(--text-2); font-size: 14px; line-height: 1.5; }
+.fonte-nota .ic { width: 16px; height: 16px; margin-top: 2px; color: var(--text-3); }
+.vazio-acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 10px; }
+.fora-do-ar > .ic { width: 28px; height: 28px; color: var(--warn); }
+.nota-fonte { margin-top: 14px; font-size: 14px; line-height: 1.5; }
+
 .grade-mapas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .cmapa { position: relative; isolation: isolate; display: grid; grid-template-columns: 116px minmax(0, 1fr); height: 106px; border-radius: var(--r); overflow: hidden; background: var(--panel); border: 1px solid var(--line); transition: border-color .18s, transform .25s var(--ease), box-shadow .25s; }
 .cmapa-fundo { position: absolute; inset: 0 0 0 116px; z-index: -1; background: var(--arte) center / cover; opacity: .5; transition: opacity .25s; }

@@ -16,6 +16,92 @@ export function mapa(id) {
   return mapas().find((s) => s.id === Number(id)) || null;
 }
 
+// ---------------------------------------------------------------- catálogo do mirror (catboy.best, ao vivo)
+// A aba "Catálogo do mirror" busca direto no catboy.best, o serviço que o mirror do jogo consulta. Só entram as
+// dificuldades 4K de mania. As estrelas são as que o catboy informa: quando o jogo baixa um set pelo mirror, ele
+// grava essas mesmas estrelas (MirrorClient.cs) e usa elas no lugar das que calcula (SongDiff.Stars), então são
+// também as estrelas do Fube para esse mapa.
+
+/** O catboy não respondeu (fora do ar, lento demais ou pedindo para esperar). */
+export class ForaDoAr extends Error {}
+
+/** Os filtros de status da busca, os mesmos da tela Baixar mapas do jogo (DownloadView.Statuses). */
+export const STATUS_DO_CATALOGO = ["ranked", "loved", "qualified", "todos"];
+const STATUS_CATBOY = { ranked: 1, loved: 4, qualified: 3 };
+const POR_PAGINA_CATALOGO = 30;
+const ESPERA_CATALOGO = 12000;
+
+/** GET no catboy. null se o que foi pedido não existe; ForaDoAr se ele não respondeu. sinal: para cancelar a busca. */
+async function catboy(caminho, { sinal = null, texto = false } = {}) {
+  const ctl = new AbortController();
+  const relogio = setTimeout(() => ctl.abort(), ESPERA_CATALOGO);
+  const cancelar = () => ctl.abort();
+  sinal?.addEventListener("abort", cancelar, { once: true });
+  try {
+    const r = await fetch(CONFIG.catalogo + caminho, { signal: ctl.signal });
+    if (r.status === 404) return null;
+    if (!r.ok) throw new ForaDoAr(`catboy: ${r.status}`);
+    if (texto) return await r.text();
+    try { return await r.json(); } catch { return null; }
+  } catch (e) {
+    if (sinal?.aborted) throw e; // outra busca começou: quem chamou ignora
+    throw e instanceof ForaDoAr ? e : new ForaDoAr(String(e));
+  } finally {
+    clearTimeout(relogio);
+    sinal?.removeEventListener("abort", cancelar);
+  }
+}
+
+const r2 = (x) => Math.round(x * 100) / 100;
+
+/** Um set do catboy no formato dos mapas do site, só com as dificuldades 4K (null se não tiver nenhuma). */
+function setDoCatalogo(x) {
+  if (!x || !Array.isArray(x.beatmaps)) return null;
+  const d = x.beatmaps
+    .filter((b) => b.mode_int === 3 && Math.round(b.cs) === 4 && !b.convert)
+    .map((b) => ({
+      id: b.id, v: b.version, st: r2(b.difficulty_rating || 0), od: b.accuracy, hp: b.drain,
+      // como o jogo conta: n = todas as notas, h = só as seguradas (Chart.Notes.Count e HoldCount)
+      n: (b.count_circles || 0) + (b.count_sliders || 0), h: b.count_sliders || 0,
+      len: b.total_length || 0, bpm: Math.round(b.bpm || 0), nps: 0, pk: 0,
+    }))
+    .sort((a, b) => a.st - b.st);
+  if (!d.length) return null;
+  const c = x.covers || {};
+  return {
+    id: x.id, t: x.title, a: x.artist, c: x.creator, tu: x.title_unicode || x.title, au: x.artist_unicode || x.artist,
+    s: x.status || "", d, catalogo: true, arte: { p: c["card@2x"] || c.card || "", g: c["cover@2x"] || c.cover || "" },
+  };
+}
+
+/** Uma página da busca: { sets, fim }. offset conta os sets do catboy (os sem 4K saem da lista, mas contam). */
+export async function buscarCatalogo({ q = "", status = "ranked", offset = 0, sinal = null } = {}) {
+  const p = new URLSearchParams({ q, m: "3", limit: String(POR_PAGINA_CATALOGO), offset: String(offset) });
+  if (status in STATUS_CATBOY) p.set("status", String(STATUS_CATBOY[status]));
+  const lista = await catboy(`/api/v2/search?${p}`, { sinal });
+  if (!Array.isArray(lista)) throw new ForaDoAr("catboy: resposta sem lista");
+  const sets = lista.map(setDoCatalogo).filter(Boolean);
+  for (const x of sets) catalogoVisto.set(x.id, x);
+  return { sets, fim: lista.length < POR_PAGINA_CATALOGO, proximo: offset + lista.length };
+}
+
+// os sets que já vieram numa busca: abrir um deles não pede o set de novo
+const catalogoVisto = new Map();
+
+/** Um set do catálogo pelo id, ou null se não existe ou não tem 4K. ForaDoAr se o catboy não respondeu. */
+export async function setCatalogo(id) {
+  const visto = catalogoVisto.get(Number(id));
+  if (visto) return visto;
+  const x = setDoCatalogo(await catboy(`/api/v2/s/${Number(id)}`));
+  if (x) catalogoVisto.set(x.id, x);
+  return x;
+}
+
+/** O texto do .osu de uma dificuldade (para as contas da página do mapa), ou null. */
+export async function osuDaDif(id) {
+  return catboy(`/osu/${Number(id)}`, { texto: true });
+}
+
 // ---------------------------------------------------------------- Supabase
 
 async function rpc(nome, corpo = {}, token = null) {

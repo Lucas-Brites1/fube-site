@@ -273,6 +273,13 @@ export const STATUS = {
   pending: { get nome() { return t("Pendente"); }, get plural() { return t("Pendentes"); }, cor: "#FFC94A" },
   wip: { get nome() { return t("Em produção"); }, get plural() { return t("plural::Em produção"); }, cor: "#A0A8B8" },
 };
+/** Os outros status do catálogo do mirror, com os nomes e as cores da tela Baixar mapas do jogo. */
+export const STATUS_MIRROR = {
+  loved: { get nome() { return t("Amado"); }, get plural() { return t("Amados"); }, cor: "#FF5FA2" },
+  qualified: { get nome() { return t("Qualificado"); }, get plural() { return t("Qualificados"); }, cor: "#38D6F0" },
+  approved: { get nome() { return t("Aprovado"); }, cor: "#3BE59A" },
+  graveyard: { get nome() { return t("Abandonado"); }, cor: "#A0A8B8" },
+};
 
 // ---------------------------------------------------------------- capa gerada (sem arte de terceiros)
 
@@ -354,9 +361,17 @@ export function temArte(id) {
   if (!idsArte) idsArte = new Set((window.FUBE_MAPAS || []).filter((s) => !s.sa).map((s) => s.id));
   return idsArte.has(Number(id));
 }
+// a arte dos sets do catálogo do mirror: os endereços que o catboy informa (o fundo do set, guardado pelo osu!)
+const artesDeFora = new Map();
+/** Guarda a arte de um set que não é do pack (set.arte = { p, g }), para os cartões e o cabeçalho acharem. */
+export function registrarArte(set) {
+  if (set && set.arte && (set.arte.p || set.arte.g)) artesDeFora.set(Number(set.id), set.arte);
+}
 /** Caminho da arte: "p" = 480×270 (listas), "g" = 1600×600 (cabeçalhos). */
 export function arteUrl(id, tam = "p") {
-  return temArte(id) ? `img/mapas/${Number(id)}-${tam}.jpg` : null;
+  if (temArte(id)) return `img/mapas/${Number(id)}-${tam}.jpg`;
+  const f = artesDeFora.get(Number(id));
+  return f ? f[tam] || f.p || f.g || null : null;
 }
 /** style="--arte:url(...)" com o endereço completo (url() relativo numa variável CSS seria lido a partir de css/). */
 export function varArte(u) {
@@ -369,7 +384,7 @@ export function estiloArte(id, tam = "g") {
 /** Capa de um mapa: a arte real, ou a capa desenhada quando não há arte. */
 export function imgCapa(set, { tam = "p", cls = "", w = 320, h = 180 } = {}) {
   const u = set && arteUrl(set.id, tam);
-  if (u) return raw(`<img class="${cls}" src="${u}" alt="" loading="lazy" decoding="async">`);
+  if (u) return raw(`<img class="${cls}" src="${esc(u)}" alt="" loading="lazy" decoding="async" onerror="this.style.visibility=&#39;hidden&#39;">`);
   return raw(`<span class="${cls}">${set ? capa(set, { w, h }) : ""}</span>`);
 }
 /** Um tracinho por dificuldade, na cor do nível (como a lista de baixar mapas do jogo). */
@@ -430,7 +445,7 @@ export function escada(st) {
 }
 
 export function chipStatus(s) {
-  const st = STATUS[s] || STATUS.ranked;
+  const st = STATUS[s] || STATUS_MIRROR[s] || STATUS.ranked;
   return html`<span class="chip" style="--c:${st.cor}">${st.nome}</span>`;
 }
 
