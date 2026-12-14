@@ -185,8 +185,6 @@ html:not(:lang(ru)) [data-l="ru"], html:not(:lang(zh)) [data-l="zh-Hans"] { font
 .btn-prim:hover { background: #63F2B3; }
 .btn-sec { background: var(--panel-hi); border-color: var(--line-strong); color: var(--text); }
 .btn-sec:hover { background: var(--panel-hover); border-color: #414A5E; }
-.btn-cob { --icf: var(--cobalt); background: var(--cobalt); color: #fff; }
-.btn-cob:hover { background: #6AA2FF; }
 .btn-grande { height: 50px; padding: 0 22px; font-size: 16px; border-radius: 10px; }
 .btn .dica { padding-left: 12px; margin-left: 2px; border-left: 1px solid currentColor; font: 600 12.5px/1 var(--body); opacity: .72; }
 .btn[disabled] { opacity: .45; cursor: not-allowed; }
@@ -279,7 +277,7 @@ html:not(:lang(ru)) [data-l="ru"], html:not(:lang(zh)) [data-l="zh-Hans"] { font
 .campo .msg { font-size: 13.5px; color: var(--danger); }
 .campo .msg.ok { color: var(--mint); }
 .entrada { display: flex; align-items: center; gap: 10px; height: 48px; padding: 0 14px; border-radius: 8px; background: var(--ground); border: 1px solid var(--line-strong); transition: border-color .15s, box-shadow .15s; }
-.entrada:focus-within { border-color: var(--mint); box-shadow: 0 0 0 3px rgba(59, 229, 154, .14); }
+.entrada:focus-within { border-color: var(--mint); box-shadow: inset 0 0 0 1px var(--mint); }
 .campo.erro .entrada { border-color: var(--danger); }
 .entrada input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; font: 600 16.5px var(--body); }
 .entrada input::placeholder { color: var(--text-3); font-weight: 500; }
@@ -675,42 +673,75 @@ a.jogada:hover { background: var(--panel-hi); border-color: var(--line-strong); 
 .hash span { font-weight: 600; letter-spacing: .04em; }
 .hash code { font-size: 12.5px; overflow-wrap: anywhere; color: var(--text-2); background: none; border: 0; padding: 0; user-select: all; }
 
-/* ---------------------------------------------------------------- conta (o cubo do login) */
+/* ---------------------------------------------------------------- conta: Entrar e Criar conta num quadro plano, uma aba para
+   cada (F2 troca, como no jogo). O cubo desta tela é o do próprio jogo, na foto do login ao lado do texto. */
 
 .conta-fundo { position: relative; isolation: isolate; overflow: hidden; }
 .conta-fundo::before { content: ""; position: absolute; inset: -60px; z-index: -2; background: var(--arte) center / cover; filter: blur(26px) saturate(1.2); opacity: .45; }
-.conta-fundo::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(80% 70% at 70% 50%, rgba(10, 12, 17, .2), rgba(10, 12, 17, .85)); }
-.conta-pag { min-height: calc(100vh - var(--topo)); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 30px; padding: 40px 0 70px; }
+.conta-fundo::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(80% 70% at 70% 40%, rgba(10, 12, 17, .35), rgba(10, 12, 17, .9)); }
+.conta-pag { min-height: calc(100vh - var(--topo)); display: grid; grid-template-columns: minmax(0, 1fr) 460px; align-items: start; align-content: start; gap: 72px; padding: 72px 0 80px; }
 .conta-txt h1 { font-size: clamp(32px, 3.8vw, 48px); }
-.conta-txt p { margin-top: 14px; max-width: 42ch; color: var(--text-2); font-size: 18px; }
+.conta-txt p { margin-top: 14px; max-width: 46ch; color: var(--text-2); font-size: 18px; }
 .conta-txt ul { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 11px; }
 .conta-txt li { display: flex; align-items: center; gap: 12px; color: var(--text-2); }
-.conta-txt li .ic { color: var(--mint); }
-/* Cubo da conta: cubo de verdade (lado = altura = profundidade). Só no celular, onde 88vw não cabe o formulário,
-   a altura passa do lado (600px) e ele vira um prisma de pé. --ang e --incl vêm do giro (F2, links ou arrasto). */
-.cena { --lado: min(560px, 88vw); --alto: var(--lado); --desvio: 11deg; perspective: 1900px; perspective-origin: 50% -20%; display: grid; justify-items: center; touch-action: pan-y; cursor: grab; -webkit-tap-highlight-color: transparent; }
-.cena.arrastando { cursor: grabbing; user-select: none; -webkit-user-select: none; }
-.cubo-conta { position: relative; width: var(--lado); height: var(--alto); transform-style: preserve-3d; transform: translateZ(calc(var(--lado) / -2)) rotateX(calc(var(--incl, 0deg) - 6deg)) rotateY(calc(var(--ang, 0deg) + var(--sinal, -1) * var(--desvio))); transition: transform .8s var(--ease); will-change: transform; }
-.cubo-conta.arrastando { transition: none; }
-.cubo-conta .face { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 28px 30px 22px; border-radius: 6px; background: var(--panel); border: 1px solid var(--line-strong); outline: 1px solid transparent; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; }
-.cubo-conta .f-entrar { transform: rotateY(0deg) translateZ(calc(var(--lado) / 2)); border-color: color-mix(in srgb, var(--mint) 45%, var(--line-strong)); }
-.cubo-conta .f-criar { --fc: var(--cobalt); transform: rotateY(90deg) translateZ(calc(var(--lado) / 2)); border-color: color-mix(in srgb, var(--cobalt) 45%, var(--line-strong)); }
-.cubo-conta .f-tras { transform: rotateY(180deg) translateZ(calc(var(--lado) / 2)); }
-.cubo-conta .f-esq { transform: rotateY(270deg) translateZ(calc(var(--lado) / 2)); }
-.cubo-conta .f-marca { display: grid; place-items: center; padding: 0; background: linear-gradient(160deg, #1D2230, #0D1016 70%); }
-.cubo-conta .f-marca svg { width: 30%; height: 30%; opacity: .5; }
-.cubo-conta .tampa { position: absolute; left: 0; right: 0; top: 50%; height: var(--lado); margin-top: calc(var(--lado) / -2); border-radius: 6px; border: 1px solid rgba(255, 255, 255, .12); background: linear-gradient(160deg, #1D2230, #0D1016 70%); outline: 1px solid transparent; backface-visibility: hidden; -webkit-backface-visibility: hidden; transform: translateY(calc(var(--alto) / -2)) rotateX(90deg); }
-.cubo-conta .face h2 { font-size: 34px; margin-top: 2px; }
-.cubo-conta form { flex: 1; display: flex; flex-direction: column; gap: 12px; margin-top: 18px; }
-.cubo-conta .enviar { margin-top: auto; }
-.cubo-conta .enviar .btn { width: 100%; justify-content: space-between; }
-.cubo-conta .troca { margin-top: 16px; text-align: center; color: var(--text-2); font-size: 15px; }
-.cubo-conta .geral:empty { display: none; }
-/* com erro geral na tela, o aviso do modo de exemplo sai para tudo caber na face */
-.cubo-conta .geral { min-height: 20px; color: var(--danger); font-size: 14px; }
-.sombra-cubo { width: calc(var(--lado) * .8); height: 30px; margin-top: 20px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, .55), transparent); }
-.conta-dica { margin-top: 26px; color: var(--text-3); font-size: 15px; }
-.conta-feita { padding: 32px; display: grid; gap: 18px; width: min(480px, 100%); border-color: color-mix(in srgb, var(--mint) 45%, var(--line-strong)); }
+.conta-txt li .ic { color: var(--mint); flex: none; }
+.conta-foto { margin: 34px 0 0; max-width: 560px; }
+.conta-foto img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--r); border: 1px solid var(--line-strong); background: var(--panel); }
+.conta-foto figcaption { margin-top: 10px; color: var(--text-2); font-size: 14.5px; }
+
+.conta-quadro { background: var(--panel); border: 1px solid var(--line-strong); border-radius: 12px; }
+.conta-abas { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--line); }
+.conta-abas a { display: grid; place-items: center; height: 56px; margin-bottom: -1px; border-bottom: 2px solid transparent; font: 600 16px var(--display); color: var(--text-2); transition: color .15s, background-color .15s; }
+.conta-abas a:first-child { border-top-left-radius: 11px; }
+.conta-abas a:last-child { border-top-right-radius: 11px; }
+.conta-abas a:hover { color: var(--text); background: var(--panel-hi); }
+.conta-abas a[aria-current] { color: var(--text); border-bottom-color: var(--mint); }
+.conta-quadro form { display: grid; gap: 16px; padding: 26px 30px 30px; }
+.conta-quadro form[hidden] { display: none; }
+.conta-quadro form > .btn-grande { width: 100%; justify-content: space-between; margin-top: 6px; }
+.conta-quadro .geral { color: var(--danger); font-size: 14px; }
+.conta-quadro .geral:empty { display: none; }
+.rot-dica { color: var(--text-3); font-weight: 500; }
+
+/* o campo País: a caixa de busca e a lista que abre embaixo dela */
+.pais-ancora { position: relative; }
+.pais-caixa { padding-right: 4px; }
+.pais-band { display: flex; }
+.pais-band[hidden] { display: none; }
+.pais-abre { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border: 0; border-radius: 6px; background: none; color: var(--text-3); cursor: pointer; }
+.pais-abre:hover { color: var(--text); background: var(--panel-hi); }
+.pais-abre .ic { width: 18px; height: 18px; transition: transform .2s var(--ease); }
+.pais-caixa:has([aria-expanded="true"]) .pais-abre .ic { transform: rotate(180deg); }
+.pais-lista { position: absolute; z-index: 30; left: 0; right: 0; top: calc(100% + 6px); max-height: 288px; overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 6px; list-style: none; background: var(--panel-hi); border: 1px solid var(--line-strong); border-radius: 10px; box-shadow: var(--sombra); scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+.pais-lista li[role="option"] { display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 12px; border-radius: var(--r-s); color: var(--text-2); font-weight: 600; cursor: pointer; }
+.pais-lista li span { flex: 1; min-width: 0; }
+.pais-lista li.marcado { background: var(--panel-hover); color: var(--text); }
+.pais-lista li[aria-selected="true"] { color: var(--text); }
+.pais-lista li .ic { width: 16px; height: 16px; flex: none; color: var(--mint); }
+.pais-lista .pais-sem { position: relative; margin-bottom: 9px; }
+.pais-lista .pais-sem::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: -5px; height: 1px; background: var(--line); }
+.pais-lista .pais-sem:last-child { margin-bottom: 0; }
+.pais-lista .pais-sem:last-child::after { display: none; }
+.pais-nada { padding: 10px 12px; color: var(--text-2); }
+.pais-dica { margin: 0; color: var(--text-3); font-size: 13.5px; }
+
+/* bandeira ao lado do nome (só com CONFIG.bandeiras preenchido) */
+.bandeira { display: inline-block; width: 20px; height: 15px; flex: none; border-radius: 2px; object-fit: cover; outline: 1px solid rgba(255, 255, 255, .12); outline-offset: -1px; vertical-align: -2px; }
+.perfil-cartao h1 .bandeira { width: 32px; height: 24px; border-radius: 3px; }
+.top-lista .nm .bandeira, .placar-topo .quem .bandeira { margin-right: 8px; }
+
+/* com a sessão aberta: nome, país e os botões */
+.conta-pag-aberta { grid-template-columns: minmax(0, 1fr); justify-items: center; align-items: center; padding: 40px 0 70px; }
+.conta-aberta { width: min(480px, 100%); padding: 30px; display: grid; gap: 24px; }
+.conta-eu { display: flex; gap: 16px; align-items: center; }
+.conta-eu h1 { font-size: 30px; overflow-wrap: anywhere; }
+.conta-eu p { color: var(--text-2); }
+.conta-pais { display: grid; gap: 6px; padding-top: 22px; border-top: 1px solid var(--line); }
+.pais-estado { margin: 0; min-height: 21px; font-size: 14px; color: var(--text-2); }
+.pais-estado.ok { color: var(--mint); }
+.pais-estado.erro { color: var(--danger); }
+.conta-acoes { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+.conta-acoes .btn-prim { justify-content: space-between; }
 
 /* ---------------------------------------------------------------- como jogar: o índice em grupos e as seções com o texto à
    esquerda (430 px) e a tabela ou o exemplo do lado. Quando a coluna fica estreita, o lado desce para baixo do texto. */
@@ -881,7 +912,9 @@ a.jogada:hover { background: var(--panel-hi); border-color: var(--line-strong); 
   .noticia-grande { grid-template-columns: minmax(0, 1fr); }
   .cj-grade { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 14px; }
   .indice { display: none; }
+  .conta-pag { gap: 40px; padding: 28px 0 56px; }
   .conta-txt { order: 2; }
+  .conta-txt, .conta-quadro { width: 100%; max-width: 560px; justify-self: center; }
   .rodape .wrap { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .rodape .sobre { grid-column: 1 / -1; }
 }
@@ -945,17 +978,14 @@ a.jogada:hover { background: var(--panel-hi); border-color: var(--line-strong); 
   .treino .palco { height: 380px; }
   .calc { grid-template-columns: 1fr; }
   .cards-2 { grid-template-columns: 1fr; }
-  .cena { --desvio: 7deg; }
-  .cubo-conta .face { padding: 24px 22px 18px; }
-  .cubo-conta .face h2 { font-size: 32px; }
+  .conta-quadro form { padding: 22px 18px 24px; }
+  .conta-abas a { height: 52px; }
   .conta-txt h1 { font-size: 30px; }
+  .conta-aberta { padding: 24px 18px; }
   .rodape .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .proxima { grid-template-columns: 88px minmax(0, 1fr); }
   .proxima img { width: 88px; }
   .proxima > .ic { display: none; }
-}
-@media (max-width: 680px) {
-  .cena { --alto: 600px; }
 }
 
 /* Celular: todo alvo de toque com pelo menos 44 px no lado menor, com espaço interno (a letra fica do mesmo tamanho). */

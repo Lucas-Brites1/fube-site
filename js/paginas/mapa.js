@@ -2,6 +2,7 @@ import { html, raw, th, icone, n0, n1, n2, pct, pctx, corNivel, duracao, chipSta
 import { lerOsu } from "../osu.js";
 import * as api from "../api.js";
 import { linkNoJogo, textoMods } from "../pecas.js";
+import { bandeira } from "../paises.js";
 import { t, tp } from "../i18n.js";
 
 export default async function mapa(el, { args, busca, ir }) {
@@ -188,7 +189,7 @@ export default async function mapa(el, { args, busca, ir }) {
       <div class="placar-topo">
         <span class="pos1 num">#1</span>
         ${avatar(um.jogador, 52)}
-        <span class="quem"><b><a href="#/jogador/${encodeURIComponent(um.jogador)}">${um.jogador}</a></b><small>${ha(um.quando, agora)}${um.mods ? html` · ${textoMods(um.mods)}` : ""}</small></span>
+        <span class="quem"><b>${bandeira(um.pais)}<a href="#/jogador/${encodeURIComponent(um.jogador)}">${um.jogador}</a></b><small>${ha(um.quando, agora)}${um.mods ? html` · ${textoMods(um.mods)}` : ""}</small></span>
         <div class="vals num">
           <div><span class="rot-v">${t("Pontos")}</span><b>${n0(um.pontos)}</b></div>
           <div><span class="rot-v">${t("Precisão")}</span><b>${pct(um.precisao)}</b></div>
@@ -202,7 +203,7 @@ export default async function mapa(el, { args, busca, ir }) {
           <th class="some-cel">${t("Mods")}</th><th class="d">FP</th><th class="d some-cel">${t("Quando")}</th></tr></thead>
         <tbody>${lista.slice(0, 50).map((j) => html`<tr class="linha ${j.jogador.toLowerCase() === eu ? "eu" : ""}" data-href="#/jogador/${encodeURIComponent(j.jogador)}">
           <td class="pos num ${j.rank <= 3 ? "top" : ""}">${j.rank}</td>
-          <td><a class="jog" href="#/jogador/${encodeURIComponent(j.jogador)}">${avatar(j.jogador, 28)}${j.jogador}</a></td>
+          <td><a class="jog" href="#/jogador/${encodeURIComponent(j.jogador)}">${avatar(j.jogador, 28)}${bandeira(j.pais)}${j.jogador}</a></td>
           <td>${chipNota(j.nota)}</td>
           <td class="d num">${n0(j.pontos)}</td>
           <td class="d num">${pct(j.precisao)}</td>

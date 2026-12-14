@@ -6,6 +6,7 @@ import { CONFIG } from "../config.js";
 import { NOTICIAS } from "../conteudo.js";
 import { megas } from "./baixar.js";
 import { cartaoMapa, imgNoticia } from "../pecas.js";
+import { bandeira } from "../paises.js";
 import { TELAS } from "../telas-do-jogo.js";
 
 const MUSICA_DO_MENU = 2438724; // a música que toca no menu das capturas
@@ -130,7 +131,7 @@ async function topoRanking(el) {
   }
   const top = r.lista.slice(0, 5);
   box.innerHTML = String(top.length
-    ? html`${top.map((j) => html`<a href="#/jogador/${encodeURIComponent(j.nome)}"><span class="pos num">${j.rank}</span>${avatar(j.nome, 34)}<span style="min-width:0"><span class="nm">${j.nome}</span><span class="acc num">${pct(j.precisao)}</span></span><span class="val num">${n0(j.fp)} FP</span></a>`)}`
+    ? html`${top.map((j) => html`<a href="#/jogador/${encodeURIComponent(j.nome)}"><span class="pos num">${j.rank}</span>${avatar(j.nome, 34)}<span style="min-width:0"><span class="nm">${bandeira(j.pais)}${j.nome}</span><span class="acc num">${pct(j.precisao)}</span></span><span class="val num">${n0(j.fp)} FP</span></a>`)}`
     : html`<p class="fraco" style="padding:18px">${t("Ninguém no ranking ainda. Quem fizer um recorde jogando com a conta aparece aqui.")}</p>`);
 }
 

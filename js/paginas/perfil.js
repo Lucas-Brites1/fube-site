@@ -2,6 +2,7 @@ import { html, raw, th, icone, n0, pct, avatar, data, corNota, glifoCubo, estilo
 import { t } from "../i18n.js";
 import * as api from "../api.js";
 import { linhaJogada } from "../pecas.js";
+import { bandeira } from "../paises.js";
 
 export default async function perfil(el, { args }) {
   const nome = decodeURIComponent(args[0]);
@@ -34,7 +35,7 @@ export default async function perfil(el, { args }) {
     <section class="perfil-cartao">
       ${avatar(j.nome, 128)}
       <div style="min-width:0">
-        <h1>${j.nome}${meu ? html`<span class="etiqueta"><i></i>${t("você")}</span>` : ""}</h1>
+        <h1>${bandeira(j.pais)}${j.nome}${meu ? html`<span class="etiqueta"><i></i>${t("você")}</span>` : ""}</h1>
         <p class="desde">${t("No Fube desde {0}", data(j.entrou))}</p>
       </div>
       <div class="perfil-rank"><b class="num">${j.rank ? "#" + n0(j.rank) : "—"}</b><span>${t("ranking global")}</span></div>
@@ -55,7 +56,7 @@ export default async function perfil(el, { args }) {
       </div>
       <div>
         <span class="rot-v">${t("Posição")}</span><p class="fraco" style="margin-top:8px;font-size:14.5px">${posicao}</p>
-        ${meu ? html`<div style="display:grid;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)"><p class="fraco" style="font-size:14px">${th("A foto do perfil é o <code>avatar.png</code> na pasta de dados do jogo.")}</p><button class="btn btn-sec" type="button" id="sair">${icone("sair")} ${t("Sair da conta")}</button></div>` : ""}
+        ${meu ? html`<div style="display:grid;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)"><p class="fraco" style="font-size:14px">${th("A foto do perfil é o <code>avatar.png</code> na pasta de dados do jogo.")}</p><a class="btn btn-sec" href="#/conta">${t("Trocar o país")}</a><button class="btn btn-sec" type="button" id="sair">${icone("sair")} ${t("Sair da conta")}</button></div>` : ""}
       </div>
     </section>
 

@@ -27,6 +27,10 @@ Um endereço sem `#`, como `fubegame.com/como-jogar`, cai no `404.html`, que lev
 
 A função `account` aceita chamadas do site desde 12 dez 2026 (CORS, versão 2; detalhes em `docs/cors-da-funcao-account.md`). Ela libera `http://localhost:5178`, `http://127.0.0.1:5178` e os endereços do segredo `SITE_ORIGINS` da função, que desde 13 dez 2026 tem `https://fubegame.com`, `https://www.fubegame.com` e `https://lucas-brites1.github.io`. Um endereço novo para o site precisa entrar nesse segredo.
 
+**País da conta** (migração `009_pais`, 14 dez 2026): o cadastro tem o campo País, com "Prefiro não dizer". O país é o código de duas letras da ISO 3166-1 (BR, PT…) ou nulo, e os nomes saem do navegador na língua do site, sem lista para baixar. A função `account` ainda só guarda o nome da conta nova, então o site manda o país também por `set_country`, logo depois do cadastro e com a sessão nova. Quem já tem conta troca o país em `#/conta`, aberta pelo botão "Trocar o país" no próprio perfil. A bandeira aparece ao lado do nome no ranking, nos jogadores, no perfil, no placar do mapa, no topo do ranking do início e no próprio campo País. Quem escolheu "Prefiro não dizer" fica sem bandeira.
+
+**Bandeiras**: `img/bandeiras/` tem as 249 bandeiras 4×3 dos países da ISO 3166-1, do pacote [flag-icons](https://github.com/lipis/flag-icons) 7.8.0 (licença MIT, Copyright (c) 2013 Panayiotis Lipiridis; o texto vai em `img/bandeiras/LICENSE`). Cada uma entra como `<img>` com tamanho fixo e `loading="lazy"`, sem o CSS do pacote. Para refazer a pasta, rode `python -I ferramentas/bandeiras.py <pasta do flag-icons>`. Ele copia só as de `iso: true` (deixa de fora `xk`, `eu`, `un`, a genérica `xx` e as regiões), tira comentários e espaços e arredonda os caminhos para 2 casas, e o desenho continua igual pixel a pixel. As maiores são `rs.svg` (175 KB, 48 KB com gzip) e `bo.svg` (98 KB). O endereço da pasta fica em `bandeiras`, em `js/config.js`; vazio desliga as bandeiras.
+
 ## Antes de publicar
 
 - **A arte dos mapas é dos mapeadores e artistas**, não do Fube. Ela está aqui para o site rodar localmente com cara de verdade. Antes de pôr o site na internet, revise os direitos ou troque por artes liberadas (o site cai na capa desenhada se `img/mapas` não tiver o arquivo).
@@ -40,7 +44,7 @@ O `.zip` do jogo fica nas Releases deste repositório. O botão de download sai 
 2. A API do GitHub, se o arquivo não carregar.
 3. O link fixo da release, montado com a tag e o nome do arquivo de `download` em `js/config.js`, se a API também falhar (aí o botão aparece sem o tamanho).
 
-Para uma versão nova: crie a release com o `.zip`, troque a tag e o nome do arquivo em `config.js` e atualize `data/versao.json` (hoje FB1.2).
+Para uma versão nova: crie a release com o `.zip`, troque a tag e o nome do arquivo em `config.js` e atualize `data/versao.json` (hoje FB1.3).
 
 Antes de subir um `.zip`, passe o antivírus do Windows nele (`MpCmdRun.exe -Scan -ScanType 3 -File <zip>`). A página de download avisa sobre o SmartScreen, porque o jogo ainda não é assinado.
 
@@ -92,7 +96,7 @@ js/capturas.js      as capturas do jogo que já existem em cada língua (gerado 
 js/telas-do-jogo.js as fotos que passam no topo do início, em ordem (trocar uma foto: ver o comentário do arquivo)
 js/paginas/*.js     uma página por arquivo
 js/pista.js         a pista de 4 cubos em canvas (treino do Como jogar)
-js/cubo3d.js        segurar e arrastar para girar o cubo 3D da conta
+js/paises.js        país da conta: a lista ISO, os nomes do navegador (Intl.DisplayNames), o campo País e a bandeira
 js/pecas.js         peças repetidas: cabeçalho com arte, cartão de mapa, recorde
 js/api.js           dados: Supabase e a release do download
 js/conteudo.js      notícias e changelog
@@ -102,9 +106,10 @@ data/versao.json    a versão do jogo que o botão de download oferece (ver "Dow
 404.html            leva um endereço sem # para a rota certa (ver "Rodar")
 img/mapas/          arte dos mapas (ver "Antes de publicar")
 img/jogo/           capturas do jogo (1600, -p 800, -d detalhe, -q 900×900 e -qp 540×540 para as faces do cubo); img/jogo/<cod>/ nas outras línguas
+img/bandeiras/      bandeiras dos países (flag-icons 7.8.0, MIT; ver "País da conta")
 img/fundo-cubos.svg o fundo de cubos coloridos (gerado por ferramentas/fundo-cubos.mjs)
 fonts/              Chakra Petch e Barlow (.ttf de origem e o recorte .woff2 que o site usa), mais Noto Sans e Noto Sans SC para russo e chinês (licença OFL)
-ferramentas/        mapas.mjs (lista de mapas, pack inicial e arte, do library.json), icones.mjs (gera os ícones do site a partir dos do jogo, no sprite do index.html), idiomas.mjs (confere as traduções), capturas-jogo.mjs (gera as imagens do jogo por língua), capturas.mjs (lista as capturas por língua), fontes-latim.py (recorta Chakra Petch e Barlow), fontes-idiomas.py (recorta as fontes Noto) e fundo-cubos.mjs (gera o fundo)
+ferramentas/        mapas.mjs (lista de mapas, pack inicial e arte, do library.json), icones.mjs (gera os ícones do site a partir dos do jogo, no sprite do index.html), idiomas.mjs (confere as traduções), capturas-jogo.mjs (gera as imagens do jogo por língua), capturas.mjs (lista as capturas por língua), fontes-latim.py (recorta Chakra Petch e Barlow), fontes-idiomas.py (recorta as fontes Noto), fundo-cubos.mjs (gera o fundo) e bandeiras.py (copia as bandeiras do flag-icons)
 capturas/           capturas das páginas (desktop e celular; antigas/ = antes do redesenho)
 PRODUCT.md          para quem é o site e o que ele promete
 DESIGN.md           o sistema visual (cores, tipos, peças)

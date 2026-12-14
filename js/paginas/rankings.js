@@ -2,6 +2,7 @@ import { html, raw, th, icone, n0, pct, avatar, params, qs, glifoCubo } from "..
 import { t, tp } from "../i18n.js";
 import * as api from "../api.js";
 import { cabecalho, setDeCapa } from "../pecas.js";
+import { bandeira } from "../paises.js";
 
 const POR_PAG = 50;
 
@@ -42,7 +43,7 @@ export default async function rankings(el, { busca }) {
         <thead><tr><th>#</th><th>${t("Jogador")}</th><th class="d">${t("Precisão")}</th><th class="d some-cel">${t("Recordes")}</th><th class="d">FP</th></tr></thead>
         <tbody>${fatia.map((j) => html`<tr class="linha ${j.nome.toLowerCase() === eu ? "eu" : ""}" data-href="#/jogador/${encodeURIComponent(j.nome)}">
           <td class="pos num ${j.rank <= 3 ? "top" : ""}">#${j.rank}</td>
-          <td><a class="jog" href="#/jogador/${encodeURIComponent(j.nome)}">${avatar(j.nome, 30)}${j.nome}</a></td>
+          <td><a class="jog" href="#/jogador/${encodeURIComponent(j.nome)}">${avatar(j.nome, 30)}${bandeira(j.pais)}${j.nome}</a></td>
           <td class="d num">${pct(j.precisao)}</td>
           <td class="d num fraco some-cel">${n0(j.recordes)}</td>
           <td class="d forte num">${n0(j.fp)}</td>

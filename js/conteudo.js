@@ -102,6 +102,14 @@ export const NOTICIAS = [
 
 export const CHANGELOG = [
   {
+    data: "2026-12-14", build: k("País na conta e telas revistas"), itens: [
+      ["novo", k("País na conta: o cadastro, no jogo e no site, pergunta o país, com a opção Prefiro não dizer. A bandeira aparece ao lado do nome no ranking e nas salas.")],
+      ["novo", k("Segure F1 para ver as teclas da tela, cada uma perto do que ela faz. Um toque no F1 continua abrindo os Ajustes.")],
+      ["melhorou", k("Partida: pontos, combo, precisão e FP ficam numa coluna à direita da pista, e o tempo e a vida viram barras finas nas bordas dela.")],
+      ["melhorou", k("Pausa: o fundo é a imagem do próprio mapa.")],
+    ],
+  },
+  {
     data: "2026-12-14", build: k("Barra, julgamentos e tela"), itens: [
       ["melhorou", k("Julgamentos com nomes novos, em inglês nas 5 línguas: FLAWLESS, PERFECT, GREAT, GOOD, OKAY e MISS. Antes eram PERFEITO, ÓTIMO, BOM, OK, RUIM e ERROU. Janelas, pontos e precisão não mudaram.")],
       ["melhorou", k("O julgamento aparece grande na pista, escrito em cubinhos na cor do julgamento, e troca a cada toque.")],

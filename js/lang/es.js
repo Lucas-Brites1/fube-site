@@ -292,15 +292,12 @@ export default {
   "O nome aparece no X1 e nos placares dos mapas": "Tu nombre aparece en X1 y en las puntuaciones de los mapas",
   "Usuário ou e-mail": "Usuario o correo",
   "Senha": "Contraseña",
-  "Não tem conta?": "¿No tienes cuenta?",
   "Nome de usuário": "Nombre de usuario",
   "E-mail": "Correo",
   "8 ou mais caracteres": "8 caracteres o más",
-  "Já tem conta?": "¿Ya tienes cuenta?",
   "Enviando…": "Enviando…",
   "Pronto, {0}!": "¡Listo, {0}!",
   "Nome livre.": "Nombre disponible.",
-  "{0} ou arrastar gira o cubo entre Entrar e Criar conta, como no jogo.": "{0} o arrastrar gira el cubo entre Entrar y Crear cuenta, como en el juego.",
 
   // js/paginas/inicio.js
   "Baixar para Windows": "Descargar para Windows",
@@ -481,7 +478,7 @@ export default {
   "abrir": "abrir",
   "fechar": "cerrar",
   // lançamento do FB1.0 (13 dez): download pelas Releases, pack inicial e aviso do SmartScreen
-  "FB1.2 · Fube Beta 1.2": "FB1.2 · Fube Beta 1.2",
+  "FB1.3 · Fube Beta 1.3": "FB1.3 · Fube Beta 1.3",
   "Ainda não disponível": "Todavía no disponible",
   "Se o Windows avisar": "Si Windows te avisa",
   "O .zip traz o jogo como o Unity gera, sem instalador e sem nada empacotado. Cada versão passa pelo antivírus do Windows antes de ser publicada.": "El .zip trae el juego tal como lo genera Unity, sin instalador y sin nada empaquetado. Cada versión pasa por el antivirus de Windows antes de publicarse.",
@@ -528,6 +525,12 @@ export default {
   "A cada 8 compassos as colunas giram um passo.": "Cada 8 compases las columnas giran un paso.",
   "A música toca a 1,5× com o mesmo tom.": "La música suena a 1,5× con el mismo tono.",
   "Um erro e o cubo quebra.": "Un fallo y el cubo se rompe.",
+  // FB1.3 (14 dez): país na conta, F1 com as teclas, coluna da partida e fundo da pausa
+  "País na conta e telas revistas": "País en la cuenta y pantallas revisadas",
+  "País na conta: o cadastro, no jogo e no site, pergunta o país, com a opção Prefiro não dizer. A bandeira aparece ao lado do nome no ranking e nas salas.": "País en la cuenta: el registro, en el juego y en el sitio, pide el país, con la opción Prefiero no decirlo. La bandera aparece junto al nombre en la clasificación y en las salas.",
+  "Segure F1 para ver as teclas da tela, cada uma perto do que ela faz. Um toque no F1 continua abrindo os Ajustes.": "Mantén F1 para ver las teclas de la pantalla, cada una junto a lo que hace. Un toque en F1 sigue abriendo los Ajustes.",
+  "Partida: pontos, combo, precisão e FP ficam numa coluna à direita da pista, e o tempo e a vida viram barras finas nas bordas dela.": "Partida: puntos, combo, precisión y FP quedan en una columna a la derecha de la pista, y el tiempo y la vida pasan a ser barras finas en sus bordes.",
+  "Pausa: o fundo é a imagem do próprio mapa.": "Pausa: el fondo es la imagen del propio mapa.",
   // FB1.2 (14 dez): barra da seleção, nomes novos de julgamento e Ajustes > Tela
   "Barra, julgamentos e tela": "Barra, juicios y pantalla",
   "Julgamentos com nomes novos, em inglês nas 5 línguas: FLAWLESS, PERFECT, GREAT, GOOD, OKAY e MISS. Antes eram PERFEITO, ÓTIMO, BOM, OK, RUIM e ERROU. Janelas, pontos e precisão não mudaram.": "Los juicios tienen nombres nuevos, en inglés en los 5 idiomas: FLAWLESS, PERFECT, GREAT, GOOD, OKAY y MISS. Antes eran PERFECTO, GENIAL, BIEN, OK, MAL y FALLO. Las ventanas, los puntos y la precisión no cambiaron.",
@@ -626,4 +629,20 @@ export default {
   "Pausar": "Pausar",
   "Ver os jogadores": "Ver jugadores",
   "No menu inicial, ← → troca entre Um jogador, Multijogador, Ranking, Online, Mapas, Ajustes e Perfil.": "En el menú principal, ← → cambia entre Un jugador, Multijugador, Clasificación, En línea, Mapas, Ajustes y Perfil.",
+  // campo País no cadastro e na conta (14/12/2026)
+  "País": "País",
+  "Prefiro não dizer": "Prefiero no decirlo",
+  "Mostrar a lista de países": "Mostrar la lista de países",
+  "Nenhum país com esse nome.": "Ningún país con ese nombre.",
+  "O país fica público no seu perfil, e dá para trocar depois.": "El país queda público en tu perfil, y puedes cambiarlo después.",
+  "O país fica público no seu perfil.": "El país queda público en tu perfil.",
+  "A tela de login do Fube, com Entrar na face de um cubo": "La pantalla de inicio de sesión de Fube, con Entrar en la cara de un cubo",
+  "{0} troca entre Entrar e Criar conta, aqui e no jogo.": "{0} cambia entre Entrar y Crear cuenta, aquí y en el juego.",
+  "A conta foi criada, mas o país não foi salvo. Escolha de novo em Trocar o país, no seu perfil.": "La cuenta se creó, pero el país no se guardó. Elígelo de nuevo en Cambiar el país, en tu perfil.",
+  "Salvando…": "Guardando…",
+  "País salvo.": "País guardado.",
+  "A sessão venceu. Saia e entre de novo para trocar o país.": "La sesión caducó. Cierra sesión y vuelve a entrar para cambiar el país.",
+  "Não deu para salvar o país. Confira a internet e tente de novo.": "No se pudo guardar el país. Revisa tu conexión a internet e inténtalo de nuevo.",
+  "Não deu para ler o país da conta.": "No se pudo leer el país de la cuenta.",
+  "Trocar o país": "Cambiar el país",
 };

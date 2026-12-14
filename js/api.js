@@ -123,7 +123,7 @@ async function rpc(nome, corpo = {}, token = null) {
   const h = { apikey: CONFIG.supabaseKey, "Content-Type": "application/json" };
   if (token) h.Authorization = "Bearer " + token;
   const r = await pedir(`${CONFIG.supabaseUrl}/rest/v1/rpc/${nome}`, { method: "POST", headers: h, body: JSON.stringify(corpo) });
-  if (!r.ok) throw new Error(`rpc ${nome}: ${r.status}`);
+  if (!r.ok) throw Object.assign(new Error(`rpc ${nome}: ${r.status}`), { status: r.status });
   return r.json();
 }
 
@@ -173,7 +173,8 @@ function contarNotas(jogadas) {
   return n;
 }
 
-const jogadorDaLista = (p) => ({ nome: p.name, rank: p.pos || 0, fp: Number(p.fp) || 0, precisao: Number(p.acc) || 0, recordes: p.plays || 0 });
+// pais: o código de duas letras do país da conta (migração 009_pais), ou "" para quem não disse
+const jogadorDaLista = (p) => ({ nome: p.name, pais: p.country || "", rank: p.pos || 0, fp: Number(p.fp) || 0, precisao: Number(p.acc) || 0, recordes: p.plays || 0 });
 
 async function listaRanking(limite = LIMITE_RANKING) {
   const r = await rpc("fube_ranking", { p_limit: limite });
@@ -191,19 +192,19 @@ export async function buscarJogadores(q) {
   q = (q || "").trim();
   const limpo = q.replace(/[^A-Za-z0-9 _-]/g, "");
   const [perfis, rk] = await Promise.all([
-    rest(`profiles?select=username,joined_at&order=joined_at.desc&limit=60` + (limpo ? `&username=ilike.*${encodeURIComponent(limpo)}*` : "")),
+    rest(`profiles?select=username,joined_at,country&order=joined_at.desc&limit=60` + (limpo ? `&username=ilike.*${encodeURIComponent(limpo)}*` : "")),
     listaRanking().catch(() => ({ lista: [] })),
   ]);
   // posição, FP e precisão vêm do ranking (quem já tem recorde); quem não tem fica com o nome e a data da conta
   const noRanking = new Map(rk.lista.map((j) => [j.nome.toLowerCase(), j]));
   return perfis
-    .map((p) => ({ nome: p.username, fp: 0, precisao: 0, rank: 0, ...noRanking.get(p.username.toLowerCase()), entrou: Date.parse(p.joined_at) || 0 }))
+    .map((p) => ({ nome: p.username, fp: 0, precisao: 0, rank: 0, ...noRanking.get(p.username.toLowerCase()), pais: p.country || "", entrou: Date.parse(p.joined_at) || 0 }))
     .sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9));
 }
 
 /** Perfil (melhores e recentes) ou null. */
 export async function perfil(nome) {
-  const achados = await rest(`profiles?select=id,username,joined_at&username=ilike.${encodeURIComponent(nome)}&limit=5`);
+  const achados = await rest(`profiles?select=id,username,joined_at,country&username=ilike.${encodeURIComponent(nome)}&limit=5`);
   const p = achados.find((x) => x.username.toLowerCase() === String(nome).toLowerCase());
   if (!p) return null;
   const [linhas, rk] = await Promise.all([
@@ -215,6 +216,7 @@ export async function perfil(nome) {
   const daLista = rk.lista.find((j) => j.nome.toLowerCase() === p.username.toLowerCase());
   return {
     nome: p.username,
+    pais: p.country || "",
     entrou: Date.parse(p.joined_at) || 0,
     rank: daLista ? daLista.rank : 0,
     jogadores: rk.total,
@@ -231,7 +233,7 @@ export async function perfil(nome) {
 
 /** Placar de uma dificuldade: o melhor recorde de cada jogador, do maior FP para o menor. */
 export async function placar(set, dif) {
-  const linhas = await rest(`fube_bests?select=${CAMPOS},profiles(username)&beatmap_id=eq.${dif.id}&order=fp.desc&limit=100`);
+  const linhas = await rest(`fube_bests?select=${CAMPOS},profiles(username,country)&beatmap_id=eq.${dif.id}&order=fp.desc&limit=100`);
   // a mesma pessoa pode ter dois arquivos da mesma dificuldade (um editado, por exemplo): fica o de maior FP
   const vistos = new Set();
   const lista = [];
@@ -239,7 +241,7 @@ export async function placar(set, dif) {
     const nome = b.profiles?.username;
     if (!nome || vistos.has(nome)) continue;
     vistos.add(nome);
-    lista.push({ ...jogadaDb(b, nome), rank: lista.length + 1 });
+    lista.push({ ...jogadaDb(b, nome), pais: b.profiles?.country || "", rank: lista.length + 1 });
   }
   return lista.slice(0, 50);
 }
@@ -384,7 +386,12 @@ export async function entrar(login, senha) {
   return { ok: true };
 }
 
-export async function criarConta(nome, email, senha) {
+/**
+ * Cria a conta. pais é o código de duas letras ou "" (Prefiro não dizer). A função "account" ainda só guarda o nome
+ * (user_metadata.username), então o país vai também por set_country logo depois, com a sessão nova. Se essa segunda
+ * chamada falhar, a conta fica criada sem país e a resposta traz paisSalvo: false.
+ */
+export async function criarConta(nome, email, senha, pais = "") {
   nome = nome.trim();
   email = email.trim();
   const u = problemaNome(nome);
@@ -393,10 +400,57 @@ export async function criarConta(nome, email, senha) {
   if (e) return { ok: false, erro: e, campo: "email" };
   const p = problemaSenha(senha);
   if (p) return { ok: false, erro: p, campo: "password" };
-  const r = await conta({ action: "register", username: nome, email, password: senha });
+  const corpo = { action: "register", username: nome, email, password: senha };
+  if (pais) corpo.country = pais; // para quando a função passar o país adiante (options.data.country)
+  const r = await conta(corpo);
   if (!r.ok) return r;
   guardarSessao({ modo: "online", nome, access: r.d.access_token, refresh: r.d.refresh_token, desde: Date.now() });
-  return { ok: true };
+  let paisSalvo = true;
+  if (pais) {
+    try { await rpc("set_country", { p_country: pais }, r.d.access_token); } catch { paisSalvo = false; }
+  }
+  return { ok: true, paisSalvo };
+}
+
+// O token da sessão vale uma hora. Quando ele vence, o servidor responde 401: pega um novo com o refresh_token e tenta de novo.
+async function renovarSessao(s) {
+  const r = await pedir(`${CONFIG.supabaseUrl}/auth/v1/token?grant_type=refresh_token`, {
+    method: "POST",
+    headers: { apikey: CONFIG.supabaseKey, "Content-Type": "application/json" },
+    body: JSON.stringify({ refresh_token: s.refresh }),
+  });
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok || !d.access_token) return null;
+  const nova = { ...s, access: d.access_token, refresh: d.refresh_token || s.refresh };
+  guardarSessao(nova);
+  return nova;
+}
+
+async function comSessao(fazer) {
+  let s = sessao();
+  if (!s) throw Object.assign(new Error("sem sessão"), { status: 401 });
+  try {
+    return await fazer(s.access);
+  } catch (e) {
+    if (e.status !== 401) throw e;
+    s = await renovarSessao(s);
+    if (!s) throw e;
+    return fazer(s.access);
+  }
+}
+
+/** O país da conta de quem entrou ("" sem país). */
+export async function meuPais() {
+  const s = sessao();
+  if (!s) return "";
+  const achados = await rest(`profiles?select=username,country&username=ilike.${encodeURIComponent(s.nome)}&limit=5`);
+  return achados.find((x) => x.username.toLowerCase() === s.nome.toLowerCase())?.country || "";
+}
+
+/** Troca o país da conta de quem entrou ("" tira). Devolve o país gravado; erro com status 401 se a sessão não vale mais. */
+export async function salvarPais(pais) {
+  const r = await comSessao((token) => rpc("set_country", { p_country: pais || null }, token));
+  return r?.country || "";
 }
 
 /** Cartão do jogador logado (para a barra de cima). */

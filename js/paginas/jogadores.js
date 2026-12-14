@@ -2,6 +2,7 @@ import { html, raw, icone, n0, pct, avatar, ha, params, qs, debounce, glifoCubo 
 import { t, tp } from "../i18n.js";
 import * as api from "../api.js";
 import { cabecalho, setDeCapa } from "../pecas.js";
+import { bandeira } from "../paises.js";
 
 export default async function jogadores(el, { busca }) {
   document.title = t("Jogadores do Fube");
@@ -35,7 +36,7 @@ export default async function jogadores(el, { busca }) {
         <thead><tr><th>#</th><th>${t("Jogador")}</th><th class="d">${t("Precisão")}</th><th class="d some-cel">${t("Recordes")}</th><th class="d some-cel">${t("Entrou")}</th><th class="d">FP</th></tr></thead>
         <tbody>${lista.slice(0, 60).map((j) => html`<tr class="linha" data-href="#/jogador/${encodeURIComponent(j.nome)}">
           <td class="pos num ${j.rank && j.rank <= 3 ? "top" : ""}">${j.rank ? "#" + n0(j.rank) : "—"}</td>
-          <td><a class="jog" href="#/jogador/${encodeURIComponent(j.nome)}">${avatar(j.nome, 30)}${j.nome}${j.online ? html`<i class="luzinha" title="${t("online agora")}"></i>` : ""}</a></td>
+          <td><a class="jog" href="#/jogador/${encodeURIComponent(j.nome)}">${avatar(j.nome, 30)}${bandeira(j.pais)}${j.nome}${j.online ? html`<i class="luzinha" title="${t("online agora")}"></i>` : ""}</a></td>
           <td class="d num">${j.precisao ? pct(j.precisao) : "—"}</td>
           <td class="d num fraco some-cel">${j.recordes ? n0(j.recordes) : "—"}</td>
           <td class="d fraco some-cel">${j.entrou ? ha(j.entrou, agora) : "—"}</td>

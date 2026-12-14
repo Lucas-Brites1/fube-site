@@ -17,7 +17,7 @@ export default async function baixar(el) {
   let packMB = 0;
   try { packMB = (await (await fetch(CONFIG.pack)).json()).tamanhoMB || 0; } catch { /* sem o tamanho */ }
   const gb = packMB ? n1(packMB / 1024) : "";
-  // "Fube Beta 1.2 · 14 dez 2026 · Fube-FB1.2-Windows.zip"
+  // "Fube Beta 1.3 · 14 dez 2026 · Fube-FB1.3-Windows.zip"
   const linha = [html`<a href="#/changelog">${rel?.nome || t(dl.versao)}</a>`, rel?.quando ? data(rel.quando) : "", arquivo].filter(Boolean);
   const espaco = [rel?.extraido ? t("{0} para o jogo", `${n0(Math.round(rel.extraido / 1048576))} MB`) : "", gb ? t("cerca de {0} GB com o pack inicial", gb) : ""].filter(Boolean).join(", ");
 

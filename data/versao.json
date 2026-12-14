@@ -1,12 +1,12 @@
 {
-  "versao": "FB1.2",
-  "nome": "Fube Beta 1.2",
-  "arquivo": "Fube-FB1.2-Windows.zip",
-  "url": "https://github.com/Lucas-Brites1/fube-site/releases/download/FB1.2/Fube-FB1.2-Windows.zip",
-  "tamanho": 41385179,
-  "sha256": "01ccd989e94a6fe5fab3730d8214bd55873fb05d8c4a63b200ee017bf1a31172",
+  "versao": "FB1.3",
+  "nome": "Fube Beta 1.3",
+  "arquivo": "Fube-FB1.3-Windows.zip",
+  "url": "https://github.com/Lucas-Brites1/fube-site/releases/download/FB1.3/Fube-FB1.3-Windows.zip",
+  "tamanho": 41887875,
+  "sha256": "ec15dbaf573650dea58e7f7fa2590d30047c2a6188e7e3f27f0fcef935569153",
   "exe": "Fube.exe",
-  "notas": "https://github.com/Lucas-Brites1/fube-site/releases/tag/FB1.2",
-  "data": "2026-12-14T03:44:32Z",
-  "extraido": 107949888
+  "notas": "https://github.com/Lucas-Brites1/fube-site/releases/tag/FB1.3",
+  "data": "2026-12-14T18:12:08Z",
+  "extraido": 111649731
 }

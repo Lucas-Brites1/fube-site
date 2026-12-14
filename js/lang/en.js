@@ -292,15 +292,12 @@ export default {
   "O nome aparece no X1 e nos placares dos mapas": "Your name shows up in X1 and on map leaderboards",
   "Usuário ou e-mail": "Username or email",
   "Senha": "Password",
-  "Não tem conta?": "No account?",
   "Nome de usuário": "Username",
   "E-mail": "Email",
   "8 ou mais caracteres": "8+ characters",
-  "Já tem conta?": "Have an account?",
   "Enviando…": "Sending…",
   "Pronto, {0}!": "You're in, {0}!",
   "Nome livre.": "Username available.",
-  "{0} ou arrastar gira o cubo entre Entrar e Criar conta, como no jogo.": "{0} or dragging turns the cube between Sign in and Create account, as in the game.",
 
   // js/paginas/inicio.js
   "Baixar para Windows": "Download for Windows",
@@ -481,7 +478,7 @@ export default {
   "abrir": "open",
   "fechar": "close",
   // lançamento do FB1.0 (13 dez): download pelas Releases, pack inicial e aviso do SmartScreen
-  "FB1.2 · Fube Beta 1.2": "FB1.2 · Fube Beta 1.2",
+  "FB1.3 · Fube Beta 1.3": "FB1.3 · Fube Beta 1.3",
   "Ainda não disponível": "Not available yet",
   "Se o Windows avisar": "If Windows warns you",
   "O .zip traz o jogo como o Unity gera, sem instalador e sem nada empacotado. Cada versão passa pelo antivírus do Windows antes de ser publicada.": "The .zip holds the game exactly as Unity builds it, with no installer and nothing packed. Every version is scanned by Windows' antivirus before it's published.",
@@ -528,6 +525,12 @@ export default {
   "A cada 8 compassos as colunas giram um passo.": "Every 8 bars the columns rotate one step.",
   "A música toca a 1,5× com o mesmo tom.": "The music plays at 1.5× with the same pitch.",
   "Um erro e o cubo quebra.": "One miss and the cube breaks.",
+  // FB1.3 (14 dez): país na conta, F1 com as teclas, coluna da partida e fundo da pausa
+  "País na conta e telas revistas": "Country on your account and reworked screens",
+  "País na conta: o cadastro, no jogo e no site, pergunta o país, com a opção Prefiro não dizer. A bandeira aparece ao lado do nome no ranking e nas salas.": "Country on your account: signing up, in the game or on the site, asks for your country, with a Prefer not to say option. The flag shows next to your name in the rankings and in rooms.",
+  "Segure F1 para ver as teclas da tela, cada uma perto do que ela faz. Um toque no F1 continua abrindo os Ajustes.": "Hold F1 to see the keys of the screen, each one next to what it does. A tap on F1 still opens Settings.",
+  "Partida: pontos, combo, precisão e FP ficam numa coluna à direita da pista, e o tempo e a vida viram barras finas nas bordas dela.": "Gameplay: score, combo, accuracy and FP sit in a column to the right of the playfield, and time and health became thin bars on its edges.",
+  "Pausa: o fundo é a imagem do próprio mapa.": "Pause: the background is the map's own image.",
   // FB1.2 (14 dez): barra da seleção, nomes novos de julgamento e Ajustes > Tela
   "Barra, julgamentos e tela": "Bar, judgments and display",
   "Julgamentos com nomes novos, em inglês nas 5 línguas: FLAWLESS, PERFECT, GREAT, GOOD, OKAY e MISS. Antes eram PERFEITO, ÓTIMO, BOM, OK, RUIM e ERROU. Janelas, pontos e precisão não mudaram.": "Judgments have new names, in English in all 5 languages: FLAWLESS, PERFECT, GREAT, GOOD, OKAY and MISS. They used to be PERFECT, GREAT, GOOD, OK, BAD and MISS, so PERFECT is now the second-best judgment. Windows, points and accuracy didn't change.",
@@ -626,4 +629,20 @@ export default {
   "Pausar": "Pause",
   "Ver os jogadores": "See players",
   "No menu inicial, ← → troca entre Um jogador, Multijogador, Ranking, Online, Mapas, Ajustes e Perfil.": "In the main menu, ← → switches between Solo, Multiplayer, Rankings, Online, Maps, Settings and Profile.",
+  // campo País no cadastro e na conta (14/12/2026)
+  "País": "Country",
+  "Prefiro não dizer": "Prefer not to say",
+  "Mostrar a lista de países": "Show the list of countries",
+  "Nenhum país com esse nome.": "No country with that name.",
+  "O país fica público no seu perfil, e dá para trocar depois.": "Your country is public on your profile, and you can change it later.",
+  "O país fica público no seu perfil.": "Your country is public on your profile.",
+  "A tela de login do Fube, com Entrar na face de um cubo": "The Fube sign-in screen, with Sign in on one face of a cube",
+  "{0} troca entre Entrar e Criar conta, aqui e no jogo.": "{0} switches between Sign in and Create account, here and in the game.",
+  "A conta foi criada, mas o país não foi salvo. Escolha de novo em Trocar o país, no seu perfil.": "Your account was created, but the country wasn't saved. Pick it again with Change country on your profile.",
+  "Salvando…": "Saving…",
+  "País salvo.": "Country saved.",
+  "A sessão venceu. Saia e entre de novo para trocar o país.": "Your session expired. Sign out and sign in again to change the country.",
+  "Não deu para salvar o país. Confira a internet e tente de novo.": "Couldn't save the country. Check your internet and try again.",
+  "Não deu para ler o país da conta.": "Couldn't load your account's country.",
+  "Trocar o país": "Change country",
 };

@@ -292,15 +292,12 @@ export default {
   "O nome aparece no X1 e nos placares dos mapas": "Ваше имя видно в X1 и в таблицах рекордов карт",
   "Usuário ou e-mail": "Имя пользователя или e-mail",
   "Senha": "Пароль",
-  "Não tem conta?": "Нет аккаунта?",
   "Nome de usuário": "Имя пользователя",
   "E-mail": "E-mail",
   "8 ou mais caracteres": "от 8 символов",
-  "Já tem conta?": "Уже есть аккаунт?",
   "Enviando…": "Отправка…",
   "Pronto, {0}!": "Готово, {0}!",
   "Nome livre.": "Имя свободно.",
-  "{0} ou arrastar gira o cubo entre Entrar e Criar conta, como no jogo.": "{0} или перетаскивание поворачивает куб между «Войти» и «Создать аккаунт», как в игре.",
 
   // js/paginas/inicio.js
   "Baixar para Windows": "Скачать для Windows",
@@ -481,7 +478,7 @@ export default {
   "abrir": "открыть",
   "fechar": "закрыть",
   // lançamento do FB1.0 (13 dez): download pelas Releases, pack inicial e aviso do SmartScreen
-  "FB1.2 · Fube Beta 1.2": "FB1.2 · Fube Beta 1.2",
+  "FB1.3 · Fube Beta 1.3": "FB1.3 · Fube Beta 1.3",
   "Ainda não disponível": "Пока недоступно",
   "Se o Windows avisar": "Если Windows предупредит",
   "O .zip traz o jogo como o Unity gera, sem instalador e sem nada empacotado. Cada versão passa pelo antivírus do Windows antes de ser publicada.": "В .zip — игра в том виде, в каком её собирает Unity: без установщика и без упаковщиков. Каждую версию перед публикацией проверяет антивирус Windows.",
@@ -528,6 +525,12 @@ export default {
   "A cada 8 compassos as colunas giram um passo.": "Каждые 8 тактов колонки поворачиваются на шаг.",
   "A música toca a 1,5× com o mesmo tom.": "Музыка играет в 1,5 раза быстрее, тон тот же.",
   "Um erro e o cubo quebra.": "Одна ошибка, и куб разбит.",
+  // FB1.3 (14 dez): país na conta, F1 com as teclas, coluna da partida e fundo da pausa
+  "País na conta e telas revistas": "Страна в аккаунте и обновлённые экраны",
+  "País na conta: o cadastro, no jogo e no site, pergunta o país, com a opção Prefiro não dizer. A bandeira aparece ao lado do nome no ranking e nas salas.": "Страна в аккаунте: при регистрации в игре и на сайте спрашивается страна, можно выбрать «Не указывать». Флаг стоит рядом с именем в рейтинге и в комнатах.",
+  "Segure F1 para ver as teclas da tela, cada uma perto do que ela faz. Um toque no F1 continua abrindo os Ajustes.": "Удерживайте F1, чтобы увидеть клавиши экрана, каждая рядом с тем, что она делает. Короткое нажатие F1 по-прежнему открывает настройки.",
+  "Partida: pontos, combo, precisão e FP ficam numa coluna à direita da pista, e o tempo e a vida viram barras finas nas bordas dela.": "Игра: очки, комбо, точность и FP стоят в столбце справа от дорожки, а время и здоровье стали тонкими полосами по её краям.",
+  "Pausa: o fundo é a imagem do próprio mapa.": "Пауза: фон — картинка самой карты.",
   // FB1.2 (14 dez): barra da seleção, nomes novos de julgamento e Ajustes > Tela
   "Barra, julgamentos e tela": "Barra, оценки попаданий и экран",
   "Julgamentos com nomes novos, em inglês nas 5 línguas: FLAWLESS, PERFECT, GREAT, GOOD, OKAY e MISS. Antes eram PERFEITO, ÓTIMO, BOM, OK, RUIM e ERROU. Janelas, pontos e precisão não mudaram.": "У оценок попаданий новые названия, на английском во всех 5 языках: FLAWLESS, PERFECT, GREAT, GOOD, OKAY и MISS. Раньше были ИДЕАЛЬНО, ОТЛИЧНО, ХОРОШО, НОРМ, ПЛОХО и ПРОМАХ. Окна, очки и точность не изменились.",
@@ -626,4 +629,20 @@ export default {
   "Pausar": "Пауза",
   "Ver os jogadores": "Список игроков",
   "No menu inicial, ← → troca entre Um jogador, Multijogador, Ranking, Online, Mapas, Ajustes e Perfil.": "В главном меню ← → переключают между «Соло», «Мультиплеер», «Рейтинг», «Онлайн», «Карты», «Настройки» и «Профиль».",
+  // campo País no cadastro e na conta (14/12/2026)
+  "País": "Страна",
+  "Prefiro não dizer": "Не указывать",
+  "Mostrar a lista de países": "Показать список стран",
+  "Nenhum país com esse nome.": "Нет страны с таким названием.",
+  "O país fica público no seu perfil, e dá para trocar depois.": "Страна видна всем в вашем профиле, и её можно поменять позже.",
+  "O país fica público no seu perfil.": "Страна видна всем в вашем профиле.",
+  "A tela de login do Fube, com Entrar na face de um cubo": "Экран входа в Fube: форма «Войти» на грани куба",
+  "{0} troca entre Entrar e Criar conta, aqui e no jogo.": "{0} переключает между «Войти» и «Создать аккаунт», здесь и в игре.",
+  "A conta foi criada, mas o país não foi salvo. Escolha de novo em Trocar o país, no seu perfil.": "Аккаунт создан, но страна не сохранилась. Выберите её снова через «Сменить страну» в профиле.",
+  "Salvando…": "Сохранение…",
+  "País salvo.": "Страна сохранена.",
+  "A sessão venceu. Saia e entre de novo para trocar o país.": "Сессия истекла. Выйдите и войдите снова, чтобы сменить страну.",
+  "Não deu para salvar o país. Confira a internet e tente de novo.": "Не удалось сохранить страну. Проверьте подключение к интернету и попробуйте ещё раз.",
+  "Não deu para ler o país da conta.": "Не удалось загрузить страну аккаунта.",
+  "Trocar o país": "Сменить страну",
 };

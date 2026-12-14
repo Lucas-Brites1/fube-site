@@ -18,12 +18,17 @@ export const CONFIG = {
   versao: "data/versao.json",
   download: {
     repo: "Lucas-Brites1/fube-site",
-    tag: "FB1.2",
-    arquivo: "Fube-FB1.2-Windows.zip",
+    tag: "FB1.3",
+    arquivo: "Fube-FB1.3-Windows.zip",
     // texto em pt-BR, traduzido na página (k marca a chave): ao trocar, ponha a tradução nova em js/lang/
-    versao: k("FB1.2 · Fube Beta 1.2"),
+    versao: k("FB1.3 · Fube Beta 1.3"),
     url: "",
   },
+
+  // Bandeiras ao lado do nome (ranking, perfil, jogadores, placares e o campo País): a pasta das imagens, uma por país
+  // em minúsculas (br.svg, pt.svg…). Vêm do flag-icons 7.8.0 (MIT, licença em img/bandeiras/LICENSE), copiadas por
+  // ferramentas/bandeiras.py. Vazio = sem bandeira, e o lugar dela fica sem nada.
+  bandeiras: "img/bandeiras/",
 
   // O pack inicial: os sets que o jogo oferece baixar (pelo mirror) na primeira vez que abre. Lista em data/pack-inicial.json.
   pack: "data/pack-inicial.json",

@@ -36,7 +36,7 @@ const ROTAS = [
   [/^rankings$/, rankings],
   [/^jogadores$/, jogadores],
   [/^jogador\/(.+)$/, perfil],
-  [/^(entrar|criar-conta)$/, conta],
+  [/^(entrar|criar-conta|conta)$/, conta],
   [/^noticias$/, noticias],
   [/^noticias\/([\w-]+)$/, noticia],
   [/^changelog$/, changelog],
@@ -58,9 +58,9 @@ function lerHash() {
 async function rotear(op = {}) {
   const { caminho, busca } = lerHash();
   const secao = caminho.split("/")[0];
-  // trocar entre Entrar e Criar conta só gira o cubo, sem refazer a página
-  if (!op.forcar && rotaAtual && /^(entrar|criar-conta)$/.test(caminho) && /^(entrar|criar-conta)$/.test(rotaAtual.caminho) && window.__girarConta) {
-    window.__girarConta(caminho);
+  // trocar entre Entrar e Criar conta só troca a aba, sem refazer a página
+  if (!op.forcar && rotaAtual && /^(entrar|criar-conta)$/.test(caminho) && /^(entrar|criar-conta)$/.test(rotaAtual.caminho) && window.__trocarConta) {
+    window.__trocarConta(caminho);
     rotaAtual = { caminho, busca };
     marcarNav(secao);
     return;
@@ -72,7 +72,7 @@ async function rotear(op = {}) {
     return;
   }
   window.__mesmaRota = null;
-  window.__girarConta = null;
+  window.__trocarConta = null;
   limpar?.();
   limpar = null;
   rotaAtual = { caminho, busca };

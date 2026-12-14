@@ -292,15 +292,12 @@ export default {
   "O nome aparece no X1 e nos placares dos mapas": "你的名字会出现在 X1 和谱面成绩榜中",
   "Usuário ou e-mail": "用户名或邮箱",
   "Senha": "密码",
-  "Não tem conta?": "还没有账号？",
   "Nome de usuário": "用户名",
   "E-mail": "邮箱",
   "8 ou mais caracteres": "至少 8 个字符",
-  "Já tem conta?": "已有账号？",
   "Enviando…": "提交中…",
   "Pronto, {0}!": "搞定，{0}！",
   "Nome livre.": "用户名可用。",
-  "{0} ou arrastar gira o cubo entre Entrar e Criar conta, como no jogo.": "{0} 或拖动，可在登录和注册之间旋转方块，和游戏里一样。",
 
   // js/paginas/inicio.js
   "Baixar para Windows": "下载 Windows 版",
@@ -481,7 +478,7 @@ export default {
   "abrir": "打开",
   "fechar": "关闭",
   // lançamento do FB1.0 (13 dez): download pelas Releases, pack inicial e aviso do SmartScreen
-  "FB1.2 · Fube Beta 1.2": "FB1.2 · Fube Beta 1.2",
+  "FB1.3 · Fube Beta 1.3": "FB1.3 · Fube Beta 1.3",
   "Ainda não disponível": "暂未提供",
   "Se o Windows avisar": "如果 Windows 发出警告",
   "O .zip traz o jogo como o Unity gera, sem instalador e sem nada empacotado. Cada versão passa pelo antivírus do Windows antes de ser publicada.": ".zip 里就是 Unity 生成的游戏本身，没有安装程序，也没有任何加壳。每个版本发布前都会用 Windows 自带的杀毒软件扫描。",
@@ -528,6 +525,12 @@ export default {
   "A cada 8 compassos as colunas giram um passo.": "每 8 小节，轨道转动一格。",
   "A música toca a 1,5× com o mesmo tom.": "音乐以 1.5× 速度播放，音调不变。",
   "Um erro e o cubo quebra.": "失误一次，方块就会碎掉。",
+  // FB1.3 (14 dez): país na conta, F1 com as teclas, coluna da partida e fundo da pausa
+  "País na conta e telas revistas": "账号国家/地区与界面调整",
+  "País na conta: o cadastro, no jogo e no site, pergunta o país, com a opção Prefiro não dizer. A bandeira aparece ao lado do nome no ranking e nas salas.": "账号国家/地区：在游戏或网站注册时会询问国家/地区，也可以选择不透露。排行榜和房间里的名字旁会显示旗帜。",
+  "Segure F1 para ver as teclas da tela, cada uma perto do que ela faz. Um toque no F1 continua abrindo os Ajustes.": "按住 F1 可查看当前界面的按键，每个按键显示在对应功能旁边。轻按 F1 仍会打开设置。",
+  "Partida: pontos, combo, precisão e FP ficam numa coluna à direita da pista, e o tempo e a vida viram barras finas nas bordas dela.": "对局：分数、连击、准确率和 FP 排成一列，位于轨道右侧；时间和血量变成轨道两侧的细条。",
+  "Pausa: o fundo é a imagem do próprio mapa.": "暂停：背景是谱面自己的图片。",
   // FB1.2 (14 dez): barra da seleção, nomes novos de julgamento e Ajustes > Tela
   "Barra, julgamentos e tela": "底栏、判定与显示",
   "Julgamentos com nomes novos, em inglês nas 5 línguas: FLAWLESS, PERFECT, GREAT, GOOD, OKAY e MISS. Antes eram PERFEITO, ÓTIMO, BOM, OK, RUIM e ERROU. Janelas, pontos e precisão não mudaram.": "判定改了新名字，5 种语言都用英文：FLAWLESS、PERFECT、GREAT、GOOD、OKAY 和 MISS。以前是完美、极佳、良好、一般、差和失误。判定区间、分数和准确率都没有变。",
@@ -626,4 +629,20 @@ export default {
   "Pausar": "暂停",
   "Ver os jogadores": "查看玩家",
   "No menu inicial, ← → troca entre Um jogador, Multijogador, Ranking, Online, Mapas, Ajustes e Perfil.": "在主菜单中，← → 在单人、多人、排行榜、在线、谱面、设置和个人资料之间切换。",
+  // campo País no cadastro e na conta (14/12/2026)
+  "País": "国家/地区",
+  "Prefiro não dizer": "不透露",
+  "Mostrar a lista de países": "显示国家/地区列表",
+  "Nenhum país com esse nome.": "没有这个名字的国家/地区。",
+  "O país fica público no seu perfil, e dá para trocar depois.": "国家/地区会公开显示在你的个人资料中，之后可以更改。",
+  "O país fica público no seu perfil.": "国家/地区会公开显示在你的个人资料中。",
+  "A tela de login do Fube, com Entrar na face de um cubo": "Fube 的登录界面，登录表单在方块的一面上",
+  "{0} troca entre Entrar e Criar conta, aqui e no jogo.": "{0} 在登录和注册之间切换，网站和游戏里都一样。",
+  "A conta foi criada, mas o país não foi salvo. Escolha de novo em Trocar o país, no seu perfil.": "账号已创建，但国家/地区没有保存。请在个人资料中点“更改国家/地区”重新选择。",
+  "Salvando…": "正在保存…",
+  "País salvo.": "国家/地区已保存。",
+  "A sessão venceu. Saia e entre de novo para trocar o país.": "登录已过期。请退出后重新登录，再更改国家/地区。",
+  "Não deu para salvar o país. Confira a internet e tente de novo.": "无法保存国家/地区。请检查网络后重试。",
+  "Não deu para ler o país da conta.": "无法读取账号的国家/地区。",
+  "Trocar o país": "更改国家/地区",
 };
