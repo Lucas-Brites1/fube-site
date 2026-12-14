@@ -27,7 +27,7 @@ export default async function conta(el, { args }) {
       <p>${t("A conta guarda seus recordes e coloca você no ranking online. Entre aqui ou no cubo de login do Fube, com a mesma conta.")}</p>
       <ul>
         <li>${icone("check")} ${t("Entre com o nome de usuário ou com o e-mail")}</li>
-        <li>${icone("check")} ${t("Sua posição e seus FP no ranking global")}</li>
+        <li>${icone("check")} ${t("Sua posição e o seu FP no ranking global")}</li>
         <li>${icone("check")} ${t("O nome aparece no X1 e nos placares dos mapas")}</li>
       </ul>
       <p class="conta-dica">${th("{0} ou arrastar gira o cubo entre Entrar e Criar conta, como no jogo.", tecla("F2"))}</p>

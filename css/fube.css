@@ -715,6 +715,10 @@ html:lang(ru) .tecla-cubo small { letter-spacing: .03em; } /* cirílico em caixa
 .tab-simples th { padding: 10px 12px; border-bottom: 1px solid var(--line-strong); text-align: left; color: var(--text-3); font: 600 13px var(--body); }
 .tab-simples td { padding: 10px 12px; border-bottom: 1px solid var(--line); color: #CDD3DE; }
 .tab-simples td b { font-family: var(--display); }
+/* tabela de cálculo do Como jogar: texto corrido em quatro colunas, rola de lado no celular em vez de espremer */
+.tab-calculo { min-width: 680px; font-size: 14px; }
+.tab-calculo td { vertical-align: top; line-height: 1.5; }
+.tab-calculo td:first-child { white-space: nowrap; }
 .calc { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 24px; align-items: center; padding: 22px; margin-top: 16px; }
 .calc label { display: grid; gap: 8px; color: var(--text-2); font: 600 14px var(--body); }
 .calc label + label { margin-top: 16px; }

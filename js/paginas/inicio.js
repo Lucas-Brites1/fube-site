@@ -105,7 +105,7 @@ export default async function inicio(el) {
       <section class="painel" aria-labelledby="tTop">
         <div class="painel-cab"><h2 id="tTop">${t("Topo do ranking")}</h2><a class="btn-txt" href="#/rankings">${t("Ranking")} ${icone("seta")}</a></div>
         <div class="top-lista">
-          ${top.length ? top.map((j) => html`<a href="#/jogador/${encodeURIComponent(j.nome)}"><span class="pos num">${j.rank}</span>${avatar(j.nome, 34)}<span style="min-width:0"><span class="nm">${j.nome}</span><span class="acc num">${pct(j.precisao)}</span></span><span class="val num">${n0(j.fp)} FP</span></a>`) : html`<p class="fraco" style="padding:18px">${t("Ninguém no ranking ainda. Os primeiros recordes feitos com conta entram aqui.")}</p>`}
+          ${top.length ? top.map((j) => html`<a href="#/jogador/${encodeURIComponent(j.nome)}"><span class="pos num">${j.rank}</span>${avatar(j.nome, 34)}<span style="min-width:0"><span class="nm">${j.nome}</span><span class="acc num">${pct(j.precisao)}</span></span><span class="val num">${n0(j.fp)} FP</span></a>`) : html`<p class="fraco" style="padding:18px">${t("Ninguém no ranking ainda. Quem fizer um recorde jogando com a conta aparece aqui.")}</p>`}
         </div>
       </section>
     </aside>

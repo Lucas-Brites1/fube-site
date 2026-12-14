@@ -8,7 +8,8 @@ const SECOES = [
   ["treino", k("Experimente aqui")],
   ["julgamentos", k("Julgamentos")],
   ["seguradas", k("Notas seguradas")],
-  ["notas", k("Notas e precisão")],
+  ["calculo", k("Pontos, precisão, nota e FP")],
+  ["notas", k("Precisão e nota final")],
   ["pontos", k("Pontos")],
   ["frenesi", k("Frenesi")],
   ["fp", k("FP e ranking")],
@@ -51,6 +52,18 @@ export default async function comoJogar(el) {
   const passou = (x) => t("passou de ±{0} ms", n0(Math.floor(x)));
   const teclaDe = (x) => (TECLAS_TRADUZIDAS.has(x) ? t(x) : x);
   const ESPACO = tecla(t("Espaço"));
+  // tabela "Pontos, precisão, nota e FP": os valores saem de JULG, pesos, PONTOS_JULG e das notas, como nas outras tabelas
+  const lista = (xs) => new Intl.ListFormat(cultura(), { type: "conjunction" }).format(xs);
+  const pv = (x) => new Intl.NumberFormat(cultura(), { style: "percent", maximumFractionDigits: 1 }).format(x / 100); // 100%, 98,4%, 0%
+  const valores = (f) => lista(JULG.map((j, i) => `${j.nome.toUpperCase()} ${f(i)}`));
+  const CALCULO = [
+    [t("Precisão"), t("O quanto os seus toques ficaram perto do tempo certo, de 0% a 100%"), t("A média dos valores de todos os julgamentos: {0}", valores((i) => pv(pesos[i]))), t("Na partida, nos resultados, no placar do mapa e no perfil")],
+    [t("Nota final"), t("A precisão resumida numa letra"), t("S+ com {0} ou mais, S com {1}, A com {2}, B com {3}, C com {4} e D abaixo disso. F é a nota de quem falha o mapa", pctx(0.99), pctx(0.95), pctx(0.9), pctx(0.8), pctx(0.7)), t("Nos resultados, no placar do mapa e no perfil")],
+    [t("Combo"), t("Quantos julgamentos seguidos você fez sem ERRO"), t("Cada julgamento que não é ERRO soma 1, e um ERRO volta o combo a zero. O recorde guarda o maior combo da partida"), t("Na partida, no placar do mapa e no perfil (combo máximo)")],
+    [t("Pontos"), t("A pontuação da partida, sem limite"), t("A soma de todos os julgamentos: valor do julgamento ({0}) × (1 + combo ÷ 100, até ×11) × 2 com o frenesi aceso × mods", valores((i) => n0(PONTOS_JULG[i]))), t("Na partida, nos resultados e no placar do mapa")],
+    [t("FP do recorde"), t("Quanto o recorde vale no ranking"), th("26,6 × estrelas<sup>2,1</sup> × ((precisão − 75%) ÷ 25%)<sup>2,2</sup> × (1 + 0,3 × frenesi) × mods. Abaixo de 75% de precisão, o recorde vale 0 FP"), t("Na partida, nos resultados, no placar do mapa e no perfil")],
+    [t("FP total"), t("A sua posição no ranking global"), t("A soma do FP dos seus recordes, do melhor para o pior, com cada um valendo 5% menos que o anterior. Só o melhor recorde de cada mapa entra"), t("No ranking, no perfil e no cartão do jogador")],
+  ];
 
   el.innerHTML = String(html`
   ${cabecalho({ titulo: t("Como jogar"), sub: t("O Fube usa quatro teclas, D F J K por padrão. Dá para testar no treino logo abaixo, no navegador."), arte: imgJogo("06d-partida.jpg") })}
@@ -87,7 +100,7 @@ export default async function comoJogar(el) {
 
         <section class="cj-sec" id="julgamentos">
           <h2>${t("Julgamentos")}</h2>
-          <p>${th("Cada nota é julgada pela distância até o tempo certo. As janelas vêm da <strong>OD</strong> do mapa e, nos mapas fáceis, crescem. Até <strong>1,5★ o Perfeito vale ±50 ms</strong>, e a ajuda some em 4★. Embaixo do combo, os ms mostram se você foi cedo (azul) ou tarde (laranja).")}</p>
+          <p>${th("Cada nota recebe um julgamento conforme a distância entre o seu toque e o tempo certo dela. Os julgamentos têm janelas, a margem de erro de cada um em milissegundos, e o tamanho delas depende da <strong>OD</strong> do mapa, um número de 0 a 10: quanto maior a OD, menores as janelas. Nos mapas fáceis as janelas ficam maiores, e até <strong>1,5★ o PERFEITO vale ±50 ms</strong>. Esse aumento diminui até sumir em 4★. Embaixo do combo, os ms mostram se você apertou cedo (azul) ou tarde (laranja).")}</p>
           <div class="rolagem"><table class="tab-simples">
             <thead><tr><th>${t("Julgamento")}</th><th>${t("OD 8, de 4★ para cima")}</th><th>${t("OD 8, até 1,5★")}</th><th>${t("Vale na precisão")}</th></tr></thead>
             <tbody>${JULG.map((j, i) => html`<tr><td><b style="color:${j.cor}">${j.nome.toUpperCase()}</b></td><td class="num">${i < 5 ? ms(j8[i]) : passou(j8[4])}</td><td class="num">${i < 5 ? ms(jFacil[i]) : passou(jFacil[4])}</td><td class="num">${p1(pesos[i])}</td></tr>`)}</tbody>
@@ -99,43 +112,53 @@ export default async function comoJogar(el) {
           <p>${th("A nota segurada é um <strong>tubo</strong> da cor da coluna que termina numa <strong>moldura branca</strong>. Aperte quando o começo chegar, segure (o cubo pisca no ritmo e rola na vertical) e <strong>solte quando a moldura chegar</strong>. O começo e o fim são julgados separadamente.")}</p>
         </section>
 
+        <section class="cj-sec" id="calculo">
+          <h2>${t("Pontos, precisão, nota e FP")}</h2>
+          <p>${t("Uma partida gera seis números. A tabela mostra o que cada um mede e como é calculado, e as seções seguintes explicam cada um com mais detalhe.")}</p>
+          <div class="rolagem"><table class="tab-simples tab-calculo">
+            <thead><tr><th>${t("Número")}</th><th>${t("O que mede")}</th><th>${t("Como é calculado")}</th><th>${t("Onde aparece")}</th></tr></thead>
+            <tbody>${CALCULO.map(([n, m, c, o]) => html`<tr><td><b>${n}</b></td><td>${m}</td><td>${c}</td><td class="mais-fraco">${o}</td></tr>`)}</tbody>
+          </table></div>
+        </section>
+
         <section class="cj-sec" id="notas">
-          <h2>${t("Notas e precisão")}</h2>
-          <p>${t("A precisão é a média do que cada julgamento vale (a última coluna da tabela de julgamentos). A nota sai da precisão no fim:")}</p>
+          <h2>${t("Precisão e nota final")}</h2>
+          <p>${t("A precisão é a média dos valores de todos os julgamentos da partida, que estão na última coluna da tabela de Julgamentos. No fim da partida, a precisão define a nota final:")}</p>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">${[["S+", pctx(0.99)], ["S", pctx(0.95)], ["A", pctx(0.9)], ["B", pctx(0.8)], ["C", pctx(0.7)], ["D", t("abaixo")], ["F", t("falhou")]].map(([g, x]) => html`<div style="display:grid;gap:6px;justify-items:center">${chipNota(g, true)}<span class="mais-fraco num" style="font-size:13px">${x}</span></div>`)}</div>
         </section>
 
         <section class="cj-sec" id="pontos">
           <h2>${t("Pontos")}</h2>
-          <p>${th("Os pontos <strong>não têm teto</strong>. Cada nota soma o valor do julgamento <strong>× o multiplicador do combo × o do frenesi</strong>. Mapas maiores e combos mais longos dão mais pontos.")}</p>
+          <p>${th("Os pontos são a pontuação da partida, sem limite. Cada julgamento soma o valor da tabela abaixo <strong>× o multiplicador do combo</strong>, e esse valor dobra se o frenesi estiver aceso. Os mods também multiplicam os pontos (veja Mods). Por isso, mapas com mais notas e combos mais longos dão mais pontos.")}</p>
           <div class="rolagem"><table class="tab-simples">
             <thead><tr><th>${t("Julgamento")}</th><th>${t("Pontos da nota")}</th><th>${t("No combo 1000 (×11)")}</th><th>${t("E com o frenesi aceso (×2)")}</th></tr></thead>
             <tbody>${JULG.map((j, i) => html`<tr><td><b style="color:${j.cor}">${j.nome.toUpperCase()}</b></td><td class="num">${n0(PONTOS_JULG[i])}</td><td class="num">${n0(PONTOS_JULG[i] * 11)}</td><td class="num">${n0(PONTOS_JULG[i] * 22)}</td></tr>`)}</tbody>
           </table></div>
-          <p>${th("<strong>Combo:</strong> o multiplicador é <strong>1 + combo ÷ 100</strong>. Combo 50 dá ×1,5, combo 300 dá ×4 e de 1000 em diante fica em ×11. Um ERRO zera o combo e o multiplicador volta a ×1; os outros julgamentos mantêm o combo.")}</p>
+          <p>${th("<strong>Combo</strong> é quantos julgamentos seguidos você fez sem ERRO: cada julgamento que não é ERRO soma 1, e um ERRO volta o combo a zero. O multiplicador é <strong>1 + combo ÷ 100</strong>. Combo 50 dá ×1,5, combo 300 dá ×4, e de 1000 em diante fica em ×11.")}</p>
           <p>${th("<strong>Frenesi:</strong> com ele aceso, cada nota vale o dobro (veja abaixo).")}</p>
-          <p class="mais-fraco">${th("Exemplo: num mapa de {0} notas, tudo PERFEITO e o frenesi aceso assim que enche, dá {1} pontos. Os recordes feitos antes desta conta (de 0 a 1.000.000) continuam guardados e aparecem como <em>pontuação antiga</em>; os FP deles saem só da precisão.", n0(1200), n0(pontosMax(1200)))}</p>
+          <p class="mais-fraco">${th("Exemplo: num mapa de {0} notas, tudo PERFEITO e o frenesi aceso assim que enche dão {1} pontos. Os recordes feitos antes de 12 de dezembro, quando os pontos iam de 0 a 1.000.000, continuam guardados e aparecem como <em>pontuação antiga</em>. O FP deles é calculado pelas estrelas e pela precisão, sem o frenesi.", n0(1200), n0(pontosMax(1200)))}</p>
         </section>
 
         <section class="cj-sec" id="frenesi">
           <h2>${t("Frenesi")}</h2>
-          <p>${th("Acertos enchem o <strong>cubinho de vidro</strong> embaixo da barra de vida, e {0} PERFEITOS seguidos enchem do zero. Cheio, ele fica <strong>PRONTO</strong> e espera o {1}. Aceso, <strong>cada nota vale ×2</strong>, uma luz corre pelos cubos no ritmo e ele dura enquanto você acertar.", FRENESI.encher, ESPACO)}</p>
+          <p>${th("O frenesi é um bônus de pontos que fica no <strong>cubinho embaixo da barra de vida</strong>. O cubinho enche com acertos, e {0} PERFEITOS seguidos enchem do zero. Cheio, ele mostra <strong>PRONTO</strong>, e você acende o frenesi com o {1}. Aceso, <strong>cada nota vale o dobro de pontos</strong>, uma luz corre pelos cubos no ritmo, e ele dura enquanto você continuar acertando.", FRENESI.encher, ESPACO)}</p>
           <div class="rolagem"><table class="tab-simples">
             <thead><tr><th>${t("Julgamento")}</th><th>${t("Enchendo")}</th><th>${t("Aceso, a cada nota")}</th></tr></thead>
             <tbody>${JULG.map((j, i) => html`<tr><td><b style="color:${j.cor}">${j.nome.toUpperCase()}</b></td><td class="num">${pc(FRENESI.enchendo[i])}</td><td class="num">${pc(FRENESI.aceso[i])}</td></tr>`)}</tbody>
           </table></div>
-          <p>${th("Aceso, PERFEITO e ÓTIMO enchem o cubo, BOM e OK tiram um pouco, RUIM tira bastante e ERRO esvazia rápido. Dois ERROS seguidos apagam na hora. Na prática, <strong>com 98,5% ou mais e sem errar, a primeira ativação vai até o fim do mapa</strong>. Com 97% ela chega ao fim em pouco mais da metade das partidas; com 95%, apaga umas três vezes por mapa (simulado em mapas de 3,5★).")}</p>
-          <p>${th("Se apagar, <strong>o cubo trinca</strong>, volta a encher do zero, na metade da velocidade, e espera o {0} de novo. Nas pausas da música nada muda.", ESPACO)}</p>
-          <p>${th("O tempo aceso conta nos FP. Cada nota pesa as <strong>notas por segundo em volta dela</strong> (2 segundos), então segurar o frenesi nas partes mais agitadas vale mais. As {0} primeiras notas (o tempo de encher e soltar) ficam fora dessa conta.", FRENESI.foraDaConta)}</p>
+          <p>${th("A última coluna da tabela mostra quanto cada julgamento muda o cubinho com o frenesi aceso. PERFEITO e ÓTIMO enchem, os outros esvaziam, e o frenesi apaga quando o cubinho chega a zero. Dois ERROS seguidos apagam na hora. Em simulações com mapas de 3,5★, com <strong>98,5% de precisão ou mais e sem ERRO, a primeira ativação quase sempre durou até o fim do mapa</strong>. Com 97%, ela chegou ao fim em pouco mais da metade das partidas, e com 95% apagou umas três vezes por mapa.")}</p>
+          <p>${th("Se o frenesi apagar, o cubinho fica <strong>trincado</strong>, volta a encher do zero, na metade da velocidade, e espera o {0} de novo. Nas pausas da música, quando não há notas, o cubinho não muda.", ESPACO)}</p>
+          <p>${th("O frenesi também aumenta o FP do recorde (veja FP e ranking, logo abaixo). O jogo calcula quanto do mapa você jogou com o frenesi aceso, e cada nota pesa nessa conta conforme quantas notas há nos <strong>2 segundos em volta dela</strong>. Assim, manter o frenesi aceso nas partes com mais notas vale mais do que nas partes calmas. As {0} primeiras notas ficam fora dessa conta, porque são o tempo de encher o cubinho e acender o frenesi.", FRENESI.foraDaConta)}</p>
         </section>
 
         <section class="cj-sec" id="fp">
           <h2>${t("FP e ranking")}</h2>
-          <p>${th("FP (Fube Points) saem dos recordes. Cada recorde vale <strong>26,6 × estrelas<sup>2,1</sup> × ((precisão − 75%) ÷ 25%)<sup>2,2</sup> × (1 + 0,3 × frenesi) × mods</strong>, onde <strong>frenesi</strong> é a parte do mapa jogada com ele aceso, pesada pelas partes agitadas (0 a 100%), e <strong>mods</strong> é o multiplicador dos mods ligados (1 sem mods). O total soma do melhor para o pior, <strong>cada um valendo 5% menos que o anterior</strong>. Só o melhor de cada mapa conta.")}</p>
-          <p>${th("Quem joga com a conta entra no <strong>ranking global</strong>, que o jogo abre pelo cubo Ranking do menu e o site mostra em <a href=\"#/rankings\">Rankings</a>. Os recordes que já estavam no PC sobem na primeira vez que você entra na conta.")}</p>
-          <p>${th("Num mapa de 3,5★, 98% com o frenesi o mapa todo dá <strong>{0} FP</strong> e 100% dá <strong>{1} FP</strong>. Sem o frenesi, os mesmos 98% dão {2}.", n0(fpDe(3.5, 0.98, 1)), n0(fpDe(3.5, 1, 1)), n0(fpDe(3.5, 0.98, 0)))}</p>
+          <p>${th("<strong>FP (Fube Points)</strong> é o número que define a sua posição no ranking. Cada recorde feito com a conta vale uma quantidade de FP, calculada assim: <strong>26,6 × estrelas<sup>2,1</sup> × ((precisão − 75%) ÷ 25%)<sup>2,2</sup> × (1 + 0,3 × frenesi) × mods</strong>. Nela, <strong>estrelas</strong> é a dificuldade do mapa, <strong>frenesi</strong> é a parte do mapa jogada com ele aceso (de 0 a 100%, pesada pelas partes com mais notas) e <strong>mods</strong> é o multiplicador dos mods ligados (1 sem mods). Um recorde abaixo de 75% de precisão vale 0 FP.")}</p>
+          <p>${th("O seu FP total soma os seus recordes do melhor para o pior, e <strong>cada um vale 5% menos que o anterior</strong>: o melhor conta 100%, o segundo 95%, o terceiro 90,25%, e assim por diante. Só o melhor recorde de cada mapa entra na soma. Por isso, os seus melhores recordes pesam mais no total.")}</p>
+          <p>${th("Os recordes só contam para o ranking quando você joga com a conta. O <strong>ranking global</strong> ordena os jogadores pelo FP total e aparece no jogo, na opção Ranking do menu, e aqui no site, em <a href=\"#/rankings\">Rankings</a>. Os recordes que você já tinha no PC são enviados na primeira vez que você entra na conta.")}</p>
+          <p>${th("Por exemplo, num mapa de 3,5★ sem mods, 98% com o frenesi aceso o mapa todo dá <strong>{0} FP</strong>, e 100% dá <strong>{1} FP</strong>. Sem o frenesi, os mesmos 98% dão {2}. A tabela abaixo mostra outros valores, também com o frenesi aceso o mapa todo e sem mods.", n0(fpDe(3.5, 0.98, 1)), n0(fpDe(3.5, 1, 1)), n0(fpDe(3.5, 0.98, 0)))}</p>
           <div class="rolagem"><table class="tab-simples">
-            <thead><tr><th>${t("Frenesi o mapa todo")}</th>${ACCS.map((a) => html`<th class="num">${pctx(a)}</th>`)}</tr></thead>
+            <thead><tr><th>${t("Estrelas")}</th>${ACCS.map((a) => html`<th class="num">${pctx(a)}</th>`)}</tr></thead>
             <tbody>${ESTRELAS.map((s) => html`<tr><td><b style="color:${corNivel(s)}">${nx(s)}★</b></td>${ACCS.map((a) => html`<td class="num">${n0(fpDe(s, a, 1))}</td>`)}</tr>`)}</tbody>
           </table></div>
           <div class="painel calc">
@@ -151,7 +174,7 @@ export default async function comoJogar(el) {
 
         <section class="cj-sec" id="mods">
           <h2>${t("Mods")}</h2>
-          <p>${th("Na seleção de músicas, {0} abre os mods. Cada mod deixa o mapa mais difícil de um jeito e multiplica os pontos e o FP. Ligados juntos, os multiplicadores se multiplicam: Oculto com Dobro vale <strong>×{1}</strong>, e todos os que combinam chegam a <strong>×{2}</strong>. Oculto e Pulso não combinam. Com Dobro a música fica mais rápida, mas as estrelas do mapa não mudam.", tecla("Ctrl M"), nx(multMods("OC DB")), nx(multMods("NB PU MI EB DA DB VD")))}</p>
+          <p>${th("Mods são opções que deixam o mapa mais difícil, cada uma de um jeito, e em troca multiplicam os pontos e o FP do recorde. Na seleção de músicas, {0} abre a lista de mods. Com vários ligados, os multiplicadores se multiplicam: Oculto com Dobro vale <strong>×{1}</strong>, e todos os que podem ser ligados juntos chegam a <strong>×{2}</strong>. Oculto e Pulso não podem ser ligados juntos. Com Dobro a música toca mais rápido, mas as estrelas do mapa continuam as mesmas.", tecla("Ctrl M"), nx(multMods("OC DB")), nx(multMods("NB PU MI EB DA DB VD")))}</p>
           <div class="rolagem"><table class="tab-simples">
             <thead><tr><th>${t("Mod")}</th><th class="num">FP</th><th>${t("O que faz")}</th></tr></thead>
             <tbody>${MODS_TEXTO.map(([c, txt]) => html`<tr><td><b class="mods-txt">${t(MODS[c][0])}</b></td><td class="num">×${nx(MODS[c][1])}</td><td>${t(txt)}</td></tr>`)}</tbody>

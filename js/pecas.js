@@ -43,7 +43,7 @@ export function cartaoMapa(s) {
 /** Os mods de um recorde em texto ("Oculto + Dobro"), na cor dos mods do jogo. Vazio sem mods. */
 export function textoMods(codigos) {
   const nomes = nomesMods(codigos);
-  return nomes ? html`<span class="mods-txt" title="${t("Mods: ×{0} no FP", nx(multMods(codigos)))}">${nomes}</span>` : "";
+  return nomes ? html`<span class="mods-txt" title="${t("Mods: ×{0} nos pontos e no FP", nx(multMods(codigos)))}">${nomes}</span>` : "";
 }
 
 /** Uma jogada (recorde) com a capa do mapa, nota, precisão e FP. peso = fator da soma (0,95^i). Mapa fora do site: sem link. */
@@ -68,7 +68,7 @@ export { estrelas };
 
 // (a captura sai na língua escolhida quando existir em img/jogo/<cod>/, senão em pt-BR; a legenda sempre traduzida)
 const IMG_NOTICIA = {
-  "pontuacao-nova": ["06k-frenesi-pontos", k("O frenesi aceso: chamas nas notas, o combo ×1,29 e cada nota valendo o dobro.")],
+  "pontuacao-nova": ["06k-frenesi-pontos", k("Uma partida com o frenesi aceso. As notas soltam chamas, o multiplicador do combo está em ×1,29 e cada nota vale o dobro de pontos.")],
   "x1-um-contra-um": ["x1-2-06-partida", k("Uma partida de X1: o seu campo à esquerda, o do adversário à direita.")],
   "editor-de-mapas": ["06-notas-selecao", k("O editor no modo Compor, com notas selecionadas.")],
   "colecoes-e-playlists": ["c14-muitas-playlists", k("A tela de playlists (F7).")],

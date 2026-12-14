@@ -8,13 +8,15 @@ export const NOTICIAS = [
     data: "2026-12-12T10:30:00-03:00",
     tag: k("Pontuação"),
     cor: "#FF8C29",
-    titulo: k("Pontos sem teto, frenesi que vale pontos e FP novo"),
-    resumo: k("PERFEITO vale 1000, o combo multiplica até ×11 e o frenesi aceso dobra os pontos. Quem segura o frenesi nas partes agitadas ganha mais FP."),
+    titulo: k("Mudanças na pontuação, no frenesi e no FP"),
+    resumo: k("Desde 12 de dezembro, os pontos não têm mais limite, o frenesi aceso dobra os pontos de cada nota e o FP passou a contar o tempo com o frenesi aceso."),
     corpo: [
-      k("Os pontos **não têm mais teto de 1.000.000**. Cada nota vale o do julgamento (**PERFEITO 1000**, ÓTIMO 980, BOM 660, OK 330, RUIM 160, ERRO 0) × o multiplicador do combo (**1 + combo ÷ 100**, até ×11 no combo 1000) × **2 com o frenesi aceso**. Mapas maiores e combos longos dão mais pontos."),
-      k("Aceso, o **frenesi** agora dura enquanto você acertar (antes eram 8 segundos). PERFEITO e ÓTIMO enchem o cubo, BOM e OK tiram um pouco, RUIM tira bastante e ERRO esvazia rápido. Com **98,5% ou mais e sem errar, a primeira ativação vai até o fim do mapa**. Se apagar, o cubo trinca e enche de novo na metade da velocidade. Enquanto ele está aceso, as notas e as seguradas soltam chamas da cor de cada cubo."),
-      k("Os **FP** subiram e passaram a contar o frenesi: **26,6 × estrelas^2,1 × ((precisão − 75%) ÷ 25%)^2,2 × (1 + 0,3 × frenesi)**. Num mapa de 3,5★, 98% com o frenesi o mapa todo dá cerca de **400 FP** e 100% dá **480**. O frenesi conta mais nas partes agitadas, porque cada nota pesa as notas por segundo em volta dela."),
-      k("Os recordes de antes continuam guardados, marcados como **pontuação antiga**; os FP deles saem da precisão. Detalhes em **Como jogar → Pontos, Frenesi e FP**."),
+      k("Desde 12 de dezembro, a pontuação de uma partida não para mais em 1.000.000. Cada nota soma o valor do julgamento × o multiplicador do combo × 2, se o frenesi estiver aceso. Os valores são **PERFEITO 1000**, ÓTIMO 980, BOM 660, OK 330, RUIM 160 e ERRO 0. O combo é o número de julgamentos seguidos sem ERRO, e o multiplicador é **1 + combo ÷ 100**, até ×11 no combo 1000. Por isso, mapas com mais notas e combos mais longos dão mais pontos."),
+      k("O frenesi é um bônus que fica no cubinho embaixo da barra de vida. O cubinho enche com acertos e, quando está cheio, você acende o frenesi com o Espaço. Antes, ele ficava aceso por 8 segundos. Agora fica aceso enquanto você continuar acertando: cada PERFEITO soma 0,6% ao cubinho e cada ÓTIMO soma 0,2%, enquanto BOM tira 4%, OK tira 10%, RUIM tira 25% e ERRO tira 50%. Na prática, com **98,5% de precisão ou mais e sem ERRO**, a primeira ativação dura até o fim do mapa."),
+      k("Se o frenesi apagar, o cubinho fica trincado e volta a encher do zero, na metade da velocidade, até você acender de novo. Enquanto ele está aceso, as notas e as seguradas soltam chamas da cor da coluna."),
+      k("FP (Fube Points) é o número que define a sua posição no ranking. Cada recorde vale uma quantidade de FP que depende das estrelas do mapa, da precisão e de quanto do mapa você jogou com o frenesi aceso: **26,6 × estrelas^2,1 × ((precisão − 75%) ÷ 25%)^2,2 × (1 + 0,3 × frenesi)**. Com a mudança, os valores de FP aumentaram. Num mapa de 3,5★, 98% com o frenesi aceso o mapa todo dá cerca de **400 FP**, e 100% dá 480. Sem o frenesi, os mesmos 98% dão cerca de 307."),
+      k("O frenesi não vale igual no mapa todo. Cada nota tocada com ele aceso pesa conforme quantas notas há nos 2 segundos em volta dela, então manter o frenesi aceso nas partes com mais notas aumenta mais o FP."),
+      k("Os recordes feitos antes da mudança continuam guardados e aparecem como **pontuação antiga**. O FP deles é calculado pelas estrelas e pela precisão, sem o frenesi. As tabelas completas estão em **Como jogar**, nas seções Pontos, Frenesi e FP e ranking."),
     ],
   },
   {
@@ -75,12 +77,12 @@ export const NOTICIAS = [
     data: "2026-12-12T01:30:00-03:00",
     tag: k("Jogabilidade"),
     cor: "#FFC94A",
-    titulo: k("Mapas fáceis são mais generosos"),
-    resumo: k("Até 1,5★ o Perfeito vale ±50 ms. A ajuda diminui até sumir em 4★, e os recordes continuam comparáveis."),
+    titulo: k("Janelas de acerto maiores nos mapas fáceis"),
+    resumo: k("Nos mapas de até 1,5★, o PERFEITO vale ±50 ms, qualquer que seja a OD. O aumento diminui até sumir nos mapas de 4★, e os recordes continuam comparáveis."),
     corpo: [
-      k("As janelas de acerto vêm da OD do mapa. Agora, nos mapas fáceis, elas crescem, e até **1,5★ o Perfeito vale ±50 ms**. A ajuda diminui em linha reta até sumir em **4★** (no 2★ o Perfeito vai a ±43 ms, no 3★ a ±30 ms)."),
-      k("As outras janelas crescem menos (o Ótimo 80% do que o Perfeito cresceu, o Bom 60%…), para a ajuda ir para os acertos bons sem deixar uma nota roubar o toque da seguinte."),
-      k("A ajuda depende só do mapa, então todo mundo joga com as mesmas janelas e os recordes de um mapa continuam comparáveis."),
+      k("Cada julgamento tem uma janela, a margem de erro em milissegundos, e o tamanho das janelas vem da OD do mapa. Agora, nos mapas fáceis, as janelas ficam maiores: até **1,5★ o PERFEITO vale ±50 ms**. O aumento diminui em linha reta até sumir em **4★**. Num mapa de OD 8, por exemplo, o PERFEITO vale ±43 ms em 2★ e ±30 ms em 3★."),
+      k("As outras janelas aumentam menos: a do ÓTIMO cresce 80% do que a do PERFEITO cresceu, a do BOM 60%, e assim por diante. Assim, o aumento vai mais para os acertos precisos, e as janelas maiores não pegam um toque que era para a nota seguinte."),
+      k("O tamanho das janelas depende só do mapa. Todos os jogadores têm as mesmas janelas num mesmo mapa, então os recordes continuam comparáveis."),
     ],
   },
   {
@@ -93,7 +95,7 @@ export const NOTICIAS = [
     corpo: [
       k("O campo padrão agora é a **pista de 4 cubos**. Cada tecla tem um cubo, e as notas vêm deslizando até ele. Aperte quando a nota entrar no cubo. A cada acerto, o cubo rola um quarto de volta."),
       k("Cada cubo tem **a sua tecla e a sua cor** (Ajustes → Teclas). O padrão é **D F J K**."),
-      k("Acertos seguidos enchem o **frenesi**, o cubinho de vidro embaixo da barra de vida. Cheio, ele espera o **Espaço**. Aí acende, e uma luz corre pelos cubos no ritmo. Nesta versão ele era só visual; desde 12/12 dobra os pontos e conta nos FP (veja **Pontos sem teto, frenesi que vale pontos e FP novo**)."),
+      k("O **frenesi** fica no cubinho embaixo da barra de vida, que enche com acertos seguidos. Cheio, ele espera o **Espaço**, e aceso faz uma luz correr pelos cubos no ritmo. Nesta versão o frenesi não mudava os pontos. Desde 12 de dezembro, ele dobra os pontos de cada nota e aumenta o FP (veja **Mudanças na pontuação, no frenesi e no FP**)."),
     ],
   },
 ];
@@ -102,8 +104,8 @@ export const CHANGELOG = [
   {
     data: "2026-12-13", build: k("Online e mods"), itens: [
       ["novo", k("Online: lista de jogadores online (F10), conversa cifrada de ponta a ponta, Fubot, assistir partidas ao vivo, amigos e bloqueios.")],
-      ["novo", k("Ranking global de verdade: quem joga com a conta entra na lista dos 100 primeiros por FP, no cubo Ranking do menu e aqui no site.")],
-      ["novo", k("Mods: Oculto, Neblina, Pulso, Miragem, Embaralhar, Dado, Dobro e Vidro, cada um com um multiplicador de FP. Ctrl+M na seleção de músicas.")],
+      ["novo", k("Ranking global com os 100 jogadores com mais FP, na opção Ranking do menu e aqui no site. Entram os recordes feitos com a conta.")],
+      ["novo", k("Mods: Oculto, Neblina, Pulso, Miragem, Embaralhar, Dado, Dobro e Vidro. Cada um deixa o mapa mais difícil e multiplica os pontos e o FP. Ctrl+M abre os mods na seleção de músicas.")],
       ["melhorou", k("Os recordes que já estão no PC sobem para o ranking na primeira vez que você entra na conta.")],
       ["melhorou", k("Busca e filtros mais compactos, com botões para buscar por mapper, artista e outros campos.")],
       ["melhorou", k("HUD da partida sem painéis, com o FP da partida ao vivo.")],
@@ -113,9 +115,9 @@ export const CHANGELOG = [
   },
   {
     data: "2026-12-12", build: k("Pontuação"), itens: [
-      ["novo", k("Pontos sem teto: PERFEITO vale 1000 × o combo (até ×11) × 2 com o frenesi aceso.")],
-      ["novo", k("Frenesi dura enquanto você acertar; com 98,5% sem errar, a primeira ativação vai até o fim.")],
-      ["melhorou", k("FP novo: 3,5★ com 98% ≈ 400 e 100% ≈ 480; o frenesi aceso nas partes agitadas soma até 30%.")],
+      ["novo", k("Os pontos não têm mais limite: cada PERFEITO vale 1000 × o multiplicador do combo (até ×11) × 2 com o frenesi aceso.")],
+      ["novo", k("O frenesi aceso dura enquanto você continuar acertando, em vez de 8 segundos. Com 98,5% e sem ERRO, a primeira ativação dura até o fim do mapa.")],
+      ["melhorou", k("FP maior e com frenesi: num mapa de 3,5★, 98% com o frenesi aceso o mapa todo dá cerca de 400 FP, e 100% dá 480. O frenesi aumenta o FP em até 30%.")],
       ["melhorou", k("Resultados mostram quanto do mapa teve o frenesi aceso e onde, na linha do tempo.")],
       ["melhorou", k("Recordes antigos ficam guardados como pontuação antiga.")],
     ],
@@ -159,8 +161,8 @@ export const CHANGELOG = [
   {
     data: "2026-12-12", build: k("Métricas"), itens: [
       ["novo", k("Estrelas calculadas pelo Fube para mapas importados (erro médio de 0,002★ nos testes).")],
-      ["novo", k("Cartão do mapa embaixo do dado da biblioteca, com estrelas, BPM, duração, notas, OD, HP e janela do Perfeito.")],
-      ["melhorou", k("Mapas fáceis mais generosos: até 1,5★ o Perfeito vale ±50 ms.")],
+      ["novo", k("Cartão do mapa embaixo do dado da biblioteca, com estrelas, BPM, duração, notas, OD, HP e janela do PERFEITO.")],
+      ["melhorou", k("Janelas de acerto maiores nos mapas fáceis: até 1,5★, o PERFEITO vale ±50 ms.")],
       ["melhorou", k("Notas seguradas com visual novo: um tubo da cor da coluna, com uma moldura branca no fim que marca a hora de soltar.")],
       ["corrigido", k("Mapas com + no nome tocam o áudio de novo.")],
     ],

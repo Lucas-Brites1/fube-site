@@ -53,7 +53,7 @@ export default async function perfil(el, { args }) {
     </section>
 
     <section aria-labelledby="tMelhores" style="display:grid;gap:10px">
-      <div class="res-cab"><h2 id="tMelhores">${t("Melhores recordes")}</h2><span>${t("somam o FP, cada um vale 5% menos")}</span></div>
+      <div class="res-cab"><h2 id="tMelhores">${t("Melhores recordes")}</h2><span>${t("somados no FP total, cada um valendo 5% menos que o anterior")}</span></div>
       <div class="lista-jogadas">
         ${j.melhores.length ? j.melhores.slice(0, 50).map((x, i) => linhaJogada(x, { peso: Math.pow(0.95, i), agora })) : html`<div class="vazio painel">${raw(glifoCubo())}<b>${t("Nenhum recorde ainda")}</b><span>${t("Os recordes aparecem aqui quando o jogo envia as partidas.")}</span></div>`}
       </div>

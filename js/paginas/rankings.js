@@ -11,7 +11,7 @@ export default async function rankings(el, { busca }) {
   el.innerHTML = String(html`
   ${cabecalho({
     titulo: t("Ranking global"),
-    sub: t("FP (Fube Points) saem dos recordes. Valem mais nos mapas com mais estrelas e com mais precisão, o frenesi aceso soma até 30% e cada mod multiplica o FP. Do melhor para o pior, cada recorde vale 5% menos que o anterior."),
+    sub: t("O ranking global ordena os jogadores pelo FP total. FP (Fube Points) é quanto cada recorde feito com a conta vale: mais estrelas e mais precisão dão mais FP, o frenesi aceso aumenta o FP em até 30%, e cada mod multiplica o FP. O FP total soma os recordes do melhor para o pior, e cada um vale 5% menos que o anterior."),
     set: setDeCapa(1),
   })}
   <div class="wrap pag">
