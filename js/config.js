@@ -11,8 +11,11 @@ export const CONFIG = {
   // (se o jogo estiver fechado, o Windows abre). Vazio = sem o botão; fica o "Copiar nome para buscar no jogo".
   protocolo: "fube",
 
-  // O pacote do jogo sai das Releases do GitHub: o site procura a tag abaixo e, quando ela tiver o .zip,
-  // o botão liga sozinho, com o tamanho e o SHA-256 que o GitHub informa. url preenchida passa por cima disso.
+  // O pacote do jogo sai das Releases do GitHub. O botão lê versão, arquivo, tamanho, data e SHA-256 de data/versao.json
+  // (cópia do manifesto.json da release, mais o campo "data"); sem ele, pergunta à API do GitHub; sem a API, usa o link
+  // fixo github.com/<repo>/releases/download/<tag>/<arquivo>. A cada versão nova: troque tag e arquivo aqui e o
+  // data/versao.json. url preenchida passa por cima de tudo isso.
+  versao: "data/versao.json",
   download: {
     repo: "Lucas-Brites1/fube-site",
     tag: "FB1.2",

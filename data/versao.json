@@ -1,0 +1,12 @@
+{
+  "versao": "FB1.2",
+  "nome": "Fube Beta 1.2",
+  "arquivo": "Fube-FB1.2-Windows.zip",
+  "url": "https://github.com/Lucas-Brites1/fube-site/releases/download/FB1.2/Fube-FB1.2-Windows.zip",
+  "tamanho": 41385179,
+  "sha256": "01ccd989e94a6fe5fab3730d8214bd55873fb05d8c4a63b200ee017bf1a31172",
+  "exe": "Fube.exe",
+  "notas": "https://github.com/Lucas-Brites1/fube-site/releases/tag/FB1.2",
+  "data": "2026-12-14T03:44:32Z",
+  "extraido": 107949888
+}

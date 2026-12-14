@@ -1,10 +1,11 @@
 /* Fube — site. A interface do jogo (Theme.cs) na estrutura de site de jogo de ritmo. */
 
-@font-face { font-family: "Chakra Petch"; src: url(../fonts/ChakraPetch-Medium.ttf) format("truetype"); font-weight: 500; font-display: swap; }
-@font-face { font-family: "Chakra Petch"; src: url(../fonts/ChakraPetch-SemiBold.ttf) format("truetype"); font-weight: 600; font-display: swap; }
-@font-face { font-family: "Chakra Petch"; src: url(../fonts/ChakraPetch-Bold.ttf) format("truetype"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "Barlow"; src: url(../fonts/Barlow-Medium.ttf) format("truetype"); font-weight: 400 500; font-display: swap; }
-@font-face { font-family: "Barlow"; src: url(../fonts/Barlow-SemiBold.ttf) format("truetype"); font-weight: 600 700; font-display: swap; }
+/* Chakra Petch e Barlow em woff2, só com o latim que o site usa (ferramentas/fontes-latim.py, a partir dos .ttf da pasta). */
+@font-face { font-family: "Chakra Petch"; src: url(../fonts/ChakraPetch-Medium.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Chakra Petch"; src: url(../fonts/ChakraPetch-SemiBold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Chakra Petch"; src: url(../fonts/ChakraPetch-Bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url(../fonts/Barlow-Medium.woff2) format("woff2"); font-weight: 400 500; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url(../fonts/Barlow-SemiBold.woff2) format("woff2"); font-weight: 600 700; font-display: swap; }
 /* Chakra Petch e Barlow só têm latim. Como no jogo, Noto Sans cobre o cirílico (e o grego) e Noto Sans SC o chinês.
    O unicode-range faz o navegador baixar cada uma só quando a página tem um caractere dela (russo ou chinês).
    As duas são recortes das fontes do jogo: ferramentas/fontes-idiomas.py (rode de novo ao mudar o chinês). */
@@ -46,6 +47,8 @@
 html { background: var(--ground); color-scheme: dark; -webkit-text-size-adjust: 100%; }
 body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font: 500 15px/1.55 var(--body); color: var(--text); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
 main { flex: 1; overflow-x: clip; }
+/* a altura da tela fica reservada antes do conteúdo chegar: o rodapé não aparece no meio e depois pula */
+main#app { min-height: calc(100vh - var(--topo)); }
 /* Fundo: cubos de vidro nas cores do jogo, soltos e apagados (img/fundo-cubos.svg, de ferramentas/fundo-cubos.mjs).
    Uma camada fixa só, barata de compor. Onde o navegador tem animação ligada à rolagem, ela anda devagar (paralaxe), sem JS. */
 body::before { content: ""; position: fixed; inset: -6vh 0; z-index: -1; pointer-events: none; background: url("../img/fundo-cubos.svg") center / cover no-repeat; opacity: .5; }
@@ -130,6 +133,8 @@ button, .btn, .btn-txt, [role="tab"], .topo, .gaveta, .kbd, kbd { -webkit-user-s
 .btn-busca { gap: 10px; min-width: 240px; padding: 0 14px 0 18px; background: rgba(17, 20, 27, .55); color: var(--text-3); font: 500 14.5px var(--body); }
 .btn-busca:hover { background: var(--panel-hi); color: var(--text-2); }
 .btn-busca .kbd { margin-left: auto; }
+/* no meio do texto a tecla fica em linha comum: assim a linha não quebra entre a tecla e o ponto que vem depois dela */
+p .kbd, td .kbd { display: inline; padding: 3px 7px; line-height: 1; }
 .btn-menu { display: none; width: var(--topo); padding: 0; justify-content: center; background: none; }
 .btn-menu:hover, .btn-menu[aria-expanded="true"] { background: var(--panel-hi); }
 .btn-menu .ic { width: 20px; height: 20px; }
@@ -192,7 +197,7 @@ html:not(:lang(ru)) [data-l="ru"], html:not(:lang(zh)) [data-l="zh-Hans"] { font
 
 .kbd { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 24px; padding: 0 7px; border-radius: 5px; background: var(--ground-2); border: 1px solid var(--line-strong); border-bottom-width: 2px; font: 600 12.5px/1 var(--body); color: var(--text); white-space: nowrap; vertical-align: middle; }
 
-.chip { display: inline-flex; align-items: center; height: 21px; padding: 0 7px; border-radius: 5px; border: 1px solid var(--c, var(--cobalt)); color: var(--c, var(--cobalt)); font: 600 11px/1 var(--display); letter-spacing: .07em; text-transform: uppercase; white-space: nowrap; }
+.chip { display: inline-flex; align-items: center; height: 21px; padding: 0 7px; border-radius: 5px; border: 1px solid var(--c, var(--cobalt)); color: var(--c, var(--cobalt)); font: 600 12px/1 var(--display); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
 .chip-cheio { background: var(--c); border-color: var(--c); color: #0A0C11; }
 
 .nota { display: inline-grid; place-items: center; min-width: 34px; height: 26px; padding: 0 6px; border-radius: 6px; border: 1.5px solid var(--c); color: var(--c); font: 700 13.5px/1 var(--display); }
@@ -231,6 +236,7 @@ html:not(:lang(ru)) [data-l="ru"], html:not(:lang(zh)) [data-l="zh-Hans"] { font
 .pilula:hover { color: var(--text); border-color: var(--line-strong); }
 .pilula.on { color: var(--text); background: var(--panel-hover); border-color: var(--mint); }
 .pilula .n { color: var(--text-3); font-size: 12.5px; }
+.pilula.on .n { color: var(--text-2); } /* o cinza fraco não tem contraste no fundo da pílula marcada */
 
 /* dificuldades: um tracinho por dificuldade, na cor do nível (lista do jogo) */
 .pontos-dif { display: inline-flex; align-items: center; gap: 3px; }
@@ -300,42 +306,37 @@ html:not(:lang(ru)) [data-l="ru"], html:not(:lang(zh)) [data-l="zh-Hans"] { font
 
 .heroi { position: relative; isolation: isolate; overflow: hidden; border-bottom: 1px solid var(--line); }
 .heroi::before { content: ""; position: absolute; inset: -60px; z-index: -2; background: var(--arte) center / cover no-repeat; filter: blur(30px) saturate(1.25); opacity: .42; }
-.heroi::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(10, 12, 17, .3), rgba(10, 12, 17, .1) 40%, var(--ground)), linear-gradient(90deg, rgba(10, 12, 17, .7), rgba(10, 12, 17, 0) 60%); }
+/* o lado do texto fica quase sem arte atrás: a linha cinza de baixo (Teclas D F J K…) passa de 4,5 de contraste nas partes claras da arte */
+.heroi::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(10, 12, 17, .3), rgba(10, 12, 17, .1) 40%, var(--ground)), linear-gradient(90deg, rgba(10, 12, 17, .9), rgba(10, 12, 17, .72) 42%, rgba(10, 12, 17, .2) 75%); }
 .heroi .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; padding: 64px 0 56px; }
 .lockup { display: flex; align-items: center; gap: 18px; font: 700 clamp(44px, 5.4vw, 70px)/1 var(--display); letter-spacing: .14em; }
 .lockup svg { width: .9em; height: 1.04em; flex: none; }
 .heroi .tag { margin-top: 22px; font-size: 19px; line-height: 1.5; color: #C7CDD8; max-width: 38ch; }
 .heroi .tag b { color: var(--text); font-weight: 600; }
 .heroi .acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-.heroi .meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 18px; color: var(--text-3); font-size: 14px; }
+.heroi .meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 18px; color: var(--text-2); font-size: 14px; }
 .heroi .meta span { display: inline-flex; align-items: center; gap: 7px; }
 .heroi .meta .ic { width: 15px; height: 15px; color: var(--text-2); }
 
-/* o cubo das capturas: descansa meio de lado, com o topo e a face seguinte à vista, e gira um quarto por aba como o menu do jogo */
-.tour { display: grid; gap: 18px; container-type: inline-size; }
-/* Cubo de verdade: as 4 faces e a tampa são quadradas (largura = altura = profundidade = --w). */
-.tour-cena { position: relative; width: min(100%, 470px); aspect-ratio: 1; margin: 0 auto 1cqw; perspective: 2100px; perspective-origin: 50% -30%; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
-.tour-cena.arrastando { cursor: grabbing; }
-/* sombra no chão: uma só, achatada, em vez de uma sombra grande em cada face (mais leve no giro) */
-.tour-cena::after { content: ""; position: absolute; left: 14%; right: 6%; bottom: -3%; height: 9%; z-index: -1; border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, .6), transparent); pointer-events: none; }
-.tour-cubo { position: absolute; inset: 0; transform-style: preserve-3d; transform: translateX(var(--tx, 3%)) scale(var(--s, .78)) translateZ(calc(var(--w, 470px) / -2)) rotateX(calc(var(--incl, 0deg) - 11deg)) rotateY(calc(var(--ang, 0deg) - 24deg)); transition: transform 1s var(--ease); will-change: transform; }
-.tour-cubo.arrastando { transition: none; }
-.tour-tampa { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 8px; border: 1px solid rgba(255, 255, 255, .14); background: linear-gradient(160deg, #1D2230, #0D1016 70%); transform: rotateX(90deg) translateZ(calc(var(--w, 470px) / 2)); }
-.tour-tampa svg { width: 22%; height: 22%; opacity: .5; }
-.tour-face { position: absolute; inset: 0; margin: 0; border-radius: 8px; overflow: hidden; background: var(--ground); border: 1px solid rgba(255, 255, 255, .13); outline: 1px solid transparent; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
-.tour-face:nth-child(1) { transform: rotateY(0deg) translateZ(calc(var(--w, 700px) / 2)); }
-.tour-face:nth-child(2) { transform: rotateY(90deg) translateZ(calc(var(--w, 700px) / 2)); }
-.tour-face:nth-child(3) { transform: rotateY(180deg) translateZ(calc(var(--w, 700px) / 2)); }
-.tour-face:nth-child(4) { transform: rotateY(270deg) translateZ(calc(var(--w, 700px) / 2)); }
-.tour-face img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
-.tour-pe { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
-.tour-abas { display: flex; flex-wrap: wrap; gap: 6px; }
-/* sempre 3 + 3, em qualquer língua (no chinês as abas curtas caíam 5 + 1): quebra fixa depois da 3ª */
-.tour-abas { row-gap: 0; margin-block: -3px; }
-.tour-abas > * { margin-block: 3px; }
-.tour-abas::before { content: ""; flex-basis: 100%; order: 1; }
-.tour-abas > :nth-child(n+4) { order: 2; }
-.tour-legenda { color: var(--text-2); font-size: 14.5px; max-width: 46ch; text-align: right; min-height: 3em; }
+/* As fotos do jogo no topo: uma tela por vez, numa moldura 16:9. Embaixo, uma aba por tela; a barrinha verde em cima
+   da aba marcada enche durante os 6,5 s que a foto fica na tela (js/telas-do-jogo.js tem a lista). */
+.telas { display: grid; gap: 14px; }
+.telas-quadro { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r); overflow: hidden; background: var(--ground); border: 1px solid var(--line-strong); box-shadow: var(--sombra); }
+.telas-quadro img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s var(--ease); }
+.telas-quadro img.on { opacity: 1; }
+.telas-abas { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0 8px; }
+.telas-abas button { position: relative; min-width: 0; height: 44px; padding: 10px 0 0; border: 0; background: none; color: var(--text-2); font: 600 14.5px/1.2 var(--body); text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; transition: color .15s; }
+.telas-abas button::before, .telas-abas button::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; border-radius: 1px; background: var(--line-strong); }
+.telas-abas button::after { background: var(--mint); transform: scaleX(0); transform-origin: left; }
+.telas-abas button:hover { color: var(--text); }
+.telas-abas button:focus-visible { outline-offset: 0; }
+.telas-abas [aria-selected="true"] { color: var(--text); }
+.telas-abas [aria-selected="true"]::after { transform: none; }
+.telas.andando .telas-abas [aria-selected="true"]::after { animation: telas-tempo 6.5s linear both; }
+@keyframes telas-tempo { from { transform: scaleX(0); } to { transform: none; } }
+.telas-pe { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; }
+.telas-legenda { min-height: 3em; max-width: 60ch; color: var(--text-2); font-size: 14.5px; }
+.telas-pausa { flex: none; min-height: 0; color: var(--text-2); }
 
 .inicio-grade { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 22px; padding: 30px 0 22px; align-items: start; }
 .coluna { display: grid; gap: 22px; align-content: start; }
@@ -516,10 +517,10 @@ span.cmapa-capa svg { width: 100%; height: 100%; display: block; }
 .placar-topo .vals { display: flex; gap: 22px; flex-wrap: wrap; justify-content: flex-end; }
 .placar-topo .vals div { display: grid; gap: 2px; text-align: right; }
 .placar-topo .vals b { font: 700 18px var(--display); }
-.rot-v { color: var(--text-3); font: 600 11px var(--display); letter-spacing: .07em; text-transform: uppercase; }
+.rot-v { color: var(--text-3); font: 600 12px var(--display); letter-spacing: .07em; text-transform: uppercase; }
 .placar-tab { padding: 6px 12px 12px; }
 .tabela .jz { font-weight: 600; }
-.tabela th.jz { color: var(--c); font-family: var(--display); font-size: 11.5px; letter-spacing: .05em; }
+.tabela th.jz { color: var(--c); font-family: var(--display); font-size: 12px; letter-spacing: .05em; }
 
 /* ---------------------------------------------------------------- perfil */
 
@@ -536,7 +537,7 @@ span.cmapa-capa svg { width: 100%; height: 100%; display: block; }
 .etiqueta i { width: 7px; height: 7px; border-radius: 50%; background: var(--mint); }
 .perfil-rank { text-align: right; }
 .perfil-rank b { display: block; font: 700 42px/1 var(--display); color: var(--mint); }
-.perfil-rank span { color: var(--text-3); font: 600 11.5px var(--display); letter-spacing: .08em; text-transform: uppercase; }
+.perfil-rank span { color: var(--text-3); font: 600 12px var(--display); letter-spacing: .08em; text-transform: uppercase; }
 
 .perfil-stats { display: grid; grid-template-columns: minmax(0, 1fr) 340px; }
 .perfil-stats > div { padding: 20px 22px; }
@@ -550,13 +551,13 @@ span.cmapa-capa svg { width: 100%; height: 100%; display: block; }
 .valores div { display: grid; gap: 3px; }
 .valores b { font: 700 22px/1.1 var(--display); }
 .notas-cont { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; margin-top: 20px; }
-.jcel { display: flex; align-items: center; justify-content: space-between; gap: 6px; height: 34px; padding: 0 10px; border-radius: 7px; border: 1.5px solid var(--c); color: var(--c); background: color-mix(in srgb, var(--c) 6%, transparent); font: 600 11.5px/1 var(--display); letter-spacing: .05em; text-transform: uppercase; }
+.jcel { display: flex; align-items: center; justify-content: space-between; gap: 6px; height: 34px; padding: 0 10px; border-radius: 7px; border: 1.5px solid var(--c); color: var(--c); background: color-mix(in srgb, var(--c) 6%, transparent); font: 600 12px/1 var(--display); letter-spacing: .05em; text-transform: uppercase; }
 .jcel b { color: var(--text); font-size: 15px; letter-spacing: 0; }
 .jcel.apagada { opacity: .42; }
 .grafico { width: 100%; height: auto; margin-top: 8px; }
 .grafico .lin { fill: none; stroke: var(--mint); stroke-width: 2; stroke-linejoin: round; }
 .grafico .area { fill: url(#gGraf); }
-.grafico text { fill: var(--text-3); font: 600 11px var(--display); }
+.grafico text { fill: var(--text-3); font: 600 12px var(--display); }
 
 .lista-jogadas { display: grid; gap: 6px; }
 .jogada { display: grid; grid-template-columns: 104px minmax(0, 1fr) auto auto; align-items: center; gap: 16px; padding: 7px 14px 7px 7px; border-radius: 9px; background: var(--panel); border: 1px solid var(--line); transition: background .15s, border-color .15s; }
@@ -616,37 +617,63 @@ a.jogada:hover { background: var(--panel-hi); border-color: var(--line-strong); 
 .versao li:last-child { border-bottom: 0; }
 .versao li .chip { justify-self: start; }
 
-/* ---------------------------------------------------------------- baixar */
+/* ---------------------------------------------------------------- baixar: um botão no meio e três passos com imagem */
 
-.baixar-grade { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 18px; align-items: start; }
-.baixar-cartao { padding: 26px; display: grid; gap: 18px; }
-.baixar-cartao h2 { font-size: 28px; }
-.baixar-cartao .plat { display: flex; align-items: center; gap: 8px; color: var(--text-2); font-weight: 600; }
-.baixar-cartao .plat .ic { color: var(--mint); }
-.det { display: flex; flex-wrap: wrap; gap: 8px 26px; color: var(--text-2); font-size: 14.5px; }
-.det b { color: var(--text); font-weight: 600; }
-.baixar-cartao .btn { justify-self: start; }
-.passos-inst { display: grid; counter-reset: passo; }
-.passo { display: grid; grid-template-columns: 44px minmax(0, 1fr) 200px; gap: 18px; align-items: center; padding: 16px 18px; border-bottom: 1px solid var(--line); }
-.passo:last-child { border-bottom: 0; }
-.passo::before { counter-increment: passo; content: counter(passo); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 9px; border: 1.5px solid var(--mint); color: var(--mint); font: 700 17px var(--display); }
-.passo h3 { font-size: 17px; }
-.passo p { color: var(--text-2); font-size: 14.5px; margin-top: 3px; }
-.passo img { width: 200px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); }
+.baixar-topo { padding: 64px 0 36px; text-align: center; }
+.baixar-topo h1 { font-size: clamp(34px, 4.2vw, 52px); }
+.baixar-topo .sub { margin: 14px auto 0; max-width: 60ch; color: var(--text-2); font-size: 18px; }
+.baixar-botao { margin-top: 30px; max-width: 100%; }
+.baixar-linha { margin-top: 14px; color: var(--text-3); font-size: 14px; overflow-wrap: anywhere; }
+.baixar-linha a { color: var(--text-2); text-decoration: underline; text-underline-offset: 3px; }
+.baixar-linha a:hover { color: var(--text); }
+.baixar-pag { display: grid; gap: 34px; width: min(1000px, 100% - var(--gut) * 2); padding: 10px 0 70px; }
+.baixar-passos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.baixar-passos > li { display: grid; grid-template-rows: auto 1fr; gap: 16px; padding: 10px 10px 20px; border-radius: var(--r); background: var(--panel); border: 1px solid var(--line); }
+.passo-quadro { position: relative; aspect-ratio: 4 / 3; border-radius: 7px; overflow: hidden; background: var(--ground); border: 1px solid var(--line); }
+.passo-quadro img { width: 100%; height: 100%; object-fit: cover; }
+.passo-txt { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: start; padding: 0 6px; }
+.passo-n { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 7px; border: 1.5px solid var(--mint); color: var(--mint); font: 700 15px var(--display); }
+.passo-txt h3 { padding-top: 4px; font-size: 17px; line-height: 1.3; overflow-wrap: anywhere; }
+.passo-txt p { margin-top: 6px; color: var(--text-2); font-size: 15px; }
+.passo-txt p b { color: var(--text); font-weight: 600; }
+/* passo 1: a pasta Fube, com o Fube.exe marcado em verde (o que abrir) */
+.passo-pasta { display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; color: var(--text-2); font: 500 14.5px var(--body); }
+.pasta-cab { display: flex; align-items: center; gap: 10px; padding: 0 10px 10px; margin-bottom: 6px; border-bottom: 1px solid var(--line); color: var(--text); font-weight: 600; }
+.pasta-lin { display: flex; align-items: center; gap: 10px; min-height: 32px; padding: 0 10px; border-radius: 6px; border: 1px solid transparent; }
+.passo-pasta .arq { flex: none; width: 13px; height: 15px; border-radius: 2px; border: 1.5px solid var(--text-3); }
+.passo-pasta .arq.pasta { width: 16px; height: 13px; border-radius: 2px 5px 2px 2px; border-color: var(--warn); }
+.passo-pasta .arq.exe { border-color: var(--mint); }
+.pasta-lin.on { color: var(--text); border-color: var(--mint); }
+.pasta-lin.fraca { opacity: .5; }
+/* passo 2: o aviso do Windows desenhado, com o lugar de clicar em verde */
+.passo-windows { display: flex; flex-direction: column; gap: 10px; padding: 18px; background: #1D4A86; border-color: #2B5C9E; color: #fff; }
+.passo-windows b { margin-bottom: 4px; font: 600 16px/1.25 var(--body); }
+.passo-windows .lin { display: block; height: 5px; border-radius: 3px; background: rgba(255, 255, 255, .32); }
+.passo-windows .mais-info { align-self: flex-start; margin-top: 6px; padding: 3px 6px; border: 2px solid var(--mint); border-radius: 4px; font-size: 13.5px; text-decoration: underline; text-underline-offset: 2px; }
+.passo-windows .nao-exec { position: absolute; right: 14px; bottom: 14px; padding: 6px 14px; border: 1px solid rgba(255, 255, 255, .8); font-size: 13px; font-weight: 600; }
+/* o resto em linhas que abrem com um clique */
+.baixar-mais { overflow: hidden; }
+.baixar-mais details + details { border-top: 1px solid var(--line); }
+.baixar-mais summary { display: grid; grid-template-columns: 12px minmax(150px, 230px) minmax(0, 1fr); align-items: center; gap: 14px; min-height: 54px; padding: 10px 18px; cursor: pointer; list-style: none; transition: background .15s; }
+.baixar-mais summary::-webkit-details-marker { display: none; }
+.baixar-mais summary::before { content: ""; width: 0; height: 0; border-left: 6px solid var(--text-3); border-block: 4.5px solid transparent; transition: transform .15s; }
+.baixar-mais details[open] > summary::before { transform: rotate(90deg); }
+.baixar-mais summary:hover { background: var(--panel-hi); }
+.baixar-mais summary:focus-visible { outline-offset: -3px; }
+.baixar-mais summary b { font-weight: 600; }
+.baixar-mais summary span { color: var(--text-2); font-size: 14.5px; }
+.det-corpo { padding: 2px 18px 18px 62px; }
+.det-texto { display: grid; gap: 10px; }
+.det-texto p { max-width: 72ch; font-size: 15px; }
+.det-texto code { user-select: all; }
+.baixar-mais .linhas-info { max-width: 620px; }
 .pacote { display: grid; }
-.pacote > div { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 14px; padding: 12px 18px; border-bottom: 1px solid var(--line); align-items: baseline; }
+.pacote > div { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 14px; padding: 9px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
 .pacote > div:last-child { border-bottom: 0; }
 .pacote p { color: var(--text-2); font-size: 14.5px; }
-.hash { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin-top: -6px; font-size: 13px; color: var(--text-3); }
+.hash { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; font-size: 13px; color: var(--text-3); }
 .hash span { font-weight: 600; letter-spacing: .04em; }
-.hash code { font-size: 12px; overflow-wrap: anywhere; color: var(--text-2); background: none; border: 0; padding: 0; user-select: all; }
-.aviso-windows, .pack-corpo { display: grid; gap: 10px; }
-.aviso-windows p, .pack-corpo p { font-size: 15px; max-width: 72ch; }
-.aviso-windows code { user-select: all; white-space: nowrap; }
-.pack-num { display: flex; flex-wrap: wrap; gap: 10px 34px; margin-bottom: 4px; }
-.pack-num > div { display: grid; gap: 2px; }
-.pack-num b { font: 700 26px/1.1 var(--display); color: var(--text); }
-.pack-num > div > span { color: var(--text-2); font-size: 13.5px; }
+.hash code { font-size: 12.5px; overflow-wrap: anywhere; color: var(--text-2); background: none; border: 0; padding: 0; user-select: all; }
 
 /* ---------------------------------------------------------------- conta (o cubo do login) */
 
@@ -685,32 +712,64 @@ a.jogada:hover { background: var(--panel-hi); border-color: var(--line-strong); 
 .conta-dica { margin-top: 26px; color: var(--text-3); font-size: 15px; }
 .conta-feita { padding: 32px; display: grid; gap: 18px; width: min(480px, 100%); border-color: color-mix(in srgb, var(--mint) 45%, var(--line-strong)); }
 
-/* ---------------------------------------------------------------- como jogar */
+/* ---------------------------------------------------------------- como jogar: o índice em grupos e as seções com o texto à
+   esquerda (430 px) e a tabela ou o exemplo do lado. Quando a coluna fica estreita, o lado desce para baixo do texto. */
 
-.cj-grade { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 44px; align-items: start; padding: 30px 0 30px; }
-.indice { position: sticky; top: calc(var(--topo) + 20px); display: grid; gap: 1px; border-left: 1px solid var(--line); }
-.indice a { margin-left: -1px; padding: 7px 14px; border-left: 2px solid transparent; color: var(--text-2); font: 600 14.5px var(--body); transition: color .15s, border-color .15s; }
+.cj-topo { padding: 30px 0 8px; }
+.trilha { display: flex; flex-wrap: wrap; gap: 6px 10px; color: var(--text-3); font-size: 14px; }
+.trilha a { color: var(--text-2); }
+.trilha a:hover { color: var(--text); }
+.cj-topo h1 { margin-top: 12px; font-size: clamp(32px, 3.4vw, 40px); }
+.cj-topo .sub { margin-top: 8px; color: var(--text-2); font-size: 17px; }
+.cj-grade { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 44px; align-items: start; padding: 26px 0 40px; }
+.indice { position: sticky; top: calc(var(--topo) + 20px); display: grid; gap: 1px; border-left: 1px solid var(--line); padding-bottom: 8px; }
+.indice-grupo { margin: 16px 0 5px 14px; color: var(--text-3); font: 600 13px var(--body); }
+.indice-grupo:first-child { margin-top: 4px; }
+.indice a { margin-left: -1px; padding: 6px 14px 6px 26px; border-left: 2px solid transparent; color: var(--text-2); font: 600 14.5px var(--body); transition: color .15s, border-color .15s; }
 .indice a:hover { color: var(--text); }
 .indice a.on { color: var(--text); border-left-color: var(--mint); }
-.cj-sec { padding-bottom: 50px; scroll-margin-top: calc(var(--topo) + 20px); }
-.cj-sec h2 { font-size: 28px; margin-bottom: 14px; }
-.cj-sec > p { max-width: 70ch; margin-bottom: 14px; color: #C3C9D4; font-size: 17px; line-height: 1.62; }
-.cj-sec > p strong { color: var(--text); font-weight: 600; }
-.teclas-pista { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 6px; }
-.tecla-cubo { display: grid; place-items: center; min-width: 76px; height: 76px; padding: 0 4px; border-radius: 12px; background: color-mix(in srgb, var(--c) 10%, var(--panel)); border: 1.5px solid var(--c); font: 700 28px var(--display); }
-.tecla-cubo small { display: block; color: var(--text-3); font: 600 10px var(--display); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; } /* rótulo longo em outra língua alarga o cubo em vez de quebrar */
-html:lang(ru) .tecla-cubo small { letter-spacing: .03em; } /* cirílico em caixa alta é mais largo: "ПРАВ. СРЕД." cabe nos 76px */
-.treino { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 16px; padding: 14px; margin-top: 18px; }
+.cj-conteudo { container-type: inline-size; min-width: 0; }
+.cj-sec { scroll-margin-top: calc(var(--topo) + 20px); }
+.cj-sec + .cj-sec { margin-top: 46px; padding-top: 30px; border-top: 1px solid var(--line); }
+.cj-sec h2 { font-size: 26px; margin-bottom: 14px; }
+.cj-linha { display: grid; grid-template-columns: 430px minmax(0, 1fr); gap: 36px; align-items: start; }
+.cj-txt p, .cj-p, .cj-mais p { margin-bottom: 14px; color: #C3C9D4; font-size: 16.5px; line-height: 1.62; }
+.cj-p, .cj-mais p { max-width: 72ch; }
+.cj-txt p:last-child, .cj-mais p:last-child { margin-bottom: 0; }
+.cj-txt strong, .cj-p strong, .cj-mais strong { color: var(--text); font-weight: 600; }
+.cj-txt p.mais-fraco { color: var(--text-3); font-size: 15px; }
+.cj-lado .tab-simples { margin-top: 0; }
+.cj-mais { margin-top: 22px; }
+.cj-mais + .rolagem { margin-top: 18px; }
+.cj-nota { margin-top: 14px; color: var(--text-3); font-size: 14px; line-height: 1.55; }
+.cj-nota em { font-style: normal; color: var(--text-2); }
+@container (max-width: 820px) {
+  .cj-linha { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+}
+/* treino: a pista do lado do básico, com a contagem de julgamentos embaixo */
+.treino { display: grid; gap: 12px; padding: 12px; }
 .palco { position: relative; }
 .palco canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
-.treino .palco { height: 460px; border-radius: 10px; overflow: hidden; touch-action: none; background: radial-gradient(60% 50% at 50% 70%, rgba(74, 141, 255, .08), transparent), #0C0E14; }
-.treino .lado { display: grid; gap: 14px; align-content: start; }
-.treino .acc { font: 700 38px/1 var(--display); }
-.treino .combo { color: var(--text-2); font: 600 14px var(--display); }
-.jtab { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.treino .palco { height: 420px; border-radius: 8px; overflow: hidden; touch-action: none; background: radial-gradient(60% 50% at 50% 70%, rgba(74, 141, 255, .08), transparent), #0C0E14; }
+.treino .jtab { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.treino-pe { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.treino .acc { font: 700 24px/1 var(--display); }
+.treino .combo { margin-left: 8px; color: var(--text-2); font: 600 14px var(--display); }
 .treino .ctrl { display: flex; flex-wrap: wrap; gap: 8px; }
 .treino .ctrl .btn { height: 38px; padding: 0 14px; font-size: 14px; }
-.treino .comecar { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; background: rgba(10, 12, 17, .62); backdrop-filter: blur(3px); }
+.treino-dica { font-size: 13.5px; }
+/* nota segurada desenhada: a moldura de soltar em cima, o tubo e o começo da nota embaixo */
+.segurada { display: flex; align-items: center; gap: 24px; margin: 0; }
+.seg-desenho { display: grid; grid-template-rows: 22px 120px 38px; width: 50px; flex: none; }
+.seg-moldura { border: 2px solid #fff; border-radius: 3px; }
+.seg-tubo { margin: 0 4px; border-inline: 1.5px solid var(--mint); background: color-mix(in srgb, var(--mint) 16%, var(--ground)); }
+.seg-comeco { border-radius: 3px; background: var(--mint); }
+.segurada figcaption { max-width: 30ch; color: var(--text-2); font-size: 14.5px; }
+.notas-fila { display: flex; flex-wrap: wrap; gap: 10px; }
+.notas-fila > div { display: grid; gap: 6px; justify-items: center; }
+.notas-fila span { font-size: 13px; }
+.cj-lado .calc { grid-template-columns: minmax(0, 1fr); margin-top: 0; }
+.tab-fp th:not(:first-child), .tab-fp td:not(:first-child) { text-align: right; }
 .tab-simples { width: 100%; margin-top: 8px; border-collapse: collapse; font-size: 15px; }
 .tab-simples th { padding: 10px 12px; border-bottom: 1px solid var(--line-strong); text-align: left; color: var(--text-3); font: 600 13px var(--body); }
 .tab-simples td { padding: 10px 12px; border-bottom: 1px solid var(--line); color: #CDD3DE; }
@@ -729,13 +788,16 @@ html:lang(ru) .tecla-cubo small { letter-spacing: .03em; } /* cirílico em caixa
 .calc input[type=range] { width: 100%; accent-color: var(--mint); }
 .calc .res { padding: 20px; border-radius: 10px; background: var(--ground); border: 1px solid rgba(59, 229, 154, .35); text-align: center; }
 .calc .res b { display: block; color: var(--mint); font: 700 44px/1 var(--display); }
-.calc .res span { display: block; margin-top: 8px; color: var(--text-3); font: 600 12px var(--display); letter-spacing: .08em; text-transform: uppercase; }
+.calc .res > span { display: block; margin-top: 8px; color: var(--text-3); font: 600 12px var(--display); letter-spacing: .08em; text-transform: uppercase; }
 .calc .res .nota { margin-top: 12px; }
+#vNota { margin-top: 12px; }
 .cards-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
 .card-mini { padding: 18px; border-radius: var(--r); background: var(--panel); border: 1px solid var(--line); }
 .card-mini h3 { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; font-size: 17px; }
 .card-mini h3 .ic { color: var(--mint); }
 .card-mini p { color: var(--text-2); font-size: 15px; }
+.treino .comecar { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; background: rgba(10, 12, 17, .62); backdrop-filter: blur(3px); }
+.jtab { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
 
 /* ---------------------------------------------------------------- 404 */
 
@@ -743,6 +805,7 @@ html:lang(ru) .tecla-cubo small { letter-spacing: .03em; } /* cirílico em caixa
 .erro404 .glifo { width: 96px; height: 96px; margin: 0 auto; }
 .erro404 h1 { margin-top: 18px; font-size: clamp(30px, 4vw, 42px); }
 .erro404 p { margin: 12px auto 26px; max-width: 46ch; color: var(--text-2); }
+.carregando { padding: 48px 0; color: var(--text-2); }
 
 /* ---------------------------------------------------------------- rodapé */
 
@@ -808,14 +871,15 @@ html:lang(ru) .tecla-cubo small { letter-spacing: .03em; } /* cirílico em caixa
   .topo .wrap { width: calc(100% - var(--gut)); margin-left: var(--gut); margin-right: 0; }
   .topo-dir { border-right: 0; }
   .heroi .wrap { grid-template-columns: minmax(0, 1fr); gap: 34px; padding: 44px 0 36px; }
-  .inicio-grade, .baixar-grade, .perfil-stats, .conta-pag { grid-template-columns: minmax(0, 1fr); }
+  .inicio-grade, .perfil-stats, .conta-pag { grid-template-columns: minmax(0, 1fr); }
+  .baixar-passos { grid-template-columns: minmax(0, 1fr); max-width: 560px; justify-self: center; width: 100%; }
   .perfil-stats > div + div { border-left: 0; border-top: 1px solid var(--line); }
   .mapa-topo .wrap { grid-template-columns: minmax(0, 1fr); min-height: 0; padding-top: 22px; }
   .mapa-esq .voltar { margin-bottom: 70px; }
   .mapa-info3 { grid-template-columns: minmax(0, 1fr); }
   .grade-noticias { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .noticia-grande { grid-template-columns: minmax(0, 1fr); }
-  .cj-grade { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .cj-grade { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 14px; }
   .indice { display: none; }
   .conta-txt { order: 2; }
   .rodape .wrap { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -838,12 +902,8 @@ html:lang(ru) .tecla-cubo small { letter-spacing: .03em; } /* cirílico em caixa
   .heroi .acoes .btn { flex: 1 1 auto; gap: 8px; padding: 0 16px; } /* "Descargar para Windows · próximamente" cabe em 343px */
   .heroi .acoes .btn .dica { padding-left: 10px; }
   .tabela th, .tabela td, .tab-simples th, .tab-simples td { padding-inline: 9px; } /* cabeçalhos em russo/espanhol mais longos sem rolar de lado */
-  .tour-pe { flex-direction: column; }
-  .tour-cubo { --tx: 2%; --s: .74; }
-  .tour-abas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; }
-  .tour-abas::before { display: none; }
-  .tour-abas .pilula { justify-content: center; }
-  .tour-legenda { text-align: left; min-height: 0; }
+  .telas-abas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .telas-legenda { min-height: 0; }
   .grade-mapas { grid-template-columns: minmax(0, 1fr); }
   .cmapa .pontos-dif i:nth-of-type(n+7), .cmapa .pontos-dif .mais { display: none; }
   .cmapa { grid-template-columns: 96px minmax(0, 1fr); height: 100px; }
@@ -875,10 +935,13 @@ html:lang(ru) .tecla-cubo small { letter-spacing: .03em; } /* cirílico em caixa
   .jogada .mini { width: 76px; }
   .jogada .nota-col { display: none; }
   .jogada .vals { min-width: 0; }
-  .passo { grid-template-columns: 40px minmax(0, 1fr); }
-  .passo img { grid-column: 2; width: 100%; }
+  .baixar-topo { padding-top: 40px; }
+  .baixar-topo .sub { font-size: 16px; }
+  .baixar-botao { white-space: normal; height: auto; min-height: 50px; padding-block: 10px; line-height: 1.2; }
+  .baixar-mais summary { grid-template-columns: 12px minmax(0, 1fr); row-gap: 2px; }
+  .baixar-mais summary span { grid-column: 2; }
+  .det-corpo { padding: 2px 16px 16px 42px; }
   .pacote > div { grid-template-columns: 1fr; gap: 4px; }
-  .treino { grid-template-columns: 1fr; }
   .treino .palco { height: 380px; }
   .calc { grid-template-columns: 1fr; }
   .cards-2 { grid-template-columns: 1fr; }
@@ -893,6 +956,19 @@ html:lang(ru) .tecla-cubo small { letter-spacing: .03em; } /* cirílico em caixa
 }
 @media (max-width: 680px) {
   .cena { --alto: 600px; }
+}
+
+/* Celular: todo alvo de toque com pelo menos 44 px no lado menor, com espaço interno (a letra fica do mesmo tamanho). */
+@media (max-width: 760px) {
+  .btn:not(.btn-grande), .treino .ctrl .btn { height: 44px; }
+  .btn-txt, .voltar { min-height: 44px; }
+  .pilula, .lingua-grupo .pilula, .calc .calc-mods .pilula { height: 44px; }
+  .ordens button { height: 44px; }
+  .paginacao a, .paginacao span { min-width: 44px; height: 44px; }
+  .dif { width: 44px; height: 44px; }
+  .topo .marca { min-height: 44px; }
+  .rodape ul { gap: 0; }
+  .rodape li a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

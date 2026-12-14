@@ -26,6 +26,12 @@ createServer(async (req, res) => {
     res.writeHead(200, { "Content-Type": tipos[extname(arq).toLowerCase()] || "application/octet-stream", "Cache-Control": "no-cache" });
     res.end(corpo);
   } catch {
-    res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" }).end("Não encontrado");
+    // como o GitHub Pages: o que não existe recebe o 404.html, com status 404
+    try {
+      const corpo = await readFile(join(raiz, "404.html"));
+      res.writeHead(404, { "Content-Type": tipos[".html"], "Cache-Control": "no-cache" }).end(corpo);
+    } catch {
+      res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" }).end("Não encontrado");
+    }
   }
 }).listen(porta, "127.0.0.1", () => console.log(`Fube site em http://localhost:${porta}`));

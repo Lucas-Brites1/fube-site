@@ -14,16 +14,18 @@ Abra http://localhost:5178. Para parar, Ctrl+C.
 
 Abrir o `index.html` direto (file://) não funciona, porque os módulos JS precisam de um servidor. Qualquer servidor estático serve, por exemplo `python -m http.server 5178`.
 
+Um endereço sem `#`, como `fubegame.com/como-jogar`, cai no `404.html`, que leva para `/#/como-jogar`. O GitHub Pages serve esse arquivo sozinho, e o `serve.mjs` faz o mesmo.
+
 ## Dados
 
 - **Mapas e pack inicial**: `data/mapas.js` tem os sets 4K do pack inicial (títulos, dificuldades, estrelas, OD, BPM e duração; sem áudio) e `data/pack-inicial.json` a lista que o jogo oferece baixar pelo mirror na primeira vez que abre. Os dois saem de `node ferramentas/mapas.mjs`, que lê o `library.json` do jogo, junta os sets de iniciante de `fube/Tools/pack-inicial/iniciantes.json` (os números de cada dificuldade vêm dos `.osu` do catboy.best, com as contas do jogo, e ficam em `ferramentas/extras-cache.json`) e recorta a arte que faltar. O pack do site tem que ficar igual à cópia de reserva do jogo, `fube/Assets/Fube/Resources/pack-inicial.json`. Nenhum arquivo de mapa ou música fica no site.
 - **Arte dos mapas**: `img/mapas/<set>-p.jpg` (480×270, listas) e `<set>-g.jpg` (1600×600, cabeçalhos), recortadas do fundo de cada mapa da biblioteca local do jogo. Um mapa sem arte cai na capa desenhada (escada de cubos).
-- **Capturas do jogo**: `img/jogo/` (cubo de capturas do início, notícias, passos do download), em 1600 e 800 px de largura, mais um recorte de detalhe (`-d.jpg`, 480×270) para as miniaturas. Cada imagem leva a origem gravada num comentário do JPG (`impeccable embed-prompt --scan img/` confere).
+- **Capturas do jogo**: `img/jogo/` (fotos do topo do início, notícias, passos do download), em 1600 e 800 px de largura, mais um recorte de detalhe (`-d.jpg`, 480×270) para as miniaturas e um 4:3 (`-b.jpg`, 640×480) para os passos do Baixar. Cada imagem leva a origem gravada num comentário do JPG (`impeccable embed-prompt --scan img/` confere).
 - **Ranking, perfis, placares e conta**: vêm do Supabase do Fube (`rankings`, `profile`, `map_scores`, `profiles`, só leitura) e da função `account` para entrar e criar conta. Não há dados inventados: com o banco vazio, cada tela diz que ainda não tem ninguém. (O modo de exemplo, com 64 jogadores inventados, saiu em 13 dez 2026, no lançamento do FB1.0.)
 
 ## Online
 
-A função `account` aceita chamadas do site desde 12 dez 2026 (CORS, versão 2; detalhes em `docs/cors-da-funcao-account.md`). Ela só libera `http://localhost:5178` e `http://127.0.0.1:5178`: quando o site for publicado, ponha o endereço dele no segredo `SITE_ORIGINS` da função. Entrar e criar conta pelo site ainda não foram feitos com uma conta de verdade.
+A função `account` aceita chamadas do site desde 12 dez 2026 (CORS, versão 2; detalhes em `docs/cors-da-funcao-account.md`). Ela libera `http://localhost:5178`, `http://127.0.0.1:5178` e os endereços do segredo `SITE_ORIGINS` da função, que desde 13 dez 2026 tem `https://fubegame.com`, `https://www.fubegame.com` e `https://lucas-brites1.github.io`. Um endereço novo para o site precisa entrar nesse segredo.
 
 ## Antes de publicar
 
@@ -32,7 +34,13 @@ A função `account` aceita chamadas do site desde 12 dez 2026 (CORS, versão 2;
 
 ## Download
 
-O `.zip` do jogo fica nas Releases deste repositório. `download` em `js/config.js` diz qual tag procurar (hoje `FB1.0`) e o nome do arquivo. O site pergunta à API do GitHub e, quando a release tem o `.zip`, o botão liga sozinho com o tamanho e o SHA-256. Antes disso, aparece desligado com um aviso. Para uma versão nova, crie a release com o `.zip` e troque a tag e o nome do arquivo em `config.js`.
+O `.zip` do jogo fica nas Releases deste repositório. O botão de download sai de três lugares, nesta ordem (`release()` em `js/api.js`):
+
+1. `data/versao.json`, publicado junto com o site: os campos do `manifesto.json` da release, mais `data` (a hora da publicação) e `extraido` (os bytes da pasta do jogo depois de extrair o `.zip`, para a linha "Espaço" da página Baixar).
+2. A API do GitHub, se o arquivo não carregar.
+3. O link fixo da release, montado com a tag e o nome do arquivo de `download` em `js/config.js`, se a API também falhar (aí o botão aparece sem o tamanho).
+
+Para uma versão nova: crie a release com o `.zip`, troque a tag e o nome do arquivo em `config.js` e atualize `data/versao.json` (hoje FB1.2).
 
 Antes de subir um `.zip`, passe o antivírus do Windows nele (`MpCmdRun.exe -Scan -ScanType 3 -File <zip>`). A página de download avisa sobre o SmartScreen, porque o jogo ainda não é assinado.
 
@@ -66,11 +74,11 @@ Números, porcentagens e datas saem na língua escolhida pelo `Intl` (`n0`, `n1`
 
 Não traduza nomes de músicas, artistas, mapeadores, dificuldades e jogadores, ids de set, `BPM`/`OD`/`HP`/`ms`/`FP`, notas (S+, S, A…) nem nomes de teclas. Russo e espanhol saem até uns 40% mais longos que o pt-BR: evite largura fixa justa para texto.
 
-**Fontes**: Chakra Petch e Barlow só têm latim. Como no jogo, Noto Sans (cirílico) e Noto Sans SC (chinês) entram de reserva, recortadas das fontes do jogo em woff2 (26 KB e uns 120 KB por peso). O navegador só baixa cada uma quando a página tem um caractere dela.
+**Fontes**: Chakra Petch e Barlow só têm latim, e o site usa um recorte delas em woff2 (uns 20 KB cada Chakra e 30 KB cada Barlow, contra 77 a 106 KB dos `.ttf`). `python -I ferramentas/fontes-latim.py` refaz o recorte a partir dos `.ttf` da pasta `fonts/`: rode de novo se um texto em pt-BR, inglês ou espanhol ganhar um caractere fora do latim comum. Como no jogo, Noto Sans (cirílico) e Noto Sans SC (chinês) entram de reserva, recortadas das fontes do jogo em woff2 (26 KB e uns 120 KB por peso). O navegador só baixa cada uma quando a página tem um caractere dela.
 
 **Capturas do jogo**: as de pt-BR ficam em `img/jogo/`, e as de outra língua vão em `img/jogo/<en|es|zh-Hans|ru>/`, com os mesmos nomes. No código, peça sempre `imgJogo("06d-partida-p.jpg")` (de `js/i18n.js`), nunca o caminho direto. Ele usa a captura da língua escolhida se ela estiver em `js/capturas.js` e, se não estiver, a de pt-BR, então nenhuma imagem dá 404. Depois de pôr ou tirar capturas numa dessas pastas, rode `node ferramentas/capturas.mjs` para refazer a lista. O jogo tira as capturas mudo e sem gravar nada: `Fube.exe -shots <pasta> -mute -lang en`. No modo de captura o jogador é o fictício "Player 1" (#1 do ranking) e o X1 é Player 1 contra Player 2, nunca uma conta real.
 
-Para refazer todas as imagens do jogo de uma vez: ponha as 13 telas (PNG 1920×1080) em `fube/Capturas/site/<pt-BR|en|es|zh-Hans|ru>/` e rode `node ferramentas/capturas-jogo.mjs`. Ele gera, em cada língua, a de 1600, a `-p` de 800, o recorte de detalhe `-d` e os quadrados `-q`/`-qp` do cubo, grava a origem em cada JPG e refaz `js/capturas.js`. Os recortes ficam na `TABELA` do script; `node ferramentas/capturas-jogo.mjs "" 08-resultados` refaz só uma tela.
+Para refazer todas as imagens do jogo de uma vez: ponha as telas (PNG 1920×1080) em `fube/Capturas/site/<pt-BR|en|es|zh-Hans|ru>/` e rode `node ferramentas/capturas-jogo.mjs`. Ele gera, em cada língua, a de 1600, a `-p` de 800 e os recortes que a tela pede (`-d` de detalhe, `-b` 4:3, `-q`/`-qp` quadrados), grava a origem em cada JPG e refaz `js/capturas.js`. Os recortes ficam na `TABELA` do script; `node ferramentas/capturas-jogo.mjs "" 08-resultados` refaz só uma tela.
 
 ## Estrutura
 
@@ -81,19 +89,22 @@ js/app.js           rotas (#/mapas, #/jogador/nome…), busca, conta no topo, se
 js/i18n.js          idiomas: t(), tp(), k(), a língua escolhida (ver "Idiomas")
 js/lang/            as traduções: en.js, es.js, zh-Hans.js, ru.js
 js/capturas.js      as capturas do jogo que já existem em cada língua (gerado por ferramentas/capturas.mjs)
+js/telas-do-jogo.js as fotos que passam no topo do início, em ordem (trocar uma foto: ver o comentário do arquivo)
 js/paginas/*.js     uma página por arquivo
 js/pista.js         a pista de 4 cubos em canvas (treino do Como jogar)
-js/cubo3d.js        segurar e arrastar para girar os cubos 3D (capturas do início e conta)
+js/cubo3d.js        segurar e arrastar para girar o cubo 3D da conta
 js/pecas.js         peças repetidas: cabeçalho com arte, cartão de mapa, recorde
 js/api.js           dados: Supabase e a release do download
 js/conteudo.js      notícias e changelog
 js/config.js        Supabase, release do download e pack inicial
 data/mapas.js       mapas do pack inicial (gerado por ferramentas/mapas.mjs)
+data/versao.json    a versão do jogo que o botão de download oferece (ver "Download")
+404.html            leva um endereço sem # para a rota certa (ver "Rodar")
 img/mapas/          arte dos mapas (ver "Antes de publicar")
 img/jogo/           capturas do jogo (1600, -p 800, -d detalhe, -q 900×900 e -qp 540×540 para as faces do cubo); img/jogo/<cod>/ nas outras línguas
 img/fundo-cubos.svg o fundo de cubos coloridos (gerado por ferramentas/fundo-cubos.mjs)
-fonts/              Chakra Petch e Barlow, mais Noto Sans e Noto Sans SC para russo e chinês (licença OFL)
-ferramentas/        mapas.mjs (lista de mapas, pack inicial e arte, do library.json), icones.mjs (gera os ícones do site a partir dos do jogo, no sprite do index.html), idiomas.mjs (confere as traduções), capturas-jogo.mjs (gera as imagens do jogo por língua), capturas.mjs (lista as capturas por língua), fontes-idiomas.py (recorta as fontes Noto) e fundo-cubos.mjs (gera o fundo)
+fonts/              Chakra Petch e Barlow (.ttf de origem e o recorte .woff2 que o site usa), mais Noto Sans e Noto Sans SC para russo e chinês (licença OFL)
+ferramentas/        mapas.mjs (lista de mapas, pack inicial e arte, do library.json), icones.mjs (gera os ícones do site a partir dos do jogo, no sprite do index.html), idiomas.mjs (confere as traduções), capturas-jogo.mjs (gera as imagens do jogo por língua), capturas.mjs (lista as capturas por língua), fontes-latim.py (recorta Chakra Petch e Barlow), fontes-idiomas.py (recorta as fontes Noto) e fundo-cubos.mjs (gera o fundo)
 capturas/           capturas das páginas (desktop e celular; antigas/ = antes do redesenho)
 PRODUCT.md          para quem é o site e o que ele promete
 DESIGN.md           o sistema visual (cores, tipos, peças)
@@ -102,4 +113,4 @@ docs/               registro do CORS da função account
 
 ## Visual
 
-Redesenhado em 12 dez 2026: a estrutura segue os sites de jogos de ritmo (cabeçalho com a arte do mapa e abas, lista de mapas em cartões com capa, placar em faixas com as colunas de julgamento, perfil com capa), na pele da interface do Fube (cores de Theme.cs, Chakra Petch e Barlow, chips e teclas do jogo). Nada de marca, cor ou ilustração de outros jogos. O início abre com o "cubo de capturas", que gira entre telas reais do jogo como o menu gira.
+Redesenhado em 12 dez 2026: a estrutura segue os sites de jogos de ritmo (cabeçalho com a arte do mapa e abas, lista de mapas em cartões com capa, placar em faixas com as colunas de julgamento, perfil com capa), na pele da interface do Fube (cores de Theme.cs, Chakra Petch e Barlow, chips e teclas do jogo). Nada de marca, cor ou ilustração de outros jogos. Desde 14 dez 2026 o início abre com fotos de cada tela do jogo, uma a cada 6,5 s, com uma aba para cada tela embaixo (a lista fica em `js/telas-do-jogo.js`). O Baixar tem um botão e três passos com imagem, e o Como jogar põe o texto de cada seção ao lado da tabela ou do exemplo.

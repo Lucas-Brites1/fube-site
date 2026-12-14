@@ -7,9 +7,16 @@ export default async function perfil(el, { args }) {
   const nome = decodeURIComponent(args[0]);
   let j;
   try { j = await api.perfil(nome); } catch { j = undefined; }
+  if (j === undefined) {
+    // o servidor não respondeu: o nome pode existir, então a página oferece tentar de novo em vez de dizer que não há ninguém
+    document.title = t("Não deu para abrir o perfil");
+    el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${t("Não deu para abrir o perfil")}</h1><p>${t("Confira a sua internet e tente de novo. Se a internet estiver normal, o servidor pode estar fora do ar.")}</p><div class="vazio-acoes"><button class="btn btn-prim" type="button" data-denovo>${t("Tentar de novo")}</button><a class="btn btn-sec" href="#/jogadores">${t("Ver os jogadores")}</a></div></div></div>`);
+    el.querySelector("[data-denovo]").onclick = () => perfil(el, { args });
+    return;
+  }
   if (!j) {
     document.title = t("Jogador não encontrado no Fube");
-    el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${j === undefined ? t("Não deu para abrir o perfil") : t("Ninguém com esse nome")}</h1><p>${t("Confira o nome de usuário ou busque na lista de jogadores.")}</p><a class="btn btn-prim" href="#/jogadores?q=${encodeURIComponent(nome)}">${icone("busca")} ${t("Buscar “{0}”", nome)}</a></div></div>`);
+    el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${t("Ninguém com esse nome")}</h1><p>${t("Confira o nome de usuário ou busque na lista de jogadores.")}</p><a class="btn btn-prim" href="#/jogadores?q=${encodeURIComponent(nome)}">${icone("busca")} ${t("Buscar “{0}”", nome)}</a></div></div>`);
     return;
   }
   document.title = t("{0} no Fube", j.nome);

@@ -7,7 +7,7 @@
 //
 // pt-BR vai para img/jogo/<nome>*.jpg; as outras línguas para img/jogo/<cod>/ com os mesmos nomes. Cada tela sai em:
 //   <nome>.jpg 1600x900 · -p 800x450 · -d 480x270 (recorte de detalhe, miniaturas) · -q 900x900 e -qp 540x540
-//   (recorte quadrado, faces do cubo do início). Só sai o que a TABELA pede. Cada JPG leva a origem gravada
+//   (recorte quadrado) · -b 640x480 (recorte 4:3, imagens dos passos do Baixar). Só sai o que a TABELA pede. Cada JPG leva a origem gravada
 //   (comentário "impeccable:prompt"), que `impeccable embed-prompt --scan img/` confere.
 // No fim roda ferramentas/capturas.mjs, que refaz js/capturas.js (a lista que imgJogo() consulta).
 import { execFileSync } from "node:child_process";
@@ -21,6 +21,7 @@ const SO = process.argv.slice(3);
 const LINGUAS = { "pt-BR": "", en: "en", es: "es", "zh-Hans": "zh-Hans", ru: "ru" };
 
 // d: recorte de detalhe [x, y, largura, altura] em coordenadas 1600x900 (16:9). q: x do recorte quadrado 900x900.
+// b: recorte 4:3 [x, y, largura, altura] em coordenadas 1600x900, para os passos da página Baixar.
 const TABELA = {
   "00b-abertura-logo": { d: [560, 297, 480, 270] },
   "00d-conta-entrar": { d: [416, 216, 736, 414] },
@@ -33,6 +34,7 @@ const TABELA = {
   "06g-frenesi": {},
   "06k-frenesi-pontos": { d: [517, 33, 800, 450] },
   "08-resultados": { d: [538, 170, 800, 450], q: 532 }, // tela de resultados da FB1.2: título, rank, pontos e acertos
+  "09-pack-inicial": { b: [499, 224, 603, 452] }, // o miolo da pergunta do pack inicial no menu (FB1.2, Capturas/fb12-pack/p02-primeira-vez.png)
   "c14-muitas-playlists": { d: [64, 108, 800, 450] },
   "x1-2-06-partida": { d: [32, 96, 800, 450], q: 350 },
 };
@@ -64,6 +66,10 @@ for (const [lingua, pasta] of Object.entries(LINGUAS)) {
     if (t.d) {
       const [x, y, w, h] = t.d;
       saidas.push({ suf: "-d", f: `crop=${px(w)}:${px(h)}:${px(x)}:${px(y)},scale=480:270:flags=lanczos`, q: 3, o: `recorte de detalhe (x=${x} y=${y} ${w}x${h} em 1600x900) em 480x270, para miniaturas` });
+    }
+    if (t.b) {
+      const [x, y, w, h] = t.b;
+      saidas.push({ suf: "-b", f: `crop=${px(w)}:${px(h)}:${px(x)}:${px(y)},scale=640:480:flags=lanczos`, q: 3, o: `recorte 4:3 (x=${x} y=${y} ${w}x${h} em 1600x900) em 640x480, para os passos do Baixar` });
     }
     if (t.q != null) {
       saidas.push({ suf: "-q", f: `crop=1080:1080:${px(t.q)}:0,scale=900:900:flags=lanczos`, q: 3, o: `recorte quadrado (900x900, x=${t.q}) para a face do cubo do inicio` });

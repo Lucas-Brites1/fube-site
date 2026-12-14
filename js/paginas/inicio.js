@@ -1,35 +1,25 @@
-import { html, raw, th, icone, n0, pct, dataCurta, avatar, estiloArte } from "../base.js";
-import { t, tp, k, imgJogo } from "../i18n.js";
+import { html, th, icone, n0, pct, dataCurta, avatar, estiloArte } from "../base.js";
+import { t, tp, imgJogo } from "../i18n.js";
 import * as api from "../api.js";
 import { CONFIG } from "../config.js";
 
 import { NOTICIAS } from "../conteudo.js";
 import { megas } from "./baixar.js";
 import { cartaoMapa, imgNoticia } from "../pecas.js";
-import { arrastaCubo } from "../cubo3d.js";
+import { TELAS } from "../telas-do-jogo.js";
 
-// Capturas reais do jogo que o cubo do topo mostra, uma por face.
-// (nome e txt são chaves: saem traduzidos com t() na hora de mostrar)
-const TELAS = [
-  { nome: k("Partida"), img: "06d-partida", txt: k("A pista durante uma partida. Cada tecla tem um cubo, e a precisão e os julgamentos ficam ao lado.") },
-  { nome: k("Biblioteca"), img: "01-selecao", txt: k("Na biblioteca, a capa da música aparece na frente de um dado. ← → troca a música e ↑ ↓ troca a dificuldade.") },
-  { nome: k("Resultado"), img: "08-resultados", txt: k("No fim da música aparecem a nota, os pontos, cada julgamento e o erro de tempo, cedo ou tarde.") },
-  { nome: k("X1"), img: "x1-2-06-partida", txt: k("No X1 online, os dois campos ficam lado a lado, e no meio aparece quem está na frente e por quanto.") },
-  { nome: k("Editor"), img: "06-notas-selecao", txt: k("Editor de mapas: arraste a música para a janela, o Fube acha o BPM e monta a grade.") },
-  { nome: k("Menu"), img: "00f2-menu-um-jogador", txt: k("No menu inicial, ← → troca entre Um jogador, Multijogador, Mapas, Ranking e as outras opções.") },
-];
 const MUSICA_DO_MENU = 2438724; // a música que toca no menu das capturas
 const CHAMADA = 2554787;
+const TEMPO = 6500; // quanto cada foto fica na tela
 
-// faces quadradas: recorte 1:1 de cada captura (-q 900px, -qp 540px)
-const fonte = (x) => ({ srcset: `${imgJogo(x.img + "-qp.jpg")} 540w, ${imgJogo(x.img + "-q.jpg")} 900w`, src: imgJogo(x.img + "-qp.jpg") });
+// cada foto em 800 px e em 1600 px: o navegador escolhe pela largura da coluna e pela densidade da tela
+const fonte = (x) => ({ src: imgJogo(x.img + "-p.jpg"), srcset: `${imgJogo(x.img + "-p.jpg")} 800w, ${imgJogo(x.img + ".jpg")} 1600w` });
+const TAMANHOS = "(max-width: 1060px) calc(100vw - 32px), 700px";
 
 export default async function inicio(el) {
   document.title = t("Fube: jogo de ritmo 4K grátis, no estilo osu!mania e Quaver");
   const sets = api.mapas();
-  let top = [];
-  const [r, rel] = await Promise.all([api.ranking("fp").catch(() => null), api.release()]);
-  if (r) top = r.lista.slice(0, 5);
+  const rel = await api.release();
   const tam = rel ? megas(rel.bytes) : "";
 
   const porPop = [...sets].sort((a, b) => b.id - a.id);
@@ -37,10 +27,11 @@ export default async function inicio(el) {
   const faixas = [[0, 2.5], [2.5, 3.8], [3.8, 5], [5, 99]];
   const vitrine = faixas.map(([a, b]) => porPop.find((s) => { const st = s.d[s.d.length - 1].st; return st >= a && st < b; })).filter(Boolean);
   const [n1, ...ns] = NOTICIAS;
-  const [img1] = imgNoticia(n1, "g");
+  const [img1] = imgNoticia(n1, "p");
+  const f0 = fonte(TELAS[0]);
 
   el.innerHTML = String(html`
-  <section class="heroi" style="${estiloArte(MUSICA_DO_MENU, "g")}">
+  <section class="heroi" style="${estiloArte(MUSICA_DO_MENU, "p")}">
     <div class="wrap">
       <div>
         <h1 class="lockup"><svg aria-hidden="true"><use href="#i-marca"/></svg>FUBE<span class="so-leitor">${t(", jogo de ritmo 4K")}</span></h1>
@@ -51,19 +42,19 @@ export default async function inicio(el) {
         </div>
         <p class="meta"><span>${icone("teclado")} ${t("Teclas {0}", "D F J K")}</span><span>${icone("x1")} ${t("X1 online")}</span><span>${icone("editor")} ${t("Editor de mapas")}</span></p>
       </div>
-      <div class="tour">
-        <div class="tour-cena" id="tourCena">
-          <div class="tour-cubo" id="tourCubo">
-            ${[0, 1, 2, 3].map((i) => html`<figure class="tour-face"><img alt="" draggable="false" decoding="async" sizes="(max-width: 760px) 80vw, 470px" ${raw(i < 2 ? `src="${fonte(TELAS[i]).src}" srcset="${fonte(TELAS[i]).srcset}"` : "")}></figure>`)}
-            <div class="tour-tampa" aria-hidden="true"><svg><use href="#i-marca"/></svg></div>
-          </div>
+      <div class="telas" id="telas">
+        <div class="telas-quadro" id="telasQuadro" role="tabpanel" aria-labelledby="telasAba0">
+          <img class="on" src="${f0.src}" srcset="${f0.srcset}" sizes="${TAMANHOS}" alt="${t(TELAS[0].txt)}" width="1600" height="900" decoding="async" fetchpriority="high" data-img="${TELAS[0].img}">
+          <img alt="" width="1600" height="900" decoding="async" sizes="${TAMANHOS}">
         </div>
-        <div class="tour-pe">
-          <div class="tour-abas" role="tablist" aria-label="${t("Telas do jogo")}">
-            ${TELAS.map((x, i) => html`<button type="button" class="pilula ${i === 0 ? "on" : ""}" role="tab" aria-selected="${i === 0}" data-i="${i}">${t(x.nome)}</button>`)}
-          </div>
-          <p class="tour-legenda" id="tourLegenda" aria-live="polite">${t(TELAS[0].txt)}</p>
+        <div class="telas-abas" role="tablist" aria-label="${t("Telas do jogo")}">
+          ${TELAS.map((x, i) => html`<button type="button" role="tab" id="telasAba${i}" aria-controls="telasQuadro" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" data-i="${i}">${t(x.nome)}</button>`)}
         </div>
+        <div class="telas-pe">
+          <p class="telas-legenda" aria-hidden="true">${t(TELAS[0].txt)}</p>
+          <button type="button" class="btn-txt telas-pausa" id="telasPausa"></button>
+        </div>
+        <p class="so-leitor" id="telasAviso" aria-live="polite"></p>
       </div>
     </div>
   </section>
@@ -104,9 +95,7 @@ export default async function inicio(el) {
 
       <section class="painel" aria-labelledby="tTop">
         <div class="painel-cab"><h2 id="tTop">${t("Topo do ranking")}</h2><a class="btn-txt" href="#/rankings">${t("Ranking")} ${icone("seta")}</a></div>
-        <div class="top-lista">
-          ${top.length ? top.map((j) => html`<a href="#/jogador/${encodeURIComponent(j.nome)}"><span class="pos num">${j.rank}</span>${avatar(j.nome, 34)}<span style="min-width:0"><span class="nm">${j.nome}</span><span class="acc num">${pct(j.precisao)}</span></span><span class="val num">${n0(j.fp)} FP</span></a>`) : html`<p class="fraco" style="padding:18px">${t("Ninguém no ranking ainda. Quem fizer um recorde jogando com a conta aparece aqui.")}</p>`}
-        </div>
+        <div class="top-lista" id="topLista"><p class="fraco" style="padding:18px">${t("Carregando…")}</p></div>
       </section>
     </aside>
   </div>
@@ -125,90 +114,121 @@ export default async function inicio(el) {
     </section>
   </div>`);
 
-  return tour(el);
+  topoRanking(el);
+  return telas(el);
 }
 
-/** O cubo das capturas: cada aba gira o cubo um quarto de volta e põe a tela na face que chega na frente. */
-function tour(el) {
-  const cena = el.querySelector("#tourCena");
-  const cubo = el.querySelector("#tourCubo");
-  const faces = [...cubo.querySelectorAll("img")];
-  const abas = [...el.querySelectorAll(".tour-abas button")];
-  const legenda = el.querySelector("#tourLegenda");
-  const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const N = TELAS.length;
-  const mod = (a, n) => ((a % n) + n) % n;
-  // pos: a face que está na frente, contando voltas (5 = uma volta e mais uma face); atual: a tela que ela mostra
-  let pos = 0, atual = 0, timer = null, mexeu = false, parado = false;
-
-  // já baixa as outras telas para o giro não mostrar face vazia
-  for (const x of TELAS.slice(1)) { const im = new Image(); im.sizes = faces[0].sizes; im.srcset = fonte(x).srcset; im.src = fonte(x).src; }
-
-  const ro = new ResizeObserver(() => cubo.style.setProperty("--w", cena.clientWidth + "px"));
-  ro.observe(cena);
-
-  const trocaFace = (slot, x) => {
-    const im = faces[mod(slot, 4)];
-    if (im.dataset.img === x.img) return;
-    const f = fonte(x);
-    im.dataset.img = x.img; im.srcset = f.srcset; im.src = f.src;
-  };
-  // frente, os dois lados e a de trás sempre com a tela certa: o giro (pela aba ou no arrasto) nunca mostra face vazia
-  const vizinhas = (sentido = 1) => {
-    trocaFace(pos, TELAS[atual]);
-    trocaFace(pos + 1, TELAS[mod(atual + 1, N)]);
-    trocaFace(pos - 1, TELAS[mod(atual - 1, N)]);
-    trocaFace(pos + 2, TELAS[mod(atual + 2 * sentido, N)]);
-  };
-  const marcaAba = () => {
-    abas.forEach((b, k) => { b.classList.toggle("on", k === atual); b.setAttribute("aria-selected", String(k === atual)); });
-    legenda.textContent = t(TELAS[atual].txt);
-  };
-  const pousa = () => cubo.style.setProperty("--ang", `${-pos * 90}deg`);
-  // anda d faces (arrasto): a tela acompanha a face
-  const andar = (d) => { if (!d) return; pos += d; atual = mod(atual + d, N); vizinhas(Math.sign(d)); marcaAba(); };
-
-  function ir(i, dir) {
-    if (i === atual) return;
-    pos += dir;
-    atual = i;
-    vizinhas(dir);
-    pousa();
-    marcaAba();
+/** O quadro "Topo do ranking": os 5 primeiros, a lista vazia ou, se o servidor não respondeu, o aviso com "Tentar de novo". */
+async function topoRanking(el) {
+  const box = el.querySelector("#topLista");
+  let r = null;
+  try { r = await api.ranking(); } catch { r = null; }
+  if (!r) {
+    box.innerHTML = String(html`<p class="fraco" style="padding:18px">${t("Não deu para ler o ranking agora.")} <button type="button" class="btn-txt" data-denovo>${t("Tentar de novo")}</button></p>`);
+    box.querySelector("[data-denovo]").onclick = () => { box.innerHTML = String(html`<p class="fraco" style="padding:18px">${t("Carregando…")}</p>`); topoRanking(el); };
+    return;
   }
-  vizinhas();
+  const top = r.lista.slice(0, 5);
+  box.innerHTML = String(top.length
+    ? html`${top.map((j) => html`<a href="#/jogador/${encodeURIComponent(j.nome)}"><span class="pos num">${j.rank}</span>${avatar(j.nome, 34)}<span style="min-width:0"><span class="nm">${j.nome}</span><span class="acc num">${pct(j.precisao)}</span></span><span class="val num">${n0(j.fp)} FP</span></a>`)}`
+    : html`<p class="fraco" style="padding:18px">${t("Ninguém no ranking ainda. Quem fizer um recorde jogando com a conta aparece aqui.")}</p>`);
+}
 
-  const lista = el.querySelector(".tour-abas");
+/**
+ * As fotos do topo: uma tela do jogo por vez, trocando a cada 6,5 s. Para com o mouse em cima da foto, com o foco do
+ * teclado nas abas, com a aba do navegador escondida ou pelo botão Pausar; com o movimento reduzido do sistema, começa
+ * parada. Só a primeira foto vem com a página: as outras são baixadas 2 s antes da vez delas (ou no clique da aba).
+ * O leitor de tela só ouve a legenda quando a pessoa troca a foto.
+ */
+function telas(el) {
+  const raiz = el.querySelector("#telas");
+  const quadro = el.querySelector("#telasQuadro");
+  const imgs = [...quadro.querySelectorAll("img")];
+  const abas = [...raiz.querySelectorAll('[role="tab"]')];
+  const legenda = raiz.querySelector(".telas-legenda");
+  const aviso = el.querySelector("#telasAviso");
+  const pausa = el.querySelector("#telasPausa");
+  const N = TELAS.length;
+  let atual = 0, frente = 0, timer = 0, preTimer = 0;
+  let pausado = matchMedia("(prefers-reduced-motion: reduce)").matches, mouse = false, foco = false;
+  const baixadas = new Set([TELAS[0].img]);
+
+  const preCarregar = (i) => {
+    const x = TELAS[i];
+    if (baixadas.has(x.img)) return;
+    baixadas.add(x.img);
+    const f = fonte(x), im = new Image();
+    im.sizes = TAMANHOS; im.srcset = f.srcset; im.src = f.src;
+  };
+
+  function mostrar(i, manual) {
+    if (i === atual) return;
+    atual = i;
+    const x = TELAS[i];
+    const nova = imgs[1 - frente], velha = imgs[frente];
+    const entrar = () => {
+      if (atual !== i) return;
+      nova.alt = t(x.txt);
+      velha.alt = "";
+      nova.classList.add("on");
+      velha.classList.remove("on");
+      frente = 1 - frente;
+    };
+    nova.onload = null;
+    if (nova.dataset.img === x.img && nova.complete) entrar();
+    else {
+      const f = fonte(x);
+      nova.onload = entrar;
+      nova.dataset.img = x.img;
+      nova.srcset = f.srcset;
+      nova.src = f.src;
+      baixadas.add(x.img);
+    }
+    abas.forEach((b, k) => { b.setAttribute("aria-selected", String(k === i)); b.tabIndex = k === i ? 0 : -1; });
+    quadro.setAttribute("aria-labelledby", abas[i].id);
+    legenda.textContent = t(x.txt);
+    if (manual) aviso.textContent = t(x.txt);
+    seguir();
+  }
+
+  function seguir() {
+    clearTimeout(timer);
+    clearTimeout(preTimer);
+    raiz.classList.remove("andando");
+    pausa.textContent = pausado ? t("Continuar") : t("Pausar");
+    if (pausado || mouse || foco || document.hidden) return;
+    void raiz.offsetWidth; // recomeça a barrinha da aba do zero
+    raiz.classList.add("andando");
+    const prox = (atual + 1) % N;
+    preTimer = setTimeout(() => preCarregar(prox), TEMPO - 2000);
+    timer = setTimeout(() => mostrar(prox, false), TEMPO);
+  }
+
+  const lista = raiz.querySelector('[role="tablist"]');
   lista.addEventListener("click", (e) => {
-    const b = e.target.closest("button[data-i]");
-    if (!b) return;
-    mexeu = true;
-    const i = Number(b.dataset.i);
-    ir(i, i > atual ? 1 : -1);
+    const b = e.target.closest("[data-i]");
+    if (b) mostrar(Number(b.dataset.i), true);
   });
   lista.addEventListener("keydown", (e) => {
-    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const alvo = { ArrowRight: atual + 1, ArrowLeft: atual - 1, Home: 0, End: N - 1 }[e.key];
+    if (alvo == null) return;
     e.preventDefault();
-    const dir = e.key === "ArrowRight" ? 1 : -1;
-    const i = mod(atual + dir, N);
-    mexeu = true;
-    ir(i, dir);
+    const i = (alvo + N) % N;
+    mostrar(i, true);
     abas[i].focus();
   });
+  lista.addEventListener("focusin", () => { foco = true; seguir(); });
+  lista.addEventListener("focusout", (e) => { if (!lista.contains(e.relatedTarget)) { foco = false; seguir(); } });
+  quadro.addEventListener("mouseenter", () => { mouse = true; seguir(); });
+  quadro.addEventListener("mouseleave", () => { mouse = false; seguir(); });
+  pausa.addEventListener("click", () => { pausado = !pausado; seguir(); });
+  const visivel = () => seguir();
+  document.addEventListener("visibilitychange", visivel);
+  seguir();
 
-  // segurar e arrastar gira o cubo de verdade; ao soltar ele encaixa numa face e a aba acompanha
-  const soltar = arrastaCubo({
-    cena, cubo,
-    angulo: () => -pos * 90,
-    aoComecar: () => { mexeu = true; },
-    aoGirar: (ang) => andar(Math.round(-ang / 90) - pos),
-    aoSoltar: (alvo) => { andar(Math.round(-alvo / 90) - pos); pousa(); },
-  });
-
-  // gira sozinho até alguém mexer; para com o mouse em cima ou com a aba escondida
-  cena.addEventListener("mouseenter", () => (parado = true));
-  cena.addEventListener("mouseleave", () => (parado = false));
-  if (!calmo) timer = setInterval(() => { if (!mexeu && !parado && !document.hidden) ir(mod(atual + 1, N), 1); }, 6500);
-
-  return () => { clearInterval(timer); ro.disconnect(); soltar(); };
+  return () => {
+    clearTimeout(timer);
+    clearTimeout(preTimer);
+    document.removeEventListener("visibilitychange", visivel);
+  };
 }

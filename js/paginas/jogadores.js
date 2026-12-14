@@ -25,7 +25,7 @@ export default async function jogadores(el, { busca }) {
 
   async function desenhar() {
     let lista;
-    try { lista = await api.buscarJogadores(q); } catch { $("#res").innerHTML = String(html`<div class="vazio painel"><b>${t("Não deu para buscar agora")}</b><span>${t("Tente de novo daqui a pouco.")}</span></div>`); return; }
+    try { lista = await api.buscarJogadores(q); } catch { $("#res").innerHTML = String(html`<div class="vazio painel"><b>${t("Não deu para buscar agora")}</b><span>${t("Confira a sua internet e tente de novo. Se a internet estiver normal, o servidor pode estar fora do ar.")}</span><span class="vazio-acoes"><button class="btn btn-sec" type="button" data-denovo>${t("Tentar de novo")}</button></span></div>`); return; }
     if (!q) lista = [...lista].sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9));
     $("#titulo").textContent = q ? t("Resultados para “{0}”", q) : t("Todos, pela posição");
     $("#conta").textContent = tp(lista.length, "{0} jogador|{0} jogadores");
@@ -48,6 +48,7 @@ export default async function jogadores(el, { busca }) {
   }
 
   el.addEventListener("click", (e) => {
+    if (e.target.closest("[data-denovo]")) { desenhar(); return; }
     const tr = e.target.closest("tr[data-href]");
     if (tr && !e.target.closest("a")) location.hash = tr.dataset.href;
   });
@@ -57,6 +58,6 @@ export default async function jogadores(el, { busca }) {
     desenhar();
   }, 120));
   window.__mesmaRota = (b) => { q = params(b).q || ""; inp.value = q; desenhar(); };
-  await desenhar();
+  desenhar(); // a página aparece na hora, e a lista entra quando o servidor responder
   setTimeout(() => { if (matchMedia("(min-width: 700px)").matches) inp.focus({ preventScroll: true }); }, 60);
 }

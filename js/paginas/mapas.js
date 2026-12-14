@@ -18,6 +18,9 @@ const POR_VEZ = 24;
 const semAcento = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 // nomes dos filtros de status do catálogo, na ordem da tela Baixar mapas do jogo
+// No catálogo, sem status escolhido, a lista abre nos ranqueados e uma busca procura em todos os status: um mapa
+// loved ou graveyard (como "Captain Jack") não aparece entre os ranqueados. Quem clica num status fica com ele.
+const statusPadrao = (q) => (q ? "todos" : "ranked");
 const NOME_STATUS_CATALOGO = { ranked: () => STATUS.ranked.plural, loved: () => STATUS_MIRROR.loved.plural, qualified: () => STATUS_MIRROR.qualified.plural, todos: () => t("Todos") };
 
 // a última busca no catálogo fica guardada: voltar de um mapa mostra a mesma lista, sem buscar de novo
@@ -33,10 +36,12 @@ export default async function mapas(el, { busca }) {
 
   function ler(p) {
     const mirror = p.fonte === "mirror";
+    const escolhido = mirror && api.STATUS_DO_CATALOGO.includes(p.s);
     return {
       fonte: mirror ? "mirror" : "pack",
       q: p.q || "",
-      s: mirror ? (api.STATUS_DO_CATALOGO.includes(p.s) ? p.s : "ranked") : (["ranked", "pending", "wip"].includes(p.s) ? p.s : "todos"),
+      s: mirror ? (escolhido ? p.s : statusPadrao(p.q)) : (["ranked", "pending", "wip"].includes(p.s) ? p.s : "todos"),
+      sEscolhido: escolhido,
       min: clamp(parseFloat(p.min ?? "0"), 0, 10),
       max: clamp(parseFloat(p.max ?? "10"), 0, 10),
       ordem: ORDENS.some(([ch]) => ch === p.ordem) ? p.ordem : "novos",
@@ -251,7 +256,7 @@ export default async function mapas(el, { busca }) {
   function salvar() {
     const mirror = est.fonte === "mirror";
     const q = mirror
-      ? qs({ fonte: "mirror", q: est.q, s: est.s === "ranked" ? "" : est.s })
+      ? qs({ fonte: "mirror", q: est.q, s: est.sEscolhido ? est.s : "" })
       : qs({ q: est.q, s: est.s === "todos" ? "" : est.s, min: est.min > 0 ? est.min : "", max: est.max < 10 ? est.max : "", ordem: est.ordem === "novos" ? "" : est.ordem });
     history.replaceState(null, "", "#/mapas" + q);
     // as abas levam a busca junto: quem não achou no pack tenta o mesmo nome no catálogo
@@ -266,6 +271,7 @@ export default async function mapas(el, { busca }) {
     clearTimeout(relogioQ);
     relogioQ = setTimeout(() => {
       est.q = inpQ.value.trim();
+      if (est.fonte === "mirror" && !est.sEscolhido && est.s !== statusPadrao(est.q)) { est.s = statusPadrao(est.q); pilulasMirror(); }
       salvar();
       if (est.fonte === "mirror") { if (chaveBusca() !== ultimaBusca?.chave || carregando) buscarMirror(); }
       else desenhar();
@@ -292,6 +298,7 @@ export default async function mapas(el, { busca }) {
     const b = e.target.closest("button[data-s]");
     if (!b) return;
     est.s = b.dataset.s;
+    est.sEscolhido = true;
     salvar();
     desenhar();
   });

@@ -23,7 +23,7 @@ export default async function rankings(el, { busca }) {
     const pag = Math.max(1, parseInt(p.p || "1", 10) || 1);
     corpo.innerHTML = String(html`<p class="fraco">${t("Carregando…")}</p>`);
     let r;
-    try { r = await api.ranking(); } catch { corpo.innerHTML = String(html`<div class="vazio painel"><b>${t("Não deu para ler o ranking agora")}</b><span>${t("Tente de novo daqui a pouco.")}</span></div>`); return; }
+    try { r = await api.ranking(); } catch { corpo.innerHTML = String(html`<div class="vazio painel"><b>${t("Não deu para ler o ranking agora")}</b><span>${t("Confira a sua internet e tente de novo. Se a internet estiver normal, o servidor pode estar fora do ar.")}</span><span class="vazio-acoes"><button class="btn btn-sec" type="button" data-denovo>${t("Tentar de novo")}</button></span></div>`); return; }
     const lista = r.lista;
     if (!lista.length) {
       corpo.innerHTML = String(html`<div class="vazio painel">${raw(glifoCubo())}<b>${t("O ranking ainda está vazio")}</b><span>${t("Ninguém tem recorde ainda. Jogue um mapa com a sua conta e você entra aqui.")}</span><a class="btn btn-prim" href="#/baixar">${icone("baixar")} ${t("Baixar o Fube")}</a></div>`);
@@ -54,9 +54,10 @@ export default async function rankings(el, { busca }) {
   }
 
   corpo.addEventListener("click", (e) => {
+    if (e.target.closest("[data-denovo]")) { desenhar(); return; }
     const tr = e.target.closest("tr[data-href]");
     if (tr && !e.target.closest("a")) location.hash = tr.dataset.href;
   });
   window.__mesmaRota = (b) => { p = params(b); desenhar(); };
-  await desenhar();
+  desenhar(); // a página aparece na hora, com "Carregando…" no lugar da tabela
 }

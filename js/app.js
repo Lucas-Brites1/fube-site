@@ -1,18 +1,22 @@
 // Roteador (#/…), barra de cima, gaveta do celular, cartão do jogador, busca rápida (Ctrl+K) e o seletor de idioma.
-import { html, raw, icone, avatar, n0, pct, imgCapa, faixaEstrelas, debounce, glifoCubo } from "./base.js";
+import { html, raw, icone, avatar, n0, pct, imgCapa, faixaEstrelas, debounce, glifoCubo, qs } from "./base.js";
 import * as api from "./api.js";
 import { t, k, LINGUAS, lingua, linguaInicial, carregar, mudarLingua, traduzirDom } from "./i18n.js";
 
-import inicio from "./paginas/inicio.js";
-import baixar from "./paginas/baixar.js";
-import mapas from "./paginas/mapas.js";
-import mapa from "./paginas/mapa.js";
-import rankings from "./paginas/rankings.js";
-import jogadores from "./paginas/jogadores.js";
-import perfil from "./paginas/perfil.js";
-import conta from "./paginas/conta.js";
-import { noticias, noticia, changelog } from "./paginas/noticias.js";
-import comoJogar from "./paginas/como-jogar.js";
+// Cada página só é baixada quando abre (import() no roteador): o Rankings não traz o código do Como jogar, por exemplo.
+const pg = (carregar, nome = "default") => () => carregar().then((m) => m[nome]);
+const inicio = pg(() => import("./paginas/inicio.js"));
+const baixar = pg(() => import("./paginas/baixar.js"));
+const mapas = pg(() => import("./paginas/mapas.js"));
+const mapa = pg(() => import("./paginas/mapa.js"));
+const rankings = pg(() => import("./paginas/rankings.js"));
+const jogadores = pg(() => import("./paginas/jogadores.js"));
+const perfil = pg(() => import("./paginas/perfil.js"));
+const conta = pg(() => import("./paginas/conta.js"));
+const noticias = pg(() => import("./paginas/noticias.js"), "noticias");
+const noticia = pg(() => import("./paginas/noticias.js"), "noticia");
+const changelog = pg(() => import("./paginas/noticias.js"), "changelog");
+const comoJogar = pg(() => import("./paginas/como-jogar.js"));
 
 const NAV = [
   { href: "#/", nome: k("Início"), ic: "cubo", rota: "" },
@@ -42,6 +46,7 @@ const ROTAS = [
 const app = document.getElementById("app");
 let limpar = null; // a página atual pode deixar uma função de limpeza (canvas, teclas…)
 let rotaAtual = null;
+let vez = 0; // conta as trocas de rota: uma página que chega depois de outra troca é descartada
 
 function lerHash() {
   const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
@@ -74,28 +79,47 @@ async function rotear(op = {}) {
   marcarNav(secao);
   if (!op.forcar) fecharGaveta();
 
-  let pagina = null, args = [];
+  let carregar = null, args = [];
   for (const [re, fn] of ROTAS) {
     const m = caminho.match(re);
-    if (m) { pagina = fn; args = m.slice(1); break; }
+    if (m) { carregar = fn; args = m.slice(1); break; }
   }
   const el = document.createElement("div");
   el.className = "pagina";
-  if (!pagina) {
+  const minha = ++vez;
+  if (!carregar) {
     el.innerHTML = String(pagina404());
     trocar(el, op);
     return;
   }
+  // se a página demora (código ou dados chegando), a tela já troca e mostra "Carregando…"
+  const aviso = op.forcar ? 0 : setTimeout(() => { if (minha === vez) mostrarCarregando(); }, 200);
+  let modulo = false;
   try {
+    const pagina = await carregar();
+    modulo = true;
     const r = await pagina(el, { args, busca, ir });
-    if (rotaAtual.caminho !== caminho) return; // outra rota chegou antes
+    if (minha !== vez) { if (typeof r === "function") r(); return; } // outra rota chegou antes
     if (typeof r === "function") limpar = r;
     trocar(el, op);
   } catch (e) {
     console.error(e);
-    el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${t("Algo deu errado")}</h1><p>${t("Não deu para abrir esta página.")} ${t("O servidor pode estar fora do ar.")}</p><a class="btn btn-sec" href="#/">${icone("voltar")} ${t("Voltar ao início")}</a></div></div>`);
+    if (minha !== vez) return;
+    el.innerHTML = String(html`<div class="wrap erro404"><div>${raw(glifoCubo())}<h1>${t("Não deu para abrir esta página")}</h1><p>${t("Confira a sua internet e tente de novo. Se a internet estiver normal, o servidor pode estar fora do ar.")}</p>
+      <div class="vazio-acoes"><button class="btn btn-prim" type="button" data-denovo>${t("Tentar de novo")}</button><a class="btn btn-sec" href="#/">${icone("voltar")} ${t("Voltar ao início")}</a></div></div></div>`);
+    // o navegador guarda a falha de um import(): nesse caso só recarregar a página tenta de novo
+    el.querySelector("[data-denovo]").onclick = () => (modulo ? rotear({ forcar: true }) : location.reload());
     trocar(el, op);
+  } finally {
+    clearTimeout(aviso);
   }
+}
+
+function mostrarCarregando() {
+  const el = document.createElement("div");
+  el.className = "pagina";
+  el.innerHTML = String(html`<div class="wrap carregando" role="status"><p>${t("Carregando…")}</p></div>`);
+  app.replaceChildren(el);
 }
 
 
@@ -124,6 +148,13 @@ function pagina404() {
     <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn btn-prim" href="#/">${icone("voltar")} ${t("Voltar ao início")}</a><a class="btn btn-sec" href="#/mapas">${icone("mapas")} ${t("Ver os mapas")}</a></div>
   </div></div>`;
 }
+
+// O link "Pular para o conteúdo" põe o foco no conteúdo sem mexer no endereço (o roteador leria "#app" como página).
+document.querySelector('a.sr[href="#app"]').addEventListener("click", (e) => {
+  e.preventDefault();
+  app.focus({ preventScroll: true });
+  app.scrollIntoView({ block: "start" });
+});
 
 // ---------------------------------------------------------------- navegação
 
@@ -208,7 +239,9 @@ async function buscar() {
   const pags = PAGINAS.map(([n, href, ic]) => [t(n), href, ic]).filter(([n]) => !q || semAcento(n).includes(k)).slice(0, q ? 4 : 8);
   itens = [];
   if (jog.length) grupos.push([t("Jogadores"), jog.map((j) => ({ href: `#/jogador/${encodeURIComponent(j.nome)}`, h: html`${avatar(j.nome, 32)}<span><b>${j.nome}</b><small>${j.rank ? "#" + n0(j.rank) + " · " : ""}${n0(j.fp)} FP</small></span>` }))]);
-  if (achados.length) grupos.push([t("Mapas"), achados.map((s) => ({ href: `#/mapas/${s.id}`, h: html`<span class="mini">${imgCapa(s, { w: 160, h: 90 })}</span><span style="min-width:0"><b>${s.t}</b><small>${s.a} · ${t("mapa de {0}", s.c)}</small></span><span class="dir">${faixaEstrelas(s)}</span>` }))]);
+  // o pack tem só uma parte dos mapas: a última linha leva a mesma busca para o catálogo do mirror
+  const noMirror = q ? [{ href: `#/mapas${qs({ fonte: "mirror", q })}`, h: html`<span class="ico-pag">${icone("busca", "ic")}</span><span style="min-width:0"><b>${t("Buscar no catálogo do mirror")}</b><small>“${q}”</small></span>` }] : [];
+  if (achados.length || noMirror.length) grupos.push([t("Mapas"), [...achados.map((s) => ({ href: `#/mapas/${s.id}`, h: html`<span class="mini">${imgCapa(s, { w: 160, h: 90 })}</span><span style="min-width:0"><b>${s.t}</b><small>${s.a} · ${t("mapa de {0}", s.c)}</small></span><span class="dir">${faixaEstrelas(s)}</span>` })), ...noMirror]]);
   if (pags.length) grupos.push([t("Páginas"), pags.map(([n, href, ic]) => ({ href, h: html`<span class="ico-pag">${icone(ic, "ic")}</span><span><b>${n}</b></span>` }))]);
   let i = 0;
   res.innerHTML = grupos.length

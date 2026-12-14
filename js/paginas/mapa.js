@@ -177,9 +177,10 @@ export default async function mapa(el, { args, busca, ir }) {
     try { lista = await api.placar(set, dif); } catch { lista = null; }
     const eu = api.sessao()?.nome?.toLowerCase();
     if (lista === null) {
-      $("#placar").innerHTML = String(html`<div class="vazio"><b>${t("Não deu para ler o placar agora")}</b><span>${t("Tente de novo daqui a pouco.")}</span></div>`);
+      $("#placar").innerHTML = String(html`<div class="vazio"><b>${t("Não deu para ler o placar agora")}</b><span>${t("Confira a sua internet e tente de novo. Se a internet estiver normal, o servidor pode estar fora do ar.")}</span><span class="vazio-acoes"><button class="btn btn-sec" type="button" data-denovo>${t("Tentar de novo")}</button></span></div>`);
+      $("#placar [data-denovo]").onclick = () => mostrarPlacar();
     } else if (!lista.length) {
-      $("#placar").innerHTML = String(html`<div class="vazio">${raw(glifoCubo())}<b>${t("Ninguém jogou esta ainda")}</b><span>${t("Quem jogar esta dificuldade com a conta aparece aqui.")}</span></div>`);
+      $("#placar").innerHTML = String(html`<div class="vazio">${raw(glifoCubo())}<b>${t("Ninguém jogou esta ainda")}</b><span>${t("Quem jogar esta dificuldade com a conta aparece aqui.")}</span><span class="vazio-acoes"><a class="btn btn-sec" href="#/baixar">${icone("baixar")} ${t("Baixar o Fube")}</a></span></div>`);
     } else {
       const agora = api.agora();
       const [um] = lista;

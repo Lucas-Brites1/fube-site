@@ -53,6 +53,7 @@ async function catboy(caminho, { sinal = null, texto = false } = {}) {
 }
 
 const r2 = (x) => Math.round(x * 100) / 100;
+const DENSA = (globalThis.devicePixelRatio || 1) > 1.25;
 
 /** Um set do catboy no formato dos mapas do site, só com as dificuldades 4K (null se não tiver nenhuma). */
 function setDoCatalogo(x) {
@@ -70,7 +71,8 @@ function setDoCatalogo(x) {
   const c = x.covers || {};
   return {
     id: x.id, t: x.title, a: x.artist, c: x.creator, tu: x.title_unicode || x.title, au: x.artist_unicode || x.artist,
-    s: x.status || "", d, catalogo: true, arte: { p: c["card@2x"] || c.card || "", g: c["cover@2x"] || c.cover || "" },
+    // a capa pequena só em dobro nas telas de densidade 2: a card tem um quarto dos pixels da card@2x
+    s: x.status || "", d, catalogo: true, arte: { p: (DENSA ? c["card@2x"] || c.card : c.card || c["card@2x"]) || "", g: c["cover@2x"] || c.cover || "" },
   };
 }
 
@@ -104,10 +106,23 @@ export async function osuDaDif(id) {
 
 // ---------------------------------------------------------------- Supabase
 
+// O servidor responde o ranking em uns 0,3 s. Passados 8 s sem resposta, ele está fora: a chamada desiste e a página
+// mostra o aviso com "Tentar de novo" em vez de ficar em branco.
+const ESPERA_SERVIDOR = 8000;
+async function pedir(url, op = {}) {
+  const ctl = new AbortController();
+  const relogio = setTimeout(() => ctl.abort(), ESPERA_SERVIDOR);
+  try {
+    return await fetch(url, { ...op, signal: ctl.signal });
+  } finally {
+    clearTimeout(relogio);
+  }
+}
+
 async function rpc(nome, corpo = {}, token = null) {
   const h = { apikey: CONFIG.supabaseKey, "Content-Type": "application/json" };
   if (token) h.Authorization = "Bearer " + token;
-  const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/rpc/${nome}`, { method: "POST", headers: h, body: JSON.stringify(corpo) });
+  const r = await pedir(`${CONFIG.supabaseUrl}/rest/v1/rpc/${nome}`, { method: "POST", headers: h, body: JSON.stringify(corpo) });
   if (!r.ok) throw new Error(`rpc ${nome}: ${r.status}`);
   return r.json();
 }
@@ -117,7 +132,7 @@ async function rpc(nome, corpo = {}, token = null) {
 // O total do jogador soma os recordes do maior para o menor, cada um valendo 5% menos que o anterior.
 
 async function rest(caminho) {
-  const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/${caminho}`, { headers: { apikey: CONFIG.supabaseKey } });
+  const r = await pedir(`${CONFIG.supabaseUrl}/rest/v1/${caminho}`, { headers: { apikey: CONFIG.supabaseKey } });
   if (!r.ok) throw new Error(`rest ${caminho.split("?")[0]}: ${r.status}`);
   return r.json();
 }
@@ -246,23 +261,37 @@ export async function estatisticas() {
 // ---------------------------------------------------------------- download (Releases do GitHub)
 
 let release_ = null;
-/** O .zip da versão de CONFIG.download: { url, arquivo, bytes, sha256, quando }, ou null enquanto a release não tiver o arquivo. */
+/**
+ * O .zip da versão atual: { url, arquivo, nome, bytes, sha256, quando }. Vem, nesta ordem:
+ * 1. de data/versao.json, publicado junto com o site (os campos do manifesto.json da release, mais "data", a hora da
+ *    publicação, e "extraido", os bytes da pasta do jogo depois de extrair o .zip);
+ * 2. da API do GitHub, que só aceita 60 consultas por hora de cada endereço de IP;
+ * 3. do link fixo da release (github.com/<repo>/releases/download/<tag>/<arquivo>), que funciona sem a API.
+ * null só se CONFIG.download não tiver tag nem arquivo.
+ */
 export function release() {
   if (release_) return release_;
   const d = CONFIG.download;
   release_ = (async () => {
-    if (d.url) return { url: d.url, arquivo: d.arquivo, bytes: 0, sha256: "", quando: 0 };
+    if (d.url) return { url: d.url, arquivo: d.arquivo, nome: "", bytes: 0, sha256: "", quando: 0 };
+    if (!d.tag || !d.arquivo) return null;
+    try {
+      const r = await fetch(CONFIG.versao, { cache: "no-cache" });
+      if (r.ok) {
+        const v = await r.json();
+        if (v.url && v.arquivo) return { url: v.url, arquivo: v.arquivo, nome: v.nome || "", bytes: Number(v.tamanho) || 0, sha256: v.sha256 || "", quando: Date.parse(v.data) || 0, extraido: Number(v.extraido) || 0 };
+      }
+    } catch { /* segue para a API */ }
     try {
       const r = await fetch(`https://api.github.com/repos/${d.repo}/releases/tags/${encodeURIComponent(d.tag)}`, { headers: { Accept: "application/vnd.github+json" } });
-      if (!r.ok) return null;
-      const j = await r.json();
-      const lista = j.assets || [];
-      const a = lista.find((x) => x.name === d.arquivo) || lista.find((x) => /\.zip$/i.test(x.name));
-      if (!a) return null;
-      return { url: a.browser_download_url, arquivo: a.name, bytes: a.size || 0, sha256: String(a.digest || "").replace(/^sha256:/, ""), quando: Date.parse(j.published_at) || 0 };
-    } catch {
-      return null;
-    }
+      if (r.ok) {
+        const j = await r.json();
+        const lista = j.assets || [];
+        const a = lista.find((x) => x.name === d.arquivo) || lista.find((x) => /\.zip$/i.test(x.name));
+        if (a) return { url: a.browser_download_url, arquivo: a.name, nome: j.name || "", bytes: a.size || 0, sha256: String(a.digest || "").replace(/^sha256:/, ""), quando: Date.parse(j.published_at) || 0 };
+      }
+    } catch { /* segue para o link fixo */ }
+    return { url: `https://github.com/${d.repo}/releases/download/${encodeURIComponent(d.tag)}/${encodeURIComponent(d.arquivo)}`, arquivo: d.arquivo, nome: "", bytes: 0, sha256: "", quando: 0 };
   })();
   return release_;
 }

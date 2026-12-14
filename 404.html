@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Fube</title>
+  <!-- O GitHub Pages serve este arquivo para todo endereço que não existe. As páginas do site ficam depois do #
+       (fubegame.com/#/baixar): aqui /baixar vira /#/baixar, com o ?lang= junto. Um caminho que não é página do site
+       abre a página "Página não encontrada" do próprio site. -->
+  <script>
+    (function () {
+      var caminho = location.pathname.replace(/^\/+|\/+$/g, "").replace(/\/index\.html$/, "");
+      location.replace("/" + location.search + "#/" + caminho);
+    })();
+  </script>
+  <style>body { margin: 0; padding: 48px 24px; background: #0A0C11; color: #EEF1F6; font: 500 16px/1.5 system-ui, sans-serif; } a { color: #3BE59A; }</style>
+</head>
+<body>
+  <p><a href="/">Abrir o site do Fube</a></p>
+</body>
+</html>
